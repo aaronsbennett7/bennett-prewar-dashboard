@@ -2,104 +2,102 @@
   "schema_version": 5,
   "engine_version": "5.3",
   "data_status": "VERIFIED",
-  "as_of": "2026-11-28",
-  "updated_at": "2026-11-28T20:00:51.015Z",
-  "last_successful_update": "2026-11-28T20:00:51.015Z",
-  "preparedness_urgency": 84,
-  "raw_preparedness_urgency": 84,
+  "as_of": "2026-11-29",
+  "updated_at": "2026-11-29T20:30:59.150Z",
+  "last_successful_update": "2026-11-29T20:30:59.150Z",
+  "preparedness_urgency": 85,
+  "raw_preparedness_urgency": 85,
   "preparedness_stage": "HIGH ALERT",
-  "global_threat_pressure": 88,
-  "leading_threat_pressure": 88,
-  "observed_civilian_disruption": 84,
+  "global_threat_pressure": 89,
+  "leading_threat_pressure": 89,
+  "observed_civilian_disruption": 85,
   "americas_exposure": 89,
   "americas_stage": "SEVERE",
-  "americas_summary": "Americas exposure remains high through energy prices and shipping, alongside active U.S. storm-related road and power disruptions; tariff proposals add sourcing and price uncertainty.",
+  "americas_summary": "The Americas face high indirect exposure to constrained oil flows, shipping costs and trade disruption. U.S. weather is creating near-term travel and marine constraints, while the reported FinCEN incident appears limited rather than a broad financial-access disruption.",
   "americas_components": [
     {
       "name": "Energy security",
-      "score": 98,
+      "score": 99,
       "trend": "rising"
     },
     {
       "name": "Military / geopolitical",
-      "score": 90,
+      "score": 91,
+      "trend": "rising"
+    },
+    {
+      "name": "Supply chain & transportation",
+      "score": 97,
       "trend": "rising"
     },
     {
       "name": "Natural / environmental",
-      "score": 97,
-      "trend": "stable"
-    },
-    {
-      "name": "Supply chain & transportation",
-      "score": 96,
-      "trend": "stable"
+      "score": 98,
+      "trend": "rising"
     },
     {
       "name": "Critical infrastructure / cyber",
       "score": 93,
-      "trend": "stable"
+      "trend": "rising"
     },
     {
       "name": "Domestic institutional stress",
-      "score": 92,
-      "trend": "stable"
+      "score": 93,
+      "trend": "rising"
     }
   ],
-  "conflict_escalation": 98,
-  "coupling_score": 82,
-  "momentum_score": 62,
+  "conflict_escalation": 99,
+  "coupling_score": 78,
+  "momentum_score": 72,
   "confidence_score": 75,
   "confidence_level": "MODERATE",
-  "confidence_rationale": "Fresh, multi-source evidence covers major shipping, weather, trade, and health signals, though several systemic effects remain indirect or forward-looking. Evidence gate: 13 items, 9 sources, 5 Tier-A sources, 5/5 clusters.",
+  "confidence_rationale": "Fresh, high-quality reporting covers energy, shipping, trade and U.S. weather directly; several other domains rely on forward-looking or non-Americas evidence. Evidence gate: 12 items, 8 sources, 6 Tier-A sources, 5/5 clusters.",
   "preparedness_window": "Days to weeks",
-  "summary": "Severe maritime-energy disruption risk and active U.S. weather impacts remain the principal preparedness concerns; commercial traffic and food availability provide partial offsets.",
-  "primary_driver": "Constrained Hormuz/Gulf shipping and reduced oil flows, reinforced by maritime security incidents.",
+  "summary": "Severe, sustained energy-security and shipping disruption around Hormuz remains the main civilian-risk driver, with regional attacks raising escalation risk. Americas exposure is high through oil, freight and trade channels; current U.S. weather disruption is localized and short-term.",
+  "primary_driver": "Middle East conflict affecting oil infrastructure, shipping and Hormuz flows",
   "primary_stabilizers": [
-    "JMIC reported continuing tanker movement but persistent harassment and a tanker strike near the Strait of Hormuz, indicating constrained—not halted—commercial traffic.",
-    "China extended its pause on U.S.-specific gallium, germanium, and antimony restrictions, preserving licensed flows for semiconductor, defense, and energy supply chains through January.",
-    "The Bank of England says market spillovers remain limited and the UK banking system resilient, with high capital and liquidity levels.",
-    "The Thanksgiving storm was exiting Saturday, with drier conditions expected across the East despite lingering winds and coastal-flood warnings.",
-    "FAO said global food supplies remain generally ample, while warning that weather, logistics, policy uncertainty, and deteriorating fertilizer affordability are mounting risks."
+    "EIA reported third-quarter oil shipments through key Middle East chokepoints increased 19% as smaller vessels, ship-to-ship transfers and bypass infrastructure partly restored flows.",
+    "The EBA reports funding conditions remain broadly favourable and banks retain strong liquidity buffers, though stress could expose foreign-currency and collateral vulnerabilities.",
+    "U.S. officials declared the record cyclospora outbreak over in September, with recalled lettuce considered removed from the market."
   ],
   "domains": [
     {
       "key": "energy",
-      "threat": 98,
-      "impact": 95,
-      "americas_exposure": 98,
+      "threat": 99,
+      "impact": 96,
+      "americas_exposure": 99,
       "trend": "rising",
-      "rationale": "Hormuz blockade pressure and reported 20% oil-flow decline sustain acute price and availability risk despite continuing tanker movement.",
+      "rationale": "Hormuz oil flows reportedly fell about 20%, while attacks on Saudi oil infrastructure widen supply risk.",
       "name": "Energy security",
       "weight": 11
     },
     {
       "key": "military",
-      "threat": 98,
+      "threat": 99,
       "impact": 98,
-      "americas_exposure": 90,
+      "americas_exposure": 91,
       "trend": "rising",
-      "rationale": "A vessel disabled near Iranian ports, persistent harassment, a tanker strike, and a Gulf of Aden hijacking show active maritime conflict risk.",
+      "rationale": "Blockade enforcement and expanded regional deployments indicate active escalation.",
       "name": "Military / geopolitical",
       "weight": 10
     },
     {
       "key": "supply_chain",
-      "threat": 96,
+      "threat": 97,
       "impact": 94,
-      "americas_exposure": 96,
-      "trend": "stable",
-      "rationale": "Shipping-route security incidents and constrained Hormuz traffic sustain disruption; minerals pause and active commercial movement partly stabilize flows.",
+      "americas_exposure": 97,
+      "trend": "rising",
+      "rationale": "Constrained Hormuz flows and marine hazards pressure routing; alternative methods partly cushion flows.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
     {
       "key": "trade",
-      "threat": 86,
-      "impact": 78,
-      "americas_exposure": 87,
+      "threat": 89,
+      "impact": 79,
+      "americas_exposure": 89,
       "trend": "rising",
-      "rationale": "Proposed 15%–35% U.S. tariffs create direct pricing and sourcing uncertainty, though implementation effects are not yet established.",
+      "rationale": "Broad U.S. tariff proposals and disrupted regional shipping raise trade-cost and availability risk.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
@@ -109,17 +107,17 @@
       "impact": 82,
       "americas_exposure": 87,
       "trend": "stable",
-      "rationale": "Tariff uncertainty affects high-tech sourcing, while semiconductor exemptions and continued Chinese mineral flows limit immediate disruption.",
+      "rationale": "Mineral concentration and a limited FinCEN intrusion sustain risk, without evidence of broad service disruption.",
       "name": "Technology chokepoints",
       "weight": 7
     },
     {
       "key": "critical_infrastructure",
-      "threat": 87,
+      "threat": 88,
       "impact": 89,
       "americas_exposure": 93,
-      "trend": "stable",
-      "rationale": "U.S. flooding and snow caused hazardous roads and outages affecting about 10,000 Missouri households; conditions are improving in the East.",
+      "trend": "rising",
+      "rationale": "Attacks on Saudi oil and aviation infrastructure raise regional infrastructure risk; no broad Americas outage is evidenced.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
@@ -129,7 +127,7 @@
       "impact": 78,
       "americas_exposure": 87,
       "trend": "stable",
-      "rationale": "Energy and trade shocks remain spillover risks, but available evidence reports limited market spillovers and resilient UK banking.",
+      "rationale": "FinCEN isolated some systems, but officials reported no compromise of key databases; European liquidity remains resilient.",
       "name": "Financial-system stress",
       "weight": 10
     },
@@ -139,17 +137,17 @@
       "impact": 65,
       "americas_exposure": 82,
       "trend": "stable",
-      "rationale": "Global food supplies are reported generally ample, though logistics, weather, policy uncertainty, and fertilizer affordability remain risks.",
+      "rationale": "No fresh food-access disruption is evidenced; the cited U.S. outbreak has ended.",
       "name": "Food & agriculture",
       "weight": 8
     },
     {
       "key": "domestic",
-      "threat": 85,
-      "impact": 86,
-      "americas_exposure": 92,
-      "trend": "stable",
-      "rationale": "U.S. emergency declarations, hazardous travel, and storm impacts are observed, with the main storm exiting and conditions improving.",
+      "threat": 86,
+      "impact": 87,
+      "americas_exposure": 93,
+      "trend": "rising",
+      "rationale": "Heavy rain and aviation-weather planning are disrupting or constraining U.S. holiday travel recovery.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
@@ -159,85 +157,62 @@
       "impact": 62,
       "americas_exposure": 69,
       "trend": "stable",
-      "rationale": "No new evidence indicates material civilian disruption from civil unrest.",
+      "rationale": "No evidence of material civil-unrest disruption.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
     {
       "key": "public_health",
-      "threat": 82,
-      "impact": 84,
-      "americas_exposure": 78,
+      "threat": 81,
+      "impact": 83,
+      "americas_exposure": 77,
       "trend": "stable",
-      "rationale": "A cruise-ship norovirus outbreak affected 268 people, but evidence does not show wider community or health-system disruption.",
+      "rationale": "No current public-health access disruption is reported; the cited outbreak was declared over.",
       "name": "Public health / biological",
       "weight": 5
     },
     {
       "key": "natural",
       "threat": 96,
-      "impact": 94,
-      "americas_exposure": 97,
-      "trend": "stable",
-      "rationale": "Major rain, wind, coastal flooding, snow, travel disruption, and localized outages are observed; the eastern storm is moving out.",
+      "impact": 95,
+      "americas_exposure": 98,
+      "trend": "rising",
+      "rationale": "Heavy U.S. rainfall, thunderstorms, aviation weather and Gulf/Caribbean gales create active near-term disruption risk.",
       "name": "Natural / environmental",
       "weight": 5
     }
   ],
   "hard_triggers": [
     {
-      "type": "shipping_chokepoint_closure",
-      "verified": true,
-      "scope": "multinational",
-      "status": "active",
-      "summary": "Naval blockade pressure on Iranian ports, reported 20% lower oil flows, and persistent harassment indicate an active material constraint on Hormuz shipping, though traffic continues.",
-      "source_url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
-      "evidence_ids": [
-        "E2",
-        "E3"
-      ]
-    },
-    {
-      "type": "grid_outage",
+      "type": "transport_shutdown",
       "verified": true,
       "scope": "regional",
-      "status": "active",
-      "summary": "Snowstorm-related power outages affected about 10,000 households in southeast Missouri.",
-      "source_url": "https://www.weather.gov/pah/thankgiving2026snow",
-      "evidence_ids": [
-        "E11",
-        "E13"
-      ]
-    },
-    {
-      "type": "emergency_civil_order",
-      "verified": true,
-      "scope": "regional",
-      "status": "active",
-      "summary": "New Jersey and parts of New York declared states of emergency amid heavy rain, wind, and coastal flooding.",
-      "source_url": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c",
+      "status": "developing",
+      "summary": "Weather is generating aviation flow-planning constraints and hazardous Gulf/Caribbean marine conditions affecting travel and transport.",
+      "source_url": "https://apnews.com/article/3b69ca488898a3325505353f761c89db",
       "evidence_ids": [
         "E10",
-        "E13"
+        "E11",
+        "E12"
       ]
     }
   ],
-  "verified_hard_trigger_count": 3,
-  "severe_hard_trigger_count": 1,
+  "verified_hard_trigger_count": 1,
+  "severe_hard_trigger_count": 0,
   "score_calibration": {
-    "raw_score": 84,
-    "published_score": 84,
-    "previous_daily_anchor": 85,
+    "raw_score": 85,
+    "published_score": 85,
+    "previous_daily_anchor": 84,
     "rate_limit_applied": false,
-    "daily_rate_limit": null,
+    "daily_rate_limit": 6,
     "sustained_90_for_48h": false,
     "high_impact_domain_count": 10
   },
   "score_components": {
-    "global_threat_pressure": 88,
-    "observed_civilian_disruption": 84,
-    "coupling": 82,
-    "momentum": 62,
+    "global_threat_pressure": 89,
+    "observed_civilian_disruption": 85,
+    "coupling": 78,
+    "momentum": 72,
     "americas_exposure": 89
   },
   "drivers": [
@@ -252,12 +227,12 @@
       "note": ""
     },
     {
-      "name": "Natural / environmental",
+      "name": "Supply chain & transportation",
       "severity": "critical",
       "note": ""
     },
     {
-      "name": "Supply chain & transportation",
+      "name": "Natural / environmental",
       "severity": "critical",
       "note": ""
     },
@@ -274,53 +249,53 @@
   ],
   "areas_to_watch": [
     {
-      "name": "Hormuz and Gulf shipping",
+      "name": "Hormuz and Saudi energy infrastructure",
       "severity": "critical",
-      "why": "Blockade pressure, lower oil flows, harassment, and tanker-strike reporting could rapidly amplify fuel and supply-chain disruption."
+      "why": "Blockade-related shipping constraints, lower oil flows and attacks on oil, aviation and shipping assets could rapidly amplify energy and freight disruption."
     },
     {
-      "name": "U.S. storm recovery and residual flooding",
+      "name": "U.S. eastern aviation and Gulf/Caribbean transport",
       "severity": "high",
-      "why": "Localized outages, hazardous roads, and coastal-flood warnings may persist despite improving weather."
+      "why": "Heavy weather, aviation flow planning and gale conditions may delay travel and marine operations over the next several days."
     },
     {
-      "name": "Tariff implementation and retaliation",
+      "name": "Tariffs and critical-mineral supply",
       "severity": "high",
-      "why": "Proposed tariffs may raise costs and disrupt sourcing if enacted or met with countermeasures."
+      "why": "Broad proposed tariffs and concentrated mineral supply could raise costs and constrain industrial and technology supply chains."
     },
     {
-      "name": "Cruise-associated norovirus",
+      "name": "Financial-sector cyber dependencies",
       "severity": "medium",
-      "why": "The outbreak is material onboard but no evidence yet indicates broader public-health-system stress."
+      "why": "The FinCEN incident was limited, but common-provider dependencies remain a potential amplifier if outages spread."
     },
     {
-      "name": "Food and fertilizer logistics",
+      "name": "Food and public health",
       "severity": "medium",
-      "why": "Supplies remain ample, but weather, logistics, and fertilizer affordability risks are mounting."
+      "why": "No fresh access constraint is evidenced; monitor for new outbreaks or food-supply effects from wider transport disruption."
     }
   ],
   "signals": [
     {
-      "title": "Gulf of Aden cargo ship hijacked",
-      "summary": "Armed men hijacked a Panama-flagged, UAE-owned cargo ship in the Gulf of Aden, adding a confirmed security incident along a major shipping route.",
-      "url": "https://apnews.com/article/19eb404b1863bb84773a81a64eb307d1",
-      "source": "AP",
-      "published_at": "2026-11-28T00:00:00.000Z",
-      "category": "MILITARY",
-      "impact": "up"
-    },
-    {
-      "title": "Hormuz blockade pressure persists",
-      "summary": "The U.S. military said it disabled another vessel attempting to breach a naval blockade on Iranian ports, while oil flows reportedly fell about 20% in early November.",
+      "title": "Hormuz shipping remains constrained",
+      "summary": "U.S. forces disabled another ship attempting to breach the blockade on Iranian ports, while oil flows through Hormuz reportedly fell about 20% in November.",
       "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
-      "source": "AP",
+      "source": "Associated Press",
       "published_at": "2026-11-27T00:00:00.000Z",
       "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "U.S. proposes new partner tariffs",
-      "summary": "The United States proposed 15%–35% tariffs on 14 partners, while exempting some Taiwanese and South Korean semiconductors and high-tech goods.",
+      "title": "Saudi defenses reinforced after attacks",
+      "summary": "Pakistan said it will deploy troops to Saudi Arabia after Houthi attacks on Saudi military, aviation, oil infrastructure and shipping, widening regional escalation.",
+      "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a",
+      "source": "Associated Press",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "category": "MILITARY",
+      "impact": "up"
+    },
+    {
+      "title": "New U.S. tariff proposals",
+      "summary": "The U.S. proposed 15%–35% tariffs on economies representing roughly three-fifths of imports, while exempting some Taiwanese and South Korean semiconductors.",
       "url": "https://apnews.com/article/367083ea32f71fd7f70029ba7df66bf0",
       "source": "Associated Press",
       "published_at": "2026-11-25T00:00:00.000Z",
@@ -328,48 +303,48 @@
       "impact": "up"
     },
     {
-      "title": "Trading partners oppose tariff plans",
-      "summary": "China, Japan, and other partners protested proposed U.S. tariffs, increasing uncertainty for cross-border sourcing and pricing.",
-      "url": "https://apnews.com/article/b94a693004ad8f9b5e78f7aafb196a71a",
-      "source": "Associated Press",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "category": "TRADE",
+      "title": "Critical-mineral concentration remains acute",
+      "summary": "IEA identifies gallium, rare earths, graphite, tungsten, cobalt and germanium as highly vulnerable because supply is concentrated and substitution is limited.",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+      "source": "International Energy Agency",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "category": "SUPPLY",
       "impact": "up"
     },
     {
-      "title": "East Coast flooding disrupts roads",
-      "summary": "Heavy rain, wind, and coastal flooding affected much of the United States; New Jersey and parts of New York declared states of emergency.",
-      "url": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c",
+      "title": "FinCEN isolates systems after intrusion",
+      "summary": "FinCEN took some systems offline after unauthorized access to a limited subset; officials reported no evidence of compromise to Bank Secrecy Act or beneficial-ownership databases.",
+      "url": "https://www.streetinsider.com/Reuters/US%2BFinCEN%2Btakes%2Bsome%2Bsystems%2Boffline%2Bafter%2Bcyber%2Bincident%2C%2Bofficial%2Bsays/27399689.html",
+      "source": "Reuters",
+      "published_at": "2026-11-25T00:00:00.000Z",
+      "category": "TECH",
+      "impact": "up"
+    },
+    {
+      "title": "Eastern U.S. weather threatens travel",
+      "summary": "Heavy rain and thunderstorms were forecast across the eastern U.S., with additional heavy rainfall possible elsewhere, complicating Thanksgiving travel recovery.",
+      "url": "https://apnews.com/article/3b69ca488898a3325505353f761c89db",
       "source": "Associated Press",
-      "published_at": "2026-11-26T00:00:00.000Z",
+      "published_at": "2026-11-29T00:00:00.000Z",
       "category": "CIVIL",
       "impact": "up"
     },
     {
-      "title": "Missouri snowstorm causes outages",
-      "summary": "Snowfall of up to 11 inches caused hazardous roads and power outages affecting about 10,000 southeast Missouri households.",
-      "url": "https://www.weather.gov/pah/thankgiving2026snow",
-      "source": "National Weather Service",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "category": "CYBER",
+      "title": "FAA anticipates weather-related constraints",
+      "summary": "FAA planning identified wind, precipitation, snow, low visibility, and possible flow programs affecting eastern U.S., Caribbean, Mexico-linked, and western airports.",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11282026&advn=33",
+      "source": "Federal Aviation Administration",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "category": "CIVIL",
       "impact": "up"
     },
     {
-      "title": "Thanksgiving storm disruption",
-      "summary": "NOAA reported potent coastal storms bringing rain and snow likely to cause major holiday travel disruption across the United States.",
-      "url": "https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel",
-      "source": "NOAA",
-      "published_at": "2026-11-24T00:00:00.000Z",
+      "title": "Gulf and Caribbean marine hazards",
+      "summary": "A gale warning covered the western Gulf, while a cold front was forecast to move southeastward toward Florida and the northwest Caribbean through Monday.",
+      "url": "https://www.nhc.noaa.gov/text/refresh/MIATWDAT%2Bshtml/272305_MIATWDAT.shtml",
+      "source": "National Hurricane Center",
+      "published_at": "2026-11-29T00:00:00.000Z",
       "category": "NATURAL",
-      "impact": "up"
-    },
-    {
-      "title": "Norovirus outbreak on cruise",
-      "summary": "CDC recorded a norovirus outbreak affecting 233 passengers and 35 crew members aboard Caribbean Princess during its November voyage.",
-      "url": "https://www.cdc.gov/vessel-sanitation/cruise-ship-outbreaks/caribbean-princess-november-2026.html",
-      "source": "CDC",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "category": "HEALTH",
       "impact": "up"
     }
   ],
@@ -940,13 +915,23 @@
       "americas": 89,
       "conflict": 98,
       "momentum": 62
+    },
+    {
+      "date": "2026-11-29",
+      "preparedness": 85,
+      "raw_preparedness": 85,
+      "threat": 89,
+      "impact": 85,
+      "americas": 89,
+      "conflict": 99,
+      "momentum": 72
     }
   ],
   "evidence_quality": {
-    "evidence_count": 13,
-    "fresh_count": 12,
-    "unique_sources": 9,
-    "tier_a_sources": 5,
+    "evidence_count": 12,
+    "fresh_count": 10,
+    "unique_sources": 8,
+    "tier_a_sources": 6,
     "clusters": 5,
     "domains_covered": 11,
     "confidence_cap": 75,
@@ -955,75 +940,78 @@
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Gulf of Aden cargo ship hijacked",
-      "source": "AP",
-      "url": "https://apnews.com/article/19eb404b1863bb84773a81a64eb307d1",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-11-28T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "military",
-        "supply_chain"
-      ],
-      "geography": "Gulf of Aden; Somalia",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "Armed men hijacked a Panama-flagged, UAE-owned cargo ship in the Gulf of Aden, adding a confirmed security incident along a major shipping route.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E2",
-      "title": "Hormuz blockade pressure persists",
-      "source": "AP",
+      "title": "Hormuz shipping remains constrained",
+      "source": "Associated Press",
       "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
       "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-11-27T00:00:00.000Z",
-      "age_days": 1,
+      "age_days": 2,
       "cluster": "military_energy_shipping",
       "domains": [
         "military",
         "energy",
-        "supply_chain"
+        "supply_chain",
+        "trade"
       ],
-      "geography": "Strait of Hormuz; Gulf of Oman",
+      "geography": "Strait of Hormuz; Iran",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "The U.S. military said it disabled another vessel attempting to breach a naval blockade on Iranian ports, while oil flows reportedly fell about 20% in early November.",
+      "fact": "U.S. forces disabled another ship attempting to breach the blockade on Iranian ports, while oil flows through Hormuz reportedly fell about 20% in November.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E2",
+      "title": "Saudi defenses reinforced after attacks",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "military_energy_shipping",
+      "domains": [
+        "military",
+        "energy",
+        "critical_infrastructure",
+        "trade"
+      ],
+      "geography": "Saudi Arabia; Yemen",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "Pakistan said it will deploy troops to Saudi Arabia after Houthi attacks on Saudi military, aviation, oil infrastructure and shipping, widening regional escalation.",
       "americas_relevant": true
     },
     {
       "id": "E3",
-      "title": "Commercial traffic remains active",
-      "source": "UKMTO/JMIC",
-      "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf",
-      "source_domain": "ukmto.org",
-      "source_tier": "C",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "age_days": 2,
+      "title": "Alternative routing cushions flows",
+      "source": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68485",
+      "source_domain": "eia.gov",
+      "source_tier": "A",
+      "published_at": "2026-11-19T00:00:00.000Z",
+      "age_days": 10,
       "cluster": "military_energy_shipping",
       "domains": [
         "energy",
-        "military",
-        "supply_chain"
+        "supply_chain",
+        "trade"
       ],
-      "geography": "Strait of Hormuz; United Arab Emirates",
+      "geography": "Middle East chokepoints",
       "evidence_type": "stabilizer",
       "materiality": "medium",
-      "fact": "JMIC reported continuing tanker movement but persistent harassment and a tanker strike near the Strait of Hormuz, indicating constrained—not halted—commercial traffic.",
+      "fact": "EIA reported third-quarter oil shipments through key Middle East chokepoints increased 19% as smaller vessels, ship-to-ship transfers and bypass infrastructure partly restored flows.",
       "americas_relevant": true
     },
     {
       "id": "E4",
-      "title": "U.S. proposes new partner tariffs",
+      "title": "New U.S. tariff proposals",
       "source": "Associated Press",
       "url": "https://apnews.com/article/367083ea32f71fd7f70029ba7df66bf0",
       "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-11-25T00:00:00.000Z",
-      "age_days": 3,
+      "age_days": 4,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
@@ -1031,192 +1019,171 @@
         "technology"
       ],
       "geography": "United States and major trading partners",
-      "evidence_type": "observed",
+      "evidence_type": "forward",
       "materiality": "high",
-      "fact": "The United States proposed 15%–35% tariffs on 14 partners, while exempting some Taiwanese and South Korean semiconductors and high-tech goods.",
+      "fact": "The U.S. proposed 15%–35% tariffs on economies representing roughly three-fifths of imports, while exempting some Taiwanese and South Korean semiconductors.",
       "americas_relevant": true
     },
     {
       "id": "E5",
-      "title": "Trading partners oppose tariff plans",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/b94a693004ad8f9b5e78f7aafb196a71a",
-      "source_domain": "apnews.com",
+      "title": "Critical-mineral concentration remains acute",
+      "source": "International Energy Agency",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+      "source_domain": "iea.org",
       "source_tier": "A",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "age_days": 2,
-      "cluster": "trade_supply_technology",
-      "domains": [
-        "trade",
-        "supply_chain"
-      ],
-      "geography": "Asia, Europe, and United States",
-      "evidence_type": "forward",
-      "materiality": "medium",
-      "fact": "China, Japan, and other partners protested proposed U.S. tariffs, increasing uncertainty for cross-border sourcing and pricing.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E6",
-      "title": "China extends minerals suspension",
-      "source": "S&P Global",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027",
-      "source_domain": "spglobal.com",
-      "source_tier": "C",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "age_days": 4,
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "trade_supply_technology",
       "domains": [
         "supply_chain",
-        "technology",
-        "trade"
+        "trade",
+        "technology"
       ],
-      "geography": "China and United States",
-      "evidence_type": "stabilizer",
+      "geography": "Global",
+      "evidence_type": "observed",
       "materiality": "high",
-      "fact": "China extended its pause on U.S.-specific gallium, germanium, and antimony restrictions, preserving licensed flows for semiconductor, defense, and energy supply chains through January.",
+      "fact": "IEA identifies gallium, rare earths, graphite, tungsten, cobalt and germanium as highly vulnerable because supply is concentrated and substitution is limited.",
       "americas_relevant": true
     },
     {
       "id": "E7",
-      "title": "UK financial resilience maintained",
+      "title": "FinCEN isolates systems after intrusion",
+      "source": "Reuters",
+      "url": "https://www.streetinsider.com/Reuters/US%2BFinCEN%2Btakes%2Bsome%2Bsystems%2Boffline%2Bafter%2Bcyber%2Bincident%2C%2Bofficial%2Bsays/27399689.html",
+      "source_domain": "streetinsider.com",
+      "source_tier": "C",
+      "published_at": "2026-11-25T00:00:00.000Z",
+      "age_days": 4,
+      "cluster": "cyber_infrastructure_finance",
+      "domains": [
+        "technology",
+        "financial"
+      ],
+      "geography": "United States",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "FinCEN took some systems offline after unauthorized access to a limited subset; officials reported no evidence of compromise to Bank Secrecy Act or beneficial-ownership databases.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E8",
+      "title": "BoE flags financial cyber dependencies",
       "source": "Bank of England",
       "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
       "source_domain": "bankofengland.co.uk",
       "source_tier": "C",
       "published_at": "2026-11-26T00:00:00.000Z",
-      "age_days": 2,
+      "age_days": 3,
+      "cluster": "cyber_infrastructure_finance",
+      "domains": [
+        "technology",
+        "financial",
+        "critical_infrastructure"
+      ],
+      "geography": "United Kingdom",
+      "evidence_type": "forward",
+      "materiality": "medium",
+      "fact": "The Bank of England says common cloud and software-provider failures could disrupt multiple financial firms, while recent Microsoft and Google incidents had no severe systemic impact.",
+      "americas_relevant": false
+    },
+    {
+      "id": "E9",
+      "title": "Bank funding remains broadly resilient",
+      "source": "European Banking Authority",
+      "url": "https://eba.europa.eu/sites/default/files/2026-11/828f300c-6a34-45c0-bbad-82ea626bf8fa/Risk%20Assessment%20Report%20-%20Autumn%202026_0.pdf",
+      "source_domain": "eba.europa.eu",
+      "source_tier": "A",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "age_days": 3,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "financial",
         "technology"
       ],
-      "geography": "United Kingdom",
+      "geography": "European Union",
       "evidence_type": "stabilizer",
-      "materiality": "high",
-      "fact": "The Bank of England says market spillovers remain limited and the UK banking system resilient, with high capital and liquidity levels.",
+      "materiality": "medium",
+      "fact": "The EBA reports funding conditions remain broadly favourable and banks retain strong liquidity buffers, though stress could expose foreign-currency and collateral vulnerabilities.",
       "americas_relevant": false
     },
     {
       "id": "E10",
-      "title": "East Coast flooding disrupts roads",
+      "title": "Eastern U.S. weather threatens travel",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c",
+      "url": "https://apnews.com/article/3b69ca488898a3325505353f761c89db",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "age_days": 2,
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "americas_civil",
       "domains": [
         "domestic",
-        "critical_infrastructure",
         "natural"
       ],
       "geography": "United States",
       "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "Heavy rain, wind, and coastal flooding affected much of the United States; New Jersey and parts of New York declared states of emergency.",
+      "materiality": "medium",
+      "fact": "Heavy rain and thunderstorms were forecast across the eastern U.S., with additional heavy rainfall possible elsewhere, complicating Thanksgiving travel recovery.",
       "americas_relevant": true
     },
     {
       "id": "E11",
-      "title": "Missouri snowstorm causes outages",
-      "source": "National Weather Service",
-      "url": "https://www.weather.gov/pah/thankgiving2026snow",
-      "source_domain": "weather.gov",
+      "title": "FAA anticipates weather-related constraints",
+      "source": "Federal Aviation Administration",
+      "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11282026&advn=33",
+      "source_domain": "fly.faa.gov",
       "source_tier": "A",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "age_days": 2,
-      "cluster": "americas_civil",
-      "domains": [
-        "critical_infrastructure",
-        "domestic",
-        "natural"
-      ],
-      "geography": "United States",
-      "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "Snowfall of up to 11 inches caused hazardous roads and power outages affecting about 10,000 southeast Missouri households.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E12",
-      "title": "Storm impacts easing",
-      "source": "National Weather Service Weather Prediction Center",
-      "url": "https://www.wpc.ncep.noaa.gov/?pubDate=20260620",
-      "source_domain": "wpc.ncep.noaa.gov",
-      "source_tier": "A",
-      "published_at": "2026-11-27T00:00:00.000Z",
+      "published_at": "2026-11-28T00:00:00.000Z",
       "age_days": 1,
       "cluster": "americas_civil",
       "domains": [
         "domestic",
-        "natural",
-        "critical_infrastructure"
+        "natural"
       ],
-      "geography": "Eastern United States",
-      "evidence_type": "stabilizer",
+      "geography": "United States and Caribbean",
+      "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "The Thanksgiving storm was exiting Saturday, with drier conditions expected across the East despite lingering winds and coastal-flood warnings.",
+      "fact": "FAA planning identified wind, precipitation, snow, low visibility, and possible flow programs affecting eastern U.S., Caribbean, Mexico-linked, and western airports.",
       "americas_relevant": true
     },
     {
-      "id": "E13",
-      "title": "Thanksgiving storm disruption",
-      "source": "NOAA",
-      "url": "https://www.noaa.gov/news/thanksgiving-week-weather-potent-coastal-storms-rain-and-snow-to-impact-travel",
-      "source_domain": "noaa.gov",
+      "id": "E12",
+      "title": "Gulf and Caribbean marine hazards",
+      "source": "National Hurricane Center",
+      "url": "https://www.nhc.noaa.gov/text/refresh/MIATWDAT%2Bshtml/272305_MIATWDAT.shtml",
+      "source_domain": "nhc.noaa.gov",
       "source_tier": "A",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "age_days": 4,
-      "cluster": "food_health_natural",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "americas_civil",
       "domains": [
         "natural",
-        "domestic"
+        "supply_chain"
       ],
-      "geography": "United States",
-      "evidence_type": "observed",
+      "geography": "Gulf of Mexico, Caribbean, Central America",
+      "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "NOAA reported potent coastal storms bringing rain and snow likely to cause major holiday travel disruption across the United States.",
+      "fact": "A gale warning covered the western Gulf, while a cold front was forecast to move southeastward toward Florida and the northwest Caribbean through Monday.",
       "americas_relevant": true
     },
     {
       "id": "E14",
-      "title": "Norovirus outbreak on cruise",
-      "source": "CDC",
-      "url": "https://www.cdc.gov/vessel-sanitation/cruise-ship-outbreaks/caribbean-princess-november-2026.html",
-      "source_domain": "cdc.gov",
+      "title": "Earlier cyclospora outbreak ended",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/9b2c348b2f378b7554b2abfbf1780550",
+      "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "age_days": 4,
-      "cluster": "food_health_natural",
-      "domains": [
-        "public_health"
-      ],
-      "geography": "Caribbean Princess cruise",
-      "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "CDC recorded a norovirus outbreak affecting 233 passengers and 35 crew members aboard Caribbean Princess during its November voyage.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E15",
-      "title": "Food supplies remain ample",
-      "source": "FAO",
-      "url": "https://www.fao.org/newsroom/detail/fao-food-outlook--global-food-commodity-supplies-remain-generally-ample--but-risks-are-mounting",
-      "source_domain": "fao.org",
-      "source_tier": "C",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "age_days": 9,
+      "published_at": "2026-09-11T00:00:00.000Z",
+      "age_days": 79,
       "cluster": "food_health_natural",
       "domains": [
         "food",
-        "supply_chain"
+        "public_health"
       ],
-      "geography": "Global",
+      "geography": "United States",
       "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "FAO said global food supplies remain generally ample, while warning that weather, logistics, policy uncertainty, and deteriorating fertilizer affordability are mounting risks.",
+      "materiality": "low",
+      "fact": "U.S. officials declared the record cyclospora outbreak over in September, with recalled lettuce considered removed from the market.",
       "americas_relevant": true
     }
   ],
@@ -1224,8 +1191,8 @@
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
     "web_search_calls": 6,
-    "estimated_run_cost_usd": 0.099893,
-    "estimated_period_spend_usd": 7.499396,
+    "estimated_run_cost_usd": 0.09864,
+    "estimated_period_spend_usd": 7.598037,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },
