@@ -2,18 +2,18 @@
   "schema_version": 5,
   "engine_version": "5.3",
   "data_status": "VERIFIED",
-  "as_of": "2026-11-30",
-  "updated_at": "2026-12-01T01:58:31.082Z",
-  "last_successful_update": "2026-12-01T01:58:31.082Z",
-  "preparedness_urgency": 87,
-  "raw_preparedness_urgency": 87,
+  "as_of": "2026-12-02",
+  "updated_at": "2026-12-02T10:50:35.620Z",
+  "last_successful_update": "2026-12-02T10:50:35.620Z",
+  "preparedness_urgency": 88,
+  "raw_preparedness_urgency": 88,
   "preparedness_stage": "HIGH ALERT",
   "global_threat_pressure": 90,
   "leading_threat_pressure": 90,
   "observed_civilian_disruption": 86,
   "americas_exposure": 90,
   "americas_stage": "SEVERE",
-  "americas_summary": "The Americas face direct exposure to elevated shipping and energy costs, cobalt and China-related technology supply risks, U.S. storm recovery and impending Southern California flooding, food insecurity in Central America, and H5N1 cases in Washington.",
+  "americas_summary": "Americas exposure remains very high through oil and shipping effects, China-linked supply risks, cyber exposure, Southern California/Tijuana flooding, and localized cartel violence in Mexico.",
   "americas_components": [
     {
       "name": "Energy security",
@@ -48,17 +48,18 @@
   ],
   "conflict_escalation": 99,
   "coupling_score": 86,
-  "momentum_score": 77,
+  "momentum_score": 83,
   "confidence_score": 75,
   "confidence_level": "MODERATE",
-  "confidence_rationale": "Fresh, multi-cluster evidence includes several Tier A sources and direct observed impacts; some systemic financial and mineral-policy detail relies on Tier C reporting. Evidence gate: 15 items, 7 sources, 4 Tier-A sources, 5/5 clusters.",
+  "confidence_rationale": "Fresh, high-materiality reporting from multiple Tier A sources covers all domains; several risks remain forward-looking or geographically indirect. Evidence gate: 14 items, 7 sources, 4 Tier-A sources, 5/5 clusters.",
   "preparedness_window": "Days to weeks",
-  "summary": "Severe, multi-domain disruption persists: Gulf maritime constraints, mineral-supply shocks, Ukraine energy attacks, U.S. storm impacts, and active health emergencies. Americas exposure remains high through energy, trade, critical inputs, weather, and disease monitoring.",
-  "primary_driver": "Reinforcing global transport/energy disruption and critical-mineral supply constraints, with concurrent U.S. weather and public-health impacts.",
+  "summary": "Severe, multi-domain disruption remains led by conflict-related energy and shipping constraints, while localized Americas flooding and violence add direct regional impacts. Technology/trade and payment risks remain elevated but show partial stabilizers.",
+  "primary_driver": "Conflict-related energy and maritime disruption",
   "primary_stabilizers": [
-    "China extended through January 27, 2027, its suspension of U.S.-bound export restrictions on gallium, germanium, antimony, and superhard materials.",
-    "The Bank of England says UK financial-system resilience remains strong, with limited market spillovers despite higher yields, volatility, and intensified sovereign-debt concerns.",
-    "Following a magnitude-5.1 Aleutian earthquake, NOAA reported no tsunami warning, advisory, watch, or threat for Alaska, British Columbia, or the U.S. West Coast."
+    "China extended its suspension of U.S.-specific export controls on gallium, germanium, antimony and related materials through January 2027, easing immediate supply risk.",
+    "The Federal Reserve finalized rules allowing FedNow participants to use intermediaries for international payment legs, supporting additional payment-routing resilience.",
+    "A magnitude-6.8 earthquake shook southern Mexico and Guatemala, but initial assessments reported no major damage or casualties.",
+    "The World Bank reports global agriculture, cereal, and export price indices fell 5%, 7%, and 4%, respectively, since its October update."
   ],
   "domains": [
     {
@@ -67,7 +68,7 @@
       "impact": 96,
       "americas_exposure": 99,
       "trend": "rising",
-      "rationale": "Gulf blockade enforcement and disrupted routes sustain high energy-shipping and insurance risk.",
+      "rationale": "Gulf crude flows remain about 20% below prewar levels amid attacks and payment delays.",
       "name": "Energy security",
       "weight": 11
     },
@@ -77,7 +78,7 @@
       "impact": 98,
       "americas_exposure": 91,
       "trend": "rising",
-      "rationale": "Active Gulf blockade enforcement and continued strikes on Ukrainian energy facilities.",
+      "rationale": "Attacks affecting Gulf flows and a cargo-ship sinking show widening maritime conflict risk.",
       "name": "Military / geopolitical",
       "weight": 10
     },
@@ -87,7 +88,7 @@
       "impact": 95,
       "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "Maritime disruption and Congo's cobalt-export suspension constrain key industrial supply routes.",
+      "rationale": "Reduced Gulf flows, shipping attacks, and prospective China countermeasures sustain disruption risk.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
@@ -97,7 +98,7 @@
       "impact": 82,
       "americas_exposure": 91,
       "trend": "rising",
-      "rationale": "Blockade effects, cobalt suspension, and U.S.-China operating risks impair trade conditions.",
+      "rationale": "Maritime attacks and export-control uncertainty persist, partly offset by the minerals-control pause.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
@@ -107,7 +108,7 @@
       "impact": 83,
       "americas_exposure": 89,
       "trend": "rising",
-      "rationale": "Cobalt restrictions and common-provider cyber risk increase technology-sector vulnerability.",
+      "rationale": "Robot controls, possible Chinese countermeasures, cyber risk, and Canadian intrusion sustain exposure.",
       "name": "Technology chokepoints",
       "weight": 7
     },
@@ -117,7 +118,7 @@
       "impact": 90,
       "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "Ukraine attacks, U.S. storm recovery, and cyber dependency risks show infrastructure strain.",
+      "rationale": "Flooding caused road disruption in Southern California/Tijuana; cyber intrusion affected Canadian government systems.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
@@ -127,7 +128,7 @@
       "impact": 78,
       "americas_exposure": 87,
       "trend": "stable",
-      "rationale": "Cyber concentration risk persists, while UK resilience evidence limits observed spillover concerns.",
+      "rationale": "Payment-system failure is a major identified risk, but no active payment outage is reported and FedNow resilience expanded.",
       "name": "Financial-system stress",
       "weight": 10
     },
@@ -137,7 +138,7 @@
       "impact": 67,
       "americas_exposure": 84,
       "trend": "rising",
-      "rationale": "FAO/WFP projects worsening insecurity in Central America's Dry Corridor; H5N1 adds food-system monitoring pressure.",
+      "rationale": "El Niño raises projected food insecurity in the Central American Dry Corridor, despite moderating global food prices.",
       "name": "Food & agriculture",
       "weight": 8
     },
@@ -147,17 +148,17 @@
       "impact": 88,
       "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "U.S. storm rescues, flooding, outages, and approaching Southern California heavy rainfall raise near-term demands.",
+      "rationale": "Flood impacts in the U.S./Mexico border region and cartel violence in Zacatecas create direct localized disruption.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
     {
       "key": "civil_unrest",
-      "threat": 66,
-      "impact": 62,
-      "americas_exposure": 69,
-      "trend": "stable",
-      "rationale": "No new evidence of material civilian unrest disruption.",
+      "threat": 68,
+      "impact": 66,
+      "americas_exposure": 71,
+      "trend": "rising",
+      "rationale": "Multiple car bombs amid cartel turf violence indicate acute localized public-safety disruption in Mexico.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
@@ -167,7 +168,7 @@
       "impact": 85,
       "americas_exposure": 80,
       "trend": "rising",
-      "rationale": "Washington H5N1 cases include a death; Ebola emergency remains severe abroad, without evidence of broader spread to the Americas.",
+      "rationale": "High Ebola transmission and deaths continue in DRC with stated international-spread risk.",
       "name": "Public health / biological",
       "weight": 5
     },
@@ -177,7 +178,7 @@
       "impact": 95,
       "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "Recent East Coast flooding and imminent Southern California heavy-rain risk sustain high disruption potential.",
+      "rationale": "Severe flooding and mudslides are actively disrupting Southern California and Tijuana; El Niño raises regional food-related climate risk.",
       "name": "Natural / environmental",
       "weight": 5
     }
@@ -186,9 +187,9 @@
   "verified_hard_trigger_count": 0,
   "severe_hard_trigger_count": 0,
   "score_calibration": {
-    "raw_score": 87,
-    "published_score": 87,
-    "previous_daily_anchor": 85,
+    "raw_score": 88,
+    "published_score": 88,
+    "previous_daily_anchor": 87,
     "rate_limit_applied": false,
     "daily_rate_limit": 3,
     "sustained_90_for_48h": false,
@@ -198,7 +199,7 @@
     "global_threat_pressure": 90,
     "observed_civilian_disruption": 86,
     "coupling": 86,
-    "momentum": 77,
+    "momentum": 83,
     "americas_exposure": 90
   },
   "drivers": [
@@ -235,102 +236,93 @@
   ],
   "areas_to_watch": [
     {
-      "name": "Gulf maritime routes and energy logistics",
+      "name": "Persian Gulf and connected oil markets",
       "severity": "critical",
-      "why": "Active blockade enforcement and elevated shipping/insurance costs can amplify fuel and goods disruption."
+      "why": "Below-prewar crude flows, attacks, and payment delays could rapidly intensify energy and logistics disruption."
     },
     {
-      "name": "Critical minerals and technology supply chains",
+      "name": "Southern California–Tijuana corridor",
       "severity": "high",
-      "why": "Congo's cobalt-export suspension coincides with elevated U.S.-China operational risks."
+      "why": "Active flooding and mudslides are disrupting roads and public safety."
     },
     {
-      "name": "U.S. weather impacts",
+      "name": "China–U.S. strategic supply chains",
       "severity": "high",
-      "why": "East Coast recovery continues while Southern California faces elevated flood-response demand."
+      "why": "Robot controls and threatened countermeasures could constrain technology and relocation efforts."
     },
     {
-      "name": "Public-health surveillance",
+      "name": "Central American Dry Corridor",
       "severity": "high",
-      "why": "H5N1 fatalities in Washington and the continuing Ebola emergency warrant close monitoring."
+      "why": "El Niño is projected to worsen acute food insecurity through May 2027."
     },
     {
-      "name": "Central American food security",
+      "name": "DRC Ebola outbreak",
       "severity": "high",
-      "why": "FAO/WFP projects worsening acute food insecurity in the Dry Corridor through May 2027."
+      "why": "WHO reports continued high transmission, deaths, and international-spread risk."
     }
   ],
   "signals": [
     {
-      "title": "Ukraine energy sites hit",
-      "summary": "Russia struck energy facilities in six Ukrainian regions, continuing a campaign threatening winter power reliability.",
-      "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3",
-      "source": "AP",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "category": "MILITARY",
-      "impact": "up"
-    },
-    {
-      "title": "Gulf shipping blockade enforcement",
-      "summary": "U.S. forces disabled a merchant ship attempting to breach a blockade of Iranian ports; Iran warned ships against unauthorized passage.",
-      "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
-      "source": "AP",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "category": "MILITARY",
-      "impact": "up"
-    },
-    {
-      "title": "Maritime disruption persists",
-      "summary": "OPEC+ members cited attacks on energy infrastructure and disrupted maritime routes, warning that shipping and insurance costs remain exceptionally high.",
-      "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa",
-      "source": "AP",
-      "published_at": "2026-11-29T00:00:00.000Z",
+      "title": "Gulf oil flows remain below prewar levels",
+      "summary": "November Gulf crude flows averaged about 13 million barrels per day, roughly 80% of prewar exports, while attacks and payment delays leave supply vulnerable.",
+      "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481",
+      "source": "Associated Press",
+      "published_at": "2026-12-01T00:00:00.000Z",
       "category": "ENERGY",
       "impact": "up"
     },
     {
-      "title": "Congo suspends cobalt exports",
-      "summary": "Congo suspended cobalt exports beginning November 30; as the dominant producer, the move threatens battery, electronics, and electric-vehicle supply chains.",
-      "url": "https://apnews.com/article/8940b18155b090c03e74aefe30f0ecb5",
-      "source": "AP",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "category": "SUPPLY",
+      "title": "Commercial shipping faces continuing attacks",
+      "summary": "A sanctioned Russian cargo ship reportedly sank after attacks by fast boats and drones, extending conflict-related risks beyond established war zones.",
+      "url": "https://apnews.com/article/0d2ee0c9ff87d0b48421407c891a2af3",
+      "source": "Associated Press",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "U.S. warns companies on China exposure",
-      "summary": "The U.S. warned companies that Chinese measures could expose proprietary information, assets, travel, and semiconductor-related intellectual property to heightened legal and operational risks.",
+      "title": "China tightens robot export controls",
+      "summary": "China introduced export controls on some advanced robots, underscoring robotics’ growing treatment as a strategic technology alongside semiconductors and AI.",
+      "url": "https://apnews.com/article/5c50feae62b29f1343907cf921716242",
+      "source": "Associated Press",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "category": "TRADE",
+      "impact": "up"
+    },
+    {
+      "title": "U.S. warns firms over China risks",
+      "summary": "The U.S. warned companies that Chinese countermeasures could restrict supply-chain relocation and penalize compliance with foreign sanctions or export controls.",
       "url": "https://apnews.com/article/15c8a251dd64e1de31eb6e3f72e9b8a0",
-      "source": "AP",
+      "source": "Associated Press",
       "published_at": "2026-11-30T00:00:00.000Z",
       "category": "TRADE",
       "impact": "up"
     },
     {
-      "title": "UK benefits department cyberattack",
-      "summary": "The UK Department for Work and Pensions confirmed a deliberate cyberattack and temporarily took systems offline, affecting an agency that pays benefits to millions.",
-      "url": "https://apnews.com/article/7ea75dd0b1b54f2ec7242cb9b8fa6c1d",
+      "title": "Payment-system cyber risk",
+      "summary": "More than 70% of surveyed central banks said a 24-hour failure of key payment systems would pose a critical or significant financial-stability threat.",
+      "url": "https://www.investing.com/news/stock-market-news/central-banks-concerned-about-global-payments-systems-attacks-study-shows-5058983",
+      "source": "Reuters via Investing.com",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "category": "FINANCE",
+      "impact": "up"
+    },
+    {
+      "title": "Canadian government cyberattack",
+      "summary": "Canada reported unauthorized access affecting approximately 125,000 foreign-ministry documents, but no payment, banking, or essential-service disruption was reported.",
+      "url": "https://apnews.com/article/4cc18333bebf1a7a27f72a5de243c35c",
       "source": "Associated Press",
-      "published_at": "2026-11-28T00:00:00.000Z",
+      "published_at": "2026-12-01T00:00:00.000Z",
       "category": "TECH",
       "impact": "up"
     },
     {
-      "title": "Common-provider cyber exposure",
-      "summary": "The Bank of England warns that failures or cyber incidents at common cloud and technology providers could disrupt multiple financial firms and essential payment services simultaneously.",
-      "url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026",
-      "source": "Bank of England",
-      "published_at": "2026-11-25T00:00:00.000Z",
-      "category": "TECH",
-      "impact": "up"
-    },
-    {
-      "title": "East Coast storm disruption",
-      "summary": "Thanksgiving storms caused water rescues from New York to Virginia, while power restoration and cleanup continued after flooding and damaging winds.",
-      "url": "https://apnews.com/article/bbf9dad3076a69b9bd18b7c0c80490ad",
-      "source": "AP",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "category": "CIVIL",
+      "title": "Southern California flooding",
+      "summary": "Torrential rain caused mudslides, widespread flooding, stranded motorists, a presumed death, and road disruption across Southern California and Tijuana.",
+      "url": "https://apnews.com/article/2c208c75568c69a15bdf73b9cf826a78",
+      "source": "Associated Press",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "category": "NATURAL",
       "impact": "up"
     }
   ],
@@ -921,134 +913,122 @@
       "americas": 90,
       "conflict": 99,
       "momentum": 77
+    },
+    {
+      "date": "2026-12-02",
+      "preparedness": 88,
+      "raw_preparedness": 88,
+      "threat": 90,
+      "impact": 86,
+      "americas": 90,
+      "conflict": 99,
+      "momentum": 83
     }
   ],
   "evidence_quality": {
-    "evidence_count": 15,
-    "fresh_count": 12,
+    "evidence_count": 14,
+    "fresh_count": 10,
     "unique_sources": 7,
     "tier_a_sources": 4,
     "clusters": 5,
-    "domains_covered": 11,
+    "domains_covered": 12,
     "confidence_cap": 75,
     "publishable": true
   },
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Ukraine energy sites hit",
-      "source": "AP",
-      "url": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3",
+      "title": "Gulf oil flows remain below prewar levels",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "military",
-        "energy",
-        "critical_infrastructure"
-      ],
-      "geography": "Ukraine",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "Russia struck energy facilities in six Ukrainian regions, continuing a campaign threatening winter power reliability.",
-      "americas_relevant": false
-    },
-    {
-      "id": "E2",
-      "title": "Gulf shipping blockade enforcement",
-      "source": "AP",
-      "url": "https://apnews.com/article/800620518a351282f098faa9381b3375",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "age_days": 3,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "military",
-        "energy",
-        "supply_chain",
-        "trade"
-      ],
-      "geography": "Gulf of Oman / Iran",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "U.S. forces disabled a merchant ship attempting to breach a blockade of Iranian ports; Iran warned ships against unauthorized passage.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E3",
-      "title": "Maritime disruption persists",
-      "source": "AP",
-      "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-11-29T00:00:00.000Z",
+      "published_at": "2026-12-01T00:00:00.000Z",
       "age_days": 1,
       "cluster": "military_energy_shipping",
       "domains": [
         "energy",
+        "military",
+        "supply_chain"
+      ],
+      "geography": "Persian Gulf",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "November Gulf crude flows averaged about 13 million barrels per day, roughly 80% of prewar exports, while attacks and payment delays leave supply vulnerable.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E2",
+      "title": "Commercial shipping faces continuing attacks",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/0d2ee0c9ff87d0b48421407c891a2af3",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "age_days": 1,
+      "cluster": "military_energy_shipping",
+      "domains": [
+        "military",
         "supply_chain",
         "trade"
       ],
-      "geography": "Global / Gulf routes",
-      "evidence_type": "forward",
-      "materiality": "medium",
-      "fact": "OPEC+ members cited attacks on energy infrastructure and disrupted maritime routes, warning that shipping and insurance costs remain exceptionally high.",
+      "geography": "Mediterranean Sea",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "A sanctioned Russian cargo ship reportedly sank after attacks by fast boats and drones, extending conflict-related risks beyond established war zones.",
       "americas_relevant": true
     },
     {
       "id": "E4",
-      "title": "Congo suspends cobalt exports",
-      "source": "AP",
-      "url": "https://apnews.com/article/8940b18155b090c03e74aefe30f0ecb5",
+      "title": "China tightens robot export controls",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/5c50feae62b29f1343907cf921716242",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "trade_supply_technology",
-      "domains": [
-        "supply_chain",
-        "trade",
-        "technology"
-      ],
-      "geography": "Democratic Republic of the Congo / global",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "Congo suspended cobalt exports beginning November 30; as the dominant producer, the move threatens battery, electronics, and electric-vehicle supply chains.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E5",
-      "title": "U.S. warns companies on China exposure",
-      "source": "AP",
-      "url": "https://apnews.com/article/15c8a251dd64e1de31eb6e3f72e9b8a0",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "age_days": 0,
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
         "technology",
         "supply_chain"
       ],
-      "geography": "United States / China",
+      "geography": "China / United States",
+      "evidence_type": "forward",
+      "materiality": "medium",
+      "fact": "China introduced export controls on some advanced robots, underscoring robotics’ growing treatment as a strategic technology alongside semiconductors and AI.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E5",
+      "title": "U.S. warns firms over China risks",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/15c8a251dd64e1de31eb6e3f72e9b8a0",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "age_days": 2,
+      "cluster": "trade_supply_technology",
+      "domains": [
+        "trade",
+        "technology",
+        "supply_chain"
+      ],
+      "geography": "China / United States",
       "evidence_type": "forward",
       "materiality": "high",
-      "fact": "The U.S. warned companies that Chinese measures could expose proprietary information, assets, travel, and semiconductor-related intellectual property to heightened legal and operational risks.",
+      "fact": "The U.S. warned companies that Chinese countermeasures could restrict supply-chain relocation and penalize compliance with foreign sanctions or export controls.",
       "americas_relevant": true
     },
     {
       "id": "E6",
-      "title": "China extends mineral-export suspension",
-      "source": "Voice of America, citing Reuters",
-      "url": "https://www.voanews.com/amp/china-extends-suspension-period-for-its-ban-on-export-of-critical-minerals-to-us-20261126/8228334",
-      "source_domain": "voanews.com",
+      "title": "Critical-mineral export pause extended",
+      "source": "S&P Global",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027",
+      "source_domain": "spglobal.com",
       "source_tier": "C",
       "published_at": "2026-11-26T00:00:00.000Z",
-      "age_days": 4,
+      "age_days": 6,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
@@ -1057,198 +1037,198 @@
       ],
       "geography": "China / United States",
       "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "China extended through January 27, 2027, its suspension of U.S.-bound export restrictions on gallium, germanium, antimony, and superhard materials.",
+      "materiality": "high",
+      "fact": "China extended its suspension of U.S.-specific export controls on gallium, germanium, antimony and related materials through January 2027, easing immediate supply risk.",
       "americas_relevant": true
     },
     {
       "id": "E7",
-      "title": "UK benefits department cyberattack",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/7ea75dd0b1b54f2ec7242cb9b8fa6c1d",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-11-28T00:00:00.000Z",
-      "age_days": 2,
-      "cluster": "cyber_infrastructure_finance",
-      "domains": [
-        "technology",
-        "financial"
-      ],
-      "geography": "United Kingdom",
-      "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "The UK Department for Work and Pensions confirmed a deliberate cyberattack and temporarily took systems offline, affecting an agency that pays benefits to millions.",
-      "americas_relevant": false
-    },
-    {
-      "id": "E8",
-      "title": "BoE reports financial resilience",
-      "source": "Bank of England",
-      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "source_domain": "bankofengland.co.uk",
+      "title": "Payment-system cyber risk",
+      "source": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/central-banks-concerned-about-global-payments-systems-attacks-study-shows-5058983",
+      "source_domain": "investing.com",
       "source_tier": "C",
-      "published_at": "2026-11-25T00:00:00.000Z",
-      "age_days": 5,
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "financial",
-        "technology",
-        "critical_infrastructure"
+        "technology"
       ],
-      "geography": "United Kingdom",
-      "evidence_type": "stabilizer",
+      "geography": "Global",
+      "evidence_type": "forward",
       "materiality": "high",
-      "fact": "The Bank of England says UK financial-system resilience remains strong, with limited market spillovers despite higher yields, volatility, and intensified sovereign-debt concerns.",
+      "fact": "More than 70% of surveyed central banks said a 24-hour failure of key payment systems would pose a critical or significant financial-stability threat.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E8",
+      "title": "FedNow interoperability expanded",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source_domain": "federalreserve.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "age_days": 1,
+      "cluster": "cyber_infrastructure_finance",
+      "domains": [
+        "financial",
+        "technology"
+      ],
+      "geography": "United States",
+      "evidence_type": "stabilizer",
+      "materiality": "medium",
+      "fact": "The Federal Reserve finalized rules allowing FedNow participants to use intermediaries for international payment legs, supporting additional payment-routing resilience.",
       "americas_relevant": true
     },
     {
       "id": "E9",
-      "title": "Common-provider cyber exposure",
-      "source": "Bank of England",
-      "url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026",
-      "source_domain": "bankofengland.co.uk",
-      "source_tier": "C",
-      "published_at": "2026-11-25T00:00:00.000Z",
-      "age_days": 5,
+      "title": "Canadian government cyberattack",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/4cc18333bebf1a7a27f72a5de243c35c",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "technology",
-        "financial",
         "critical_infrastructure"
       ],
-      "geography": "United Kingdom",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "The Bank of England warns that failures or cyber incidents at common cloud and technology providers could disrupt multiple financial firms and essential payment services simultaneously.",
+      "geography": "Canada",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "Canada reported unauthorized access affecting approximately 125,000 foreign-ministry documents, but no payment, banking, or essential-service disruption was reported.",
       "americas_relevant": true
     },
     {
       "id": "E10",
-      "title": "East Coast storm disruption",
-      "source": "AP",
-      "url": "https://apnews.com/article/bbf9dad3076a69b9bd18b7c0c80490ad",
+      "title": "Southern California flooding",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/2c208c75568c69a15bdf73b9cf826a78",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "americas_civil",
       "domains": [
-        "domestic",
-        "critical_infrastructure"
+        "natural",
+        "critical_infrastructure",
+        "domestic"
       ],
-      "geography": "United States",
+      "geography": "United States and northern Mexico",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Thanksgiving storms caused water rescues from New York to Virginia, while power restoration and cleanup continued after flooding and damaging winds.",
+      "fact": "Torrential rain caused mudslides, widespread flooding, stranded motorists, a presumed death, and road disruption across Southern California and Tijuana.",
       "americas_relevant": true
     },
     {
       "id": "E11",
-      "title": "Southern California rainfall risk",
-      "source": "NOAA/NWS",
-      "url": "https://www.nco.ncep.noaa.gov/status/cwd/",
-      "source_domain": "nco.ncep.noaa.gov",
+      "title": "Zacatecas car bombs",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/696e03c430ed0c04966ae1bb4bac1899",
+      "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "age_days": 0,
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "americas_civil",
       "domains": [
+        "civil_unrest",
         "domestic",
-        "natural"
+        "critical_infrastructure"
       ],
-      "geography": "United States",
-      "evidence_type": "forward",
-      "materiality": "medium",
-      "fact": "NWS scheduled a Critical Weather Day for December 1–2 to support heavy rainfall across Southern California, indicating elevated flood-response demands.",
+      "geography": "Mexico",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "Multiple car bombs exploded in Zacatecas amid cartel turf violence, indicating acute public-safety risk and potential localized disruption.",
       "americas_relevant": true
     },
     {
       "id": "E12",
-      "title": "Tsunami threat absent",
-      "source": "NOAA/NWS",
-      "url": "https://preview-tsunami8.ncep.noaa.gov/",
-      "source_domain": "preview-tsunami8.ncep.noaa.gov",
+      "title": "Southern Mexico earthquake stabilizer",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/c15263eb16ace908046101ae5d461cb0",
+      "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-11-30T00:00:00.000Z",
-      "age_days": 0,
+      "age_days": 2,
       "cluster": "americas_civil",
       "domains": [
-        "domestic",
-        "natural"
+        "natural",
+        "critical_infrastructure"
       ],
-      "geography": "United States/Canada",
+      "geography": "Mexico and Guatemala",
       "evidence_type": "stabilizer",
       "materiality": "medium",
-      "fact": "Following a magnitude-5.1 Aleutian earthquake, NOAA reported no tsunami warning, advisory, watch, or threat for Alaska, British Columbia, or the U.S. West Coast.",
+      "fact": "A magnitude-6.8 earthquake shook southern Mexico and Guatemala, but initial assessments reported no major damage or casualties.",
       "americas_relevant": true
     },
     {
       "id": "E13",
-      "title": "El Niño expands hunger hotspots",
+      "title": "Ebola emergency persists",
+      "source": "WHO",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+      "source_domain": "who.int",
+      "source_tier": "A",
+      "published_at": "2026-11-25T00:00:00.000Z",
+      "age_days": 7,
+      "cluster": "food_health_natural",
+      "domains": [
+        "public_health"
+      ],
+      "geography": "Democratic Republic of the Congo",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "WHO says Bundibugyo Ebola transmission remains high in the Democratic Republic of the Congo, with 720 deaths reported since October 28 and continued international-spread risk.",
+      "americas_relevant": false
+    },
+    {
+      "id": "E14",
+      "title": "El Niño worsens food risk",
       "source": "FAO/WFP",
       "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en",
       "source_domain": "fao.org",
       "source_tier": "C",
       "published_at": "2026-11-27T00:00:00.000Z",
-      "age_days": 3,
+      "age_days": 5,
       "cluster": "food_health_natural",
       "domains": [
         "food",
         "natural"
       ],
-      "geography": "Southern Africa; Central American Dry Corridor; Sudan; South Sudan; Somalia; Nigeria; Yemen",
+      "geography": "Southern Africa and Central American Dry Corridor",
       "evidence_type": "forward",
       "materiality": "high",
-      "fact": "FAO and WFP added Southern Africa and Central America’s Dry Corridor to hunger hotspots, projecting worsening acute food insecurity from December 2026 through May 2027.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E14",
-      "title": "H5N1 deaths reported in Washington",
-      "source": "WHO",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
-      "source_domain": "who.int",
-      "source_tier": "A",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "age_days": 6,
-      "cluster": "food_health_natural",
-      "domains": [
-        "public_health",
-        "food"
-      ],
-      "geography": "Washington State, United States",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "WHO reports three farm-linked H5N1 infections in Washington, including one death; investigations continue, with no evidence of human-to-human transmission.",
+      "fact": "FAO and WFP project acute food insecurity worsening through May 2027 as El Niño adds Southern Africa and Central America to hunger-hotspot areas.",
       "americas_relevant": true
     },
     {
       "id": "E15",
-      "title": "Bundibugyo Ebola emergency persists",
-      "source": "WHO",
-      "url": "https://www.who.int/southeastasia/outbreaks-and-emergencies/disease-outbreak-news/item/2026-DON630",
-      "source_domain": "who.int",
+      "title": "Food-price pressure moderates",
+      "source": "World Bank",
+      "url": "https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/Food_and_Nutrition_Security%20Update%20_126%20November_2026.pdf",
+      "source_domain": "worldbank.org",
       "source_tier": "A",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-11-25T00:00:00.000Z",
+      "age_days": 7,
       "cluster": "food_health_natural",
       "domains": [
-        "public_health"
+        "food",
+        "trade"
       ],
-      "geography": "Democratic Republic of the Congo; Uganda; France",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "WHO says the Bundibugyo Ebola outbreak remains an international public-health emergency, with 12,254 confirmed DRC cases and 6,025 confirmed deaths reported through November 29.",
-      "americas_relevant": false
+      "geography": "Global",
+      "evidence_type": "stabilizer",
+      "materiality": "medium",
+      "fact": "The World Bank reports global agriculture, cereal, and export price indices fell 5%, 7%, and 4%, respectively, since its October update.",
+      "americas_relevant": true
     }
   ],
   "api_usage": {
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
-    "web_search_calls": 6,
-    "estimated_run_cost_usd": 0.098719,
-    "estimated_period_spend_usd": 7.696755,
+    "web_search_calls": 5,
+    "estimated_run_cost_usd": 0.088318,
+    "estimated_period_spend_usd": 7.785073,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },
