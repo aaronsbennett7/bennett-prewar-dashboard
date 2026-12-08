@@ -1,15 +1,23 @@
 {
   "schema_version": 1,
   "engine_version": "5.3",
-  "date": "2026-12-07",
-  "status": "STALE",
-  "started_at": "2026-12-08T01:55:55.837Z",
-  "completed_at": "2026-12-08T01:57:53.248Z",
-  "message": "Research quality gate failed: {\"evidence_count\":14,\"fresh_count\":6,\"unique_sources\":8,\"tier_a_sources\":5,\"clusters\":5,\"domains_covered\":11,\"confidence_cap\":45,\"publishable\":false}",
-  "dashboard_preserved": true,
-  "last_verified_update": "2026-12-05T20:28:42.687Z",
-  "web_search_calls": 5,
-  "estimated_partial_run_cost_usd": 0.067713,
-  "estimated_period_spend_usd": 8.197121,
+  "date": "2026-12-08",
+  "status": "VERIFIED",
+  "started_at": "2026-12-08T23:30:19.049Z",
+  "completed_at": "2026-12-08T23:33:36.644Z",
+  "message": "Published verified v5 assessment: 87 HIGH ALERT.",
+  "research_quality": {
+    "evidence_count": 14,
+    "fresh_count": 11,
+    "unique_sources": 10,
+    "tier_a_sources": 6,
+    "clusters": 5,
+    "domains_covered": 12,
+    "confidence_cap": 88,
+    "publishable": true
+  },
+  "web_search_calls": 9,
+  "estimated_run_cost_usd": 0.127785,
+  "estimated_period_spend_usd": 8.324906,
   "operational_stop_usd": 9
 }
