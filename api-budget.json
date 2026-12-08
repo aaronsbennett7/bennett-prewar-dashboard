@@ -4,68 +4,8 @@
   "period_end": "2026-12-09",
   "allocated_usd": 10,
   "operational_stop_usd": 9,
-  "estimated_spent_usd": 8.129408,
+  "estimated_spent_usd": 8.197121,
   "entries": [
-    {
-      "run_id": "39808812959",
-      "date": "2026-10-22",
-      "timestamp": "2026-10-22T15:52:14.359Z",
-      "stage": "research:military_energy_shipping",
-      "model": "gpt-5.6-luna",
-      "input_tokens": 13387,
-      "cached_input_tokens": 0,
-      "output_tokens": 578,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.013616
-    },
-    {
-      "run_id": "39808812959",
-      "date": "2026-10-22",
-      "timestamp": "2026-10-22T15:52:49.869Z",
-      "stage": "research:trade_supply_technology",
-      "model": "gpt-5.6-luna",
-      "input_tokens": 13555,
-      "cached_input_tokens": 0,
-      "output_tokens": 576,
-      "web_search_calls": 2,
-      "estimated_cost_usd": 0.023647
-    },
-    {
-      "run_id": "39808812959",
-      "date": "2026-10-22",
-      "timestamp": "2026-10-22T15:53:21.818Z",
-      "stage": "research:cyber_infrastructure_finance",
-      "model": "gpt-5.6-luna",
-      "input_tokens": 13364,
-      "cached_input_tokens": 0,
-      "output_tokens": 523,
-      "web_search_calls": 2,
-      "estimated_cost_usd": 0.023546
-    },
-    {
-      "run_id": "39808812959",
-      "date": "2026-10-22",
-      "timestamp": "2026-10-22T15:53:52.441Z",
-      "stage": "research:americas_civil",
-      "model": "gpt-5.6-luna",
-      "input_tokens": 13609,
-      "cached_input_tokens": 0,
-      "output_tokens": 511,
-      "web_search_calls": 2,
-      "estimated_cost_usd": 0.023581
-    },
-    {
-      "run_id": "39808812959",
-      "date": "2026-10-22",
-      "timestamp": "2026-10-22T15:54:19.330Z",
-      "stage": "research:food_health_natural",
-      "model": "gpt-5.6-luna",
-      "input_tokens": 13241,
-      "cached_input_tokens": 0,
-      "output_tokens": 466,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.013452
-    },
     {
       "run_id": "39980731965",
       "date": "2026-10-23",
@@ -3005,6 +2945,66 @@
       "output_tokens": 617,
       "web_search_calls": 1,
       "estimated_cost_usd": 0.013673
+    },
+    {
+      "run_id": "47966643339",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-08T01:56:04.196Z",
+      "stage": "research:military_energy_shipping",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13498,
+      "cached_input_tokens": 0,
+      "output_tokens": 586,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013648
+    },
+    {
+      "run_id": "47966643339",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-08T01:56:31.975Z",
+      "stage": "research:trade_supply_technology",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13271,
+      "cached_input_tokens": 0,
+      "output_tokens": 490,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013487
+    },
+    {
+      "run_id": "47966643339",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-08T01:56:59.516Z",
+      "stage": "research:cyber_infrastructure_finance",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13168,
+      "cached_input_tokens": 0,
+      "output_tokens": 585,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013581
+    },
+    {
+      "run_id": "47966643339",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-08T01:57:26.275Z",
+      "stage": "research:americas_civil",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13300,
+      "cached_input_tokens": 0,
+      "output_tokens": 430,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013422
+    },
+    {
+      "run_id": "47966643339",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-08T01:57:53.245Z",
+      "stage": "research:food_health_natural",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13362,
+      "cached_input_tokens": 0,
+      "output_tokens": 548,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013575
     }
   ]
 }
