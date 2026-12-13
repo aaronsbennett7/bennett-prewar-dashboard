@@ -3,21 +3,21 @@
   "engine_version": "5.3",
   "data_status": "VERIFIED",
   "as_of": "2026-12-12",
-  "updated_at": "2026-12-12T05:53:12.592Z",
-  "last_successful_update": "2026-12-12T05:53:12.592Z",
-  "preparedness_urgency": 84,
-  "raw_preparedness_urgency": 84,
+  "updated_at": "2026-12-13T04:23:39.113Z",
+  "last_successful_update": "2026-12-13T04:23:39.113Z",
+  "preparedness_urgency": 85,
+  "raw_preparedness_urgency": 85,
   "preparedness_stage": "HIGH ALERT",
   "global_threat_pressure": 89,
   "leading_threat_pressure": 89,
   "observed_civilian_disruption": 84,
-  "americas_exposure": 89,
+  "americas_exposure": 90,
   "americas_stage": "SEVERE",
-  "americas_summary": "Americas exposure remains very high through energy and freight pricing, strategic supply dependencies, U.S. Virgin Islands power outages, elevated U.S. flu activity, and severe Central American crop losses. No evidence supports broad Americas fuel, payments, or telecom access failure.",
+  "americas_summary": "The Americas face direct exposure through energy and shipping costs, U.S. cyber-disrupted benefit access, elevated flu burden, Haiti displacement, and near-term U.S. severe-weather risk.",
   "americas_components": [
     {
       "name": "Military / geopolitical",
-      "score": 91,
+      "score": 92,
       "trend": "rising"
     },
     {
@@ -28,48 +28,46 @@
     {
       "name": "Energy security",
       "score": 97,
-      "trend": "stable"
+      "trend": "rising"
     },
     {
       "name": "Supply chain & transportation",
       "score": 94,
-      "trend": "stable"
+      "trend": "rising"
     },
     {
       "name": "Critical infrastructure / cyber",
-      "score": 92,
+      "score": 93,
       "trend": "rising"
     },
     {
       "name": "Technology chokepoints",
-      "score": 90,
-      "trend": "stable"
+      "score": 91,
+      "trend": "rising"
     }
   ],
   "conflict_escalation": 99,
-  "coupling_score": 78,
-  "momentum_score": 60,
+  "coupling_score": 82,
+  "momentum_score": 69,
   "confidence_score": 86,
   "confidence_level": "HIGH",
-  "confidence_rationale": "Fresh, mostly Tier-A reporting covers multiple clusters and includes direct observed impacts, though several forward-looking risks and some regional findings rely on lower-tier or non-U.S. sources. Evidence gate: 15 items, 10 sources, 6 Tier-A sources, 5/5 clusters.",
+  "confidence_rationale": "Fresh, direct reporting from multiple Tier A sources covers all domains; some forward risks rely on lower-tier or forecast evidence. Evidence gate: 14 items, 9 sources, 6 Tier-A sources, 5/5 clusters.",
   "preparedness_window": "Days to weeks",
-  "summary": "High, persistent all-hazards disruption risk, led by conflict-linked energy/shipping exposure and severe climate-related food impacts. Direct Americas disruptions include U.S. Virgin Islands blackouts, elevated U.S. influenza, and Central American crop losses; key global oil flows remain active.",
-  "primary_driver": "Conflict-linked maritime and energy-system risk, compounded by climate-driven food insecurity and localized Americas infrastructure disruption.",
+  "summary": "Severe, multi-domain disruption risk remains led by active Gulf shipping attacks, U.S. cyber service interruptions, health strain, and weather hazards. Trade stabilization and an averted U.S. shutdown modestly offset risk.",
+  "primary_driver": "Active attacks and threats to Gulf/Red Sea shipping, with potential energy and logistics spillovers.",
   "primary_stabilizers": [
-    "Oil continues moving through U.S.-protected Hormuz lanes and alternate pipelines to Saudi Arabia’s Yanbu and the UAE’s Fujairah.",
-    "China extended through January 10, 2027, suspension of selected controls covering rare earths, processing equipment, lithium batteries, and synthetic graphite.",
-    "The EBA reports generally favorable funding conditions and strong liquidity buffers, while warning that market access can become fragile under stress.",
-    "A recent U.S. cyber assessment found no identified December intrusion or named operational victim in water infrastructure, emphasizing monitoring rather than confirmed disruption.",
-    "CDC renewed a 30-day suspension of covered foreign-national entry from Ebola-affected countries, effective December 10, as a preventive public-health measure."
+    "Washington and Beijing agreed to extend their trade truce, preserving reduced tariffs and restrictions while maintaining arrangements for chip technology and rare-earth access.",
+    "The EBA says banks reporting 11 or more cyberattacks fell to 5% in late 2026 from 11% a year earlier, despite persistent unauthorized-access and DDoS risks.",
+    "The Senate passed legislation to avert a federal shutdown and sent it to the president, reducing immediate risk to U.S. government services."
   ],
   "domains": [
     {
       "key": "energy",
       "threat": 97,
-      "impact": 91,
+      "impact": 92,
       "americas_exposure": 97,
-      "trend": "stable",
-      "rationale": "Maritime insecurity and a fire near a major Russian oil-export terminal sustain risk, while Hormuz and alternate export routes remain active.",
+      "trend": "rising",
+      "rationale": "A vessel strike near Oman and persistent Red Sea threats raise risks to energy flows and prices.",
       "name": "Energy security",
       "weight": 11
     },
@@ -77,99 +75,99 @@
       "key": "military",
       "threat": 99,
       "impact": 98,
-      "americas_exposure": 91,
+      "americas_exposure": 92,
       "trend": "rising",
-      "rationale": "Tanker approach near Aden and the Ust-Luga drone strike demonstrate active conflict spillover affecting maritime and energy assets.",
+      "rationale": "Observed Gulf vessel attack and intensified threats sustain acute conflict spillover risk.",
       "name": "Military / geopolitical",
       "weight": 10
     },
     {
       "key": "supply_chain",
       "threat": 95,
-      "impact": 90,
+      "impact": 91,
       "americas_exposure": 94,
-      "trend": "stable",
-      "rationale": "Shipping insecurity and strategic-material dependency persist; China’s temporary controls pause provides limited relief.",
+      "trend": "rising",
+      "rationale": "Gulf and Red Sea shipping threats compound concentrated technology supply-chain exposure.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
     {
       "key": "trade",
-      "threat": 88,
-      "impact": 78,
-      "americas_exposure": 87,
+      "threat": 86,
+      "impact": 76,
+      "americas_exposure": 86,
       "trend": "easing",
-      "rationale": "EU strategic-industry measures and U.S. grid-import concerns sustain friction, but China extended selected materials-control suspensions.",
+      "rationale": "U.S.-China truce extension stabilizes near-term trade despite strategic dependency concerns.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
     {
       "key": "technology",
-      "threat": 91,
-      "impact": 80,
-      "americas_exposure": 90,
-      "trend": "stable",
-      "rationale": "Cyber-financial concentration risk and strategic technology dependencies remain elevated; no confirmed new U.S. operational cyber victim is reported.",
+      "threat": 92,
+      "impact": 81,
+      "americas_exposure": 91,
+      "trend": "rising",
+      "rationale": "U.S. cyberattacks disrupted state benefit portals; strategic technology dependencies persist.",
       "name": "Technology chokepoints",
       "weight": 7
     },
     {
       "key": "critical_infrastructure",
-      "threat": 88,
-      "impact": 88,
-      "americas_exposure": 92,
+      "threat": 89,
+      "impact": 89,
+      "americas_exposure": 93,
       "trend": "rising",
-      "rationale": "Daily rolling blackouts in the U.S. Virgin Islands are a direct essential-service disruption; grid supply and cyber risks remain material.",
+      "rationale": "Benefit-system outages demonstrate active cyber disruption; Haiti conflict adds localized strain.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
     {
       "key": "financial",
-      "threat": 82,
+      "threat": 83,
       "impact": 73,
       "americas_exposure": 85,
       "trend": "stable",
-      "rationale": "FSOC identifies plausible payment, clearing, and settlement disruption from cyber incidents, but no active access restriction is evidenced.",
+      "rationale": "No payment-system failure is reported, though FSOC identifies material systemic cyber exposure.",
       "name": "Financial-system stress",
       "weight": 10
     },
     {
       "key": "food",
-      "threat": 89,
+      "threat": 90,
       "impact": 76,
-      "americas_exposure": 89,
+      "americas_exposure": 90,
       "trend": "rising",
-      "rationale": "Severe Dry Corridor maize losses are observed, and El Niño is projected to expand acute food-insecurity risk.",
+      "rationale": "PAHO warns El Niño-linked drought, flooding, and food insecurity may worsen regionally.",
       "name": "Food & agriculture",
       "weight": 8
     },
     {
       "key": "domestic",
-      "threat": 84,
-      "impact": 86,
-      "americas_exposure": 92,
-      "trend": "rising",
-      "rationale": "Virgin Islands power losses and elevated U.S. influenza are direct civilian disruptions.",
+      "threat": 82,
+      "impact": 84,
+      "americas_exposure": 91,
+      "trend": "stable",
+      "rationale": "Haiti displacement is severe, while U.S. shutdown risk has eased.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
     {
       "key": "civil_unrest",
-      "threat": 65,
-      "impact": 62,
-      "americas_exposure": 68,
-      "trend": "stable",
-      "rationale": "No evidence indicates material unrest-related access, safety, or service disruption.",
+      "threat": 68,
+      "impact": 66,
+      "americas_exposure": 70,
+      "trend": "rising",
+      "rationale": "Armed gang conflict has displaced thousands in Haiti; no broader regional escalation is evidenced.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
     {
       "key": "public_health",
-      "threat": 87,
-      "impact": 85,
-      "americas_exposure": 84,
+      "threat": 88,
+      "impact": 87,
+      "americas_exposure": 85,
       "trend": "rising",
-      "rationale": "U.S. influenza activity is elevated with projected increases in care demand; climate-linked food insecurity adds health risk.",
+      "rationale": "Elevated U.S. influenza admissions show active strain; PAHO warns of climate-linked health effects.",
       "name": "Public health / biological",
       "weight": 5
     },
@@ -179,29 +177,42 @@
       "impact": 95,
       "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "Observed Central American crop losses and El Niño-linked global food-security projections indicate severe, escalating climate impacts.",
+      "rationale": "Regional El Niño alerts and forecast U.S. heavy weather sustain very high hazard exposure.",
       "name": "Natural / environmental",
       "weight": 5
     }
   ],
-  "hard_triggers": [],
-  "verified_hard_trigger_count": 0,
-  "severe_hard_trigger_count": 0,
+  "hard_triggers": [
+    {
+      "type": "shipping_chokepoint_closure",
+      "verified": true,
+      "scope": "multinational",
+      "status": "developing",
+      "summary": "Attacks and threats near Hormuz and Bab el-Mandeb are creating an active constraint risk to major shipping corridors, though no confirmed closure is reported.",
+      "source_url": "https://apnews.com/article/605b5a05d0d54e8ab7e312193ff87972",
+      "evidence_ids": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "verified_hard_trigger_count": 1,
+  "severe_hard_trigger_count": 1,
   "score_calibration": {
-    "raw_score": 84,
-    "published_score": 84,
+    "raw_score": 85,
+    "published_score": 85,
     "previous_daily_anchor": 83,
     "rate_limit_applied": false,
-    "daily_rate_limit": 3,
+    "daily_rate_limit": null,
     "sustained_90_for_48h": false,
     "high_impact_domain_count": 11
   },
   "score_components": {
     "global_threat_pressure": 89,
     "observed_civilian_disruption": 84,
-    "coupling": 78,
-    "momentum": 60,
-    "americas_exposure": 89
+    "coupling": 82,
+    "momentum": 69,
+    "americas_exposure": 90
   },
   "drivers": [
     {
@@ -237,102 +248,102 @@
   ],
   "areas_to_watch": [
     {
-      "name": "Maritime energy routes and oil-export infrastructure",
+      "name": "Gulf and Red Sea shipping",
       "severity": "critical",
-      "why": "Further attacks or shipping incidents could rapidly affect freight, insurance, fuel prices, and supply availability."
+      "why": "Observed strike and continuing threats could rapidly affect energy flows and global logistics."
     },
     {
-      "name": "U.S. Virgin Islands electricity reliability",
+      "name": "U.S. cyber-dependent public services",
       "severity": "high",
-      "why": "Daily rolling blackouts are actively disrupting households, health needs, and commerce."
+      "why": "Attacks already took benefit portals offline in multiple states."
     },
     {
-      "name": "Central American food security",
+      "name": "Americas weather, food, and health pressures",
       "severity": "high",
-      "why": "Large reported maize losses could intensify food insecurity, health needs, and migration pressure."
+      "why": "El Niño warnings, heavy-weather outlooks, and elevated U.S. flu activity may compound local disruptions."
     },
     {
-      "name": "U.S. influenza care demand",
-      "severity": "medium",
-      "why": "CDC expects elevated activity and likely increases in hospital admissions and emergency visits."
+      "name": "Haiti displacement",
+      "severity": "high",
+      "why": "Fighting-driven evacuations and displacement around Port-au-Prince continue."
     },
     {
-      "name": "Financial-market infrastructure cyber risk",
+      "name": "Financial-sector cyber resilience",
       "severity": "medium",
-      "why": "A major cyber event affecting payments or settlement could quickly impair access to liquidity and confidence."
+      "why": "No systemic event is reported, but FSOC identifies potentially consequential payment and settlement vulnerabilities."
     }
   ],
   "signals": [
     {
-      "title": "Gulf of Aden tanker approach",
-      "summary": "A tanker was approached by five people from a small boat southwest of Aden amid worsening shipping disruption and renewed Houthi-related tensions.",
-      "url": "https://apnews.com/article/f03f37209ff8d72b30ebb10b2fc0210a",
-      "source": "Associated Press",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "category": "MILITARY",
-      "impact": "up"
-    },
-    {
-      "title": "Ukraine strike near oil terminal",
-      "summary": "A Ukrainian drone attack caused a fire near Russia’s Ust-Luga port, one of the country’s main oil-export terminals.",
-      "url": "https://apnews.com/article/78b77d819e3b19773f01337bd4335d73",
-      "source": "Associated Press",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "category": "MILITARY",
-      "impact": "up"
-    },
-    {
-      "title": "EU unveils economic defenses",
-      "summary": "The EU announced tools to protect strategic industries and secure materials for electric vehicles, clean energy, and artificial intelligence amid dependence concerns.",
-      "url": "https://apnews.com/article/21e5e5a7a61b5b94ccefcebe312c1884",
+      "title": "Gulf shipping remains under attack risk",
+      "summary": "A vessel was hit near Oman while Iran intensified attacks and threats against shipping linked to U.S.-protected tanker movements.",
+      "url": "https://apnews.com/article/605b5a05d0d54e8ab7e312193ff87972",
       "source": "AP",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "category": "TRADE",
+      "published_at": "2026-12-12T00:00:00.000Z",
+      "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "Industry cautions on grid-tech bans",
-      "summary": "U.S. grid-industry groups urged risk-based import restrictions, warning blanket bans could reduce supply-chain access during rapid electricity-demand growth.",
-      "url": "https://www.axios.com/2026/12/10/energy-industry-grid-tech-import-bans",
-      "source": "Axios",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "category": "TRADE",
+      "title": "Red Sea chokepoint pressure persists",
+      "summary": "Houthi control and attacks along Yemen’s Red Sea coast continue threatening Bab el-Mandeb shipping and regional energy infrastructure.",
+      "url": "https://time.com/article/2026/12/12/red-sea-rising-the-houthi-challenge-to-the-gulf-and-global-shipping/",
+      "source": "TIME",
+      "published_at": "2026-12-12T00:00:00.000Z",
+      "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "FSOC flags cyber-financial contagion risk",
-      "summary": "FSOC warns that a cyber incident affecting payments, clearing, settlement, or a key financial service could disrupt access to liquidity and undermine confidence.",
-      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf#page=22",
-      "source": "U.S. Treasury FSOC",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "category": "FINANCE",
-      "impact": "up"
-    },
-    {
-      "title": "Virgin Islands rolling blackouts",
-      "summary": "Rolling blackouts are causing daily power loss, with residents warning of health and economic impacts; lawmakers approved $10 million for temporary generating capacity.",
-      "url": "https://apnews.com/article/dba8cbbf923bcaed565bd2753e04b3a5",
+      "title": "State cyberattacks disrupt unemployment systems",
+      "summary": "Cyberattacks affected unemployment systems in at least 17 states; seven temporarily took benefit portals offline, disrupting access and prompting defensive measures.",
+      "url": "https://apnews.com/article/e8eeb570a6fc22d015c21898e498d609",
       "source": "Associated Press",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "category": "CYBER",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "category": "TECH",
       "impact": "up"
     },
     {
-      "title": "U.S. seasonal flu elevated",
-      "summary": "CDC reports nationally elevated influenza activity and expects it to continue for several weeks, with forecasts indicating likely increases in hospital admissions and emergency visits.",
-      "url": "https://www.cdc.gov/fluview/surveillance/2026-week-48.html",
+      "title": "Treasury warns of systemic cyber risk",
+      "summary": "FSOC reports no systemic cyber event yet, but warns attacks on financial institutions, payment, clearing, or settlement infrastructure could impair liquidity and confidence.",
+      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+      "source": "U.S. Treasury Department",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "category": "TECH",
+      "impact": "up"
+    },
+    {
+      "title": "Haiti: Carrefour evacuations",
+      "summary": "International forces’ fighting with gangs prompted thousands to evacuate Carrefour; about 2,586 people were displaced around Port-au-Prince since November 30.",
+      "url": "https://apnews.com/article/fb94f250eb33c06bffce2424f96b8e18",
+      "source": "Associated Press",
+      "published_at": "2026-12-12T00:00:00.000Z",
+      "category": "CIVIL",
+      "impact": "up"
+    },
+    {
+      "title": "El Niño: regional displacement risk",
+      "summary": "PAHO reports emergency alerts across several countries and warns El Niño-linked drought, flooding and food insecurity could worsen through May 2027.",
+      "url": "https://www.paho.org/sites/default/files/2026/12/phsaelninoregional2026updateeng.pdf",
+      "source": "Pan American Health Organization",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "category": "NATURAL",
+      "impact": "up"
+    },
+    {
+      "title": "U.S. flu activity elevated",
+      "summary": "CDC reports elevated national influenza activity, 22,607 weekly hospital admissions, and 15 pediatric deaths this season.",
+      "url": "https://www.cdc.gov/fluview/surveillance/",
       "source": "CDC",
       "published_at": "2026-12-11T00:00:00.000Z",
       "category": "HEALTH",
       "impact": "up"
     },
     {
-      "title": "El Niño food-security risk",
-      "summary": "WHO estimates El Niño exposure places 49 million additional people at risk of acute food insecurity by the end of 2027.",
-      "url": "https://cdn.who.int/media/docs/default-source/hq-whe/el-ni-o-data-pack_2026.12.09_public.pdf",
-      "source": "WHO",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "category": "FOOD",
+      "title": "U.S. heavy-weather risk ahead",
+      "summary": "NOAA forecasts potential atmospheric rivers, heavy precipitation, high-elevation snow, and coastal high winds across parts of the U.S. during December 18–24.",
+      "url": "https://www.cpc.ncep.noaa.gov/products/predictions/experimental/threats/threats.php",
+      "source": "NOAA Climate Prediction Center",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "category": "NATURAL",
       "impact": "up"
     }
   ],
@@ -976,93 +987,72 @@
     },
     {
       "date": "2026-12-12",
-      "preparedness": 84,
-      "raw_preparedness": 84,
+      "preparedness": 85,
+      "raw_preparedness": 85,
       "threat": 89,
       "impact": 84,
-      "americas": 89,
+      "americas": 90,
       "conflict": 99,
-      "momentum": 60
+      "momentum": 69
     }
   ],
   "evidence_quality": {
-    "evidence_count": 15,
-    "fresh_count": 13,
-    "unique_sources": 10,
+    "evidence_count": 14,
+    "fresh_count": 12,
+    "unique_sources": 9,
     "tier_a_sources": 6,
     "clusters": 5,
-    "domains_covered": 11,
+    "domains_covered": 12,
     "confidence_cap": 88,
     "publishable": true
   },
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Gulf of Aden tanker approach",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/f03f37209ff8d72b30ebb10b2fc0210a",
+      "title": "Gulf shipping remains under attack risk",
+      "source": "AP",
+      "url": "https://apnews.com/article/605b5a05d0d54e8ab7e312193ff87972",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "age_days": 1,
+      "published_at": "2026-12-12T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
         "military",
         "energy",
         "supply_chain"
       ],
-      "geography": "Yemen; Gulf of Aden",
+      "geography": "Strait of Hormuz, Gulf",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "A tanker was approached by five people from a small boat southwest of Aden amid worsening shipping disruption and renewed Houthi-related tensions.",
+      "fact": "A vessel was hit near Oman while Iran intensified attacks and threats against shipping linked to U.S.-protected tanker movements.",
       "americas_relevant": true
     },
     {
       "id": "E2",
-      "title": "Ukraine strike near oil terminal",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/78b77d819e3b19773f01337bd4335d73",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "age_days": 1,
+      "title": "Red Sea chokepoint pressure persists",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/12/12/red-sea-rising-the-houthi-challenge-to-the-gulf-and-global-shipping/",
+      "source_domain": "time.com",
+      "source_tier": "C",
+      "published_at": "2026-12-12T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
         "military",
         "energy",
-        "critical_infrastructure"
+        "supply_chain"
       ],
-      "geography": "Russia; Baltic Sea",
-      "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "A Ukrainian drone attack caused a fire near Russia’s Ust-Luga port, one of the country’s main oil-export terminals.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E3",
-      "title": "Oil flows remain active",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "age_days": 11,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "energy",
-        "supply_chain",
-        "trade"
-      ],
-      "geography": "Persian Gulf; Red Sea; Gulf of Oman",
-      "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "Oil continues moving through U.S.-protected Hormuz lanes and alternate pipelines to Saudi Arabia’s Yanbu and the UAE’s Fujairah.",
+      "geography": "Yemen, Bab el-Mandeb, Red Sea",
+      "evidence_type": "forward",
+      "materiality": "high",
+      "fact": "Houthi control and attacks along Yemen’s Red Sea coast continue threatening Bab el-Mandeb shipping and regional energy infrastructure.",
       "americas_relevant": true
     },
     {
       "id": "E4",
-      "title": "EU unveils economic defenses",
-      "source": "AP",
+      "title": "EU strengthens economic defenses",
+      "source": "Associated Press",
       "url": "https://apnews.com/article/21e5e5a7a61b5b94ccefcebe312c1884",
       "source_domain": "apnews.com",
       "source_tier": "A",
@@ -1074,79 +1064,99 @@
         "supply_chain",
         "technology"
       ],
-      "geography": "European Union-China",
+      "geography": "European Union–China",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "The EU announced tools to protect strategic industries and secure materials for electric vehicles, clean energy, and artificial intelligence amid dependence concerns.",
+      "fact": "The EU announced measures to protect strategic industries and monitor economic coercion, citing export restrictions, overcapacity, and weaponized supply-chain dependencies.",
       "americas_relevant": true
     },
     {
       "id": "E5",
-      "title": "Industry cautions on grid-tech bans",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/10/energy-industry-grid-tech-import-bans",
-      "source_domain": "axios.com",
-      "source_tier": "B",
+      "title": "U.S.-China trade truce extended",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/c394aae6a241168badf116362542fccc",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
       "published_at": "2026-12-10T00:00:00.000Z",
       "age_days": 2,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
-        "supply_chain",
-        "critical_infrastructure",
-        "technology"
+        "technology",
+        "supply_chain"
       ],
-      "geography": "United States",
-      "evidence_type": "forward",
-      "materiality": "medium",
-      "fact": "U.S. grid-industry groups urged risk-based import restrictions, warning blanket bans could reduce supply-chain access during rapid electricity-demand growth.",
+      "geography": "United States–China",
+      "evidence_type": "stabilizer",
+      "materiality": "high",
+      "fact": "Washington and Beijing agreed to extend their trade truce, preserving reduced tariffs and restrictions while maintaining arrangements for chip technology and rare-earth access.",
       "americas_relevant": true
     },
     {
       "id": "E6",
-      "title": "China extends materials-control pause",
-      "source": "ITC Market Access Map",
-      "url": "https://m.macmap.org/monitor",
-      "source_domain": "m.macmap.org",
+      "title": "Trade growth remains concentrated",
+      "source": "UN Trade and Development",
+      "url": "https://unctad.org/publication/global-trade-update-december-2026",
+      "source_domain": "unctad.org",
       "source_tier": "C",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "age_days": 2,
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "age_days": 9,
       "cluster": "trade_supply_technology",
       "domains": [
-        "supply_chain",
         "trade",
+        "supply_chain",
         "technology"
       ],
-      "geography": "China-U.S.",
-      "evidence_type": "stabilizer",
-      "materiality": "high",
-      "fact": "China extended through January 10, 2027, suspension of selected controls covering rare earths, processing equipment, lithium batteries, and synthetic graphite.",
+      "geography": "Global",
+      "evidence_type": "forward",
+      "materiality": "medium",
+      "fact": "UNCTAD reports AI-server trade more than doubled and semiconductor trade rose 59%, while concentrated trade links and policy uncertainty leave supply chains exposed.",
       "americas_relevant": true
     },
     {
       "id": "E7",
-      "title": "FSOC flags cyber-financial contagion risk",
-      "source": "U.S. Treasury FSOC",
-      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf#page=22",
-      "source_domain": "home.treasury.gov",
+      "title": "State cyberattacks disrupt unemployment systems",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/e8eeb570a6fc22d015c21898e498d609",
+      "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-12-11T00:00:00.000Z",
       "age_days": 1,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
-        "financial",
         "technology",
+        "critical_infrastructure",
+        "financial"
+      ],
+      "geography": "United States",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "Cyberattacks affected unemployment systems in at least 17 states; seven temporarily took benefit portals offline, disrupting access and prompting defensive measures.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E8",
+      "title": "Treasury warns of systemic cyber risk",
+      "source": "U.S. Treasury Department",
+      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+      "source_domain": "home.treasury.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "age_days": 2,
+      "cluster": "cyber_infrastructure_finance",
+      "domains": [
+        "technology",
+        "financial",
         "critical_infrastructure"
       ],
       "geography": "United States",
       "evidence_type": "forward",
       "materiality": "high",
-      "fact": "FSOC warns that a cyber incident affecting payments, clearing, settlement, or a key financial service could disrupt access to liquidity and undermine confidence.",
+      "fact": "FSOC reports no systemic cyber event yet, but warns attacks on financial institutions, payment, clearing, or settlement infrastructure could impair liquidity and confidence.",
       "americas_relevant": true
     },
     {
-      "id": "E8",
-      "title": "Banking liquidity remains resilient",
+      "id": "E9",
+      "title": "Banking cyber incidents show stabilizing trend",
       "source": "European Banking Authority",
       "url": "https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-autumn-2026",
       "source_domain": "eba.europa.eu",
@@ -1155,164 +1165,141 @@
       "age_days": 41,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
-        "financial",
-        "technology"
+        "technology",
+        "financial"
       ],
       "geography": "European Union",
       "evidence_type": "stabilizer",
       "materiality": "medium",
-      "fact": "The EBA reports generally favorable funding conditions and strong liquidity buffers, while warning that market access can become fragile under stress.",
+      "fact": "The EBA says banks reporting 11 or more cyberattacks fell to 5% in late 2026 from 11% a year earlier, despite persistent unauthorized-access and DDoS risks.",
       "americas_relevant": false
     },
     {
-      "id": "E9",
-      "title": "No verified new U.S. infrastructure victim",
-      "source": "CarbonDex Intelligence assessment",
-      "url": "https://carbondex.net/api/reports/20/file?download=1#page=12",
-      "source_domain": "carbondex.net",
-      "source_tier": "C",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "age_days": 3,
-      "cluster": "cyber_infrastructure_finance",
-      "domains": [
-        "technology",
-        "critical_infrastructure"
-      ],
-      "geography": "United States",
-      "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "A recent U.S. cyber assessment found no identified December intrusion or named operational victim in water infrastructure, emphasizing monitoring rather than confirmed disruption.",
-      "americas_relevant": true
-    },
-    {
       "id": "E10",
-      "title": "Virgin Islands rolling blackouts",
+      "title": "Haiti: Carrefour evacuations",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/dba8cbbf923bcaed565bd2753e04b3a5",
+      "url": "https://apnews.com/article/fb94f250eb33c06bffce2424f96b8e18",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-12-12T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "americas_civil",
       "domains": [
-        "critical_infrastructure",
-        "domestic"
+        "civil_unrest",
+        "domestic",
+        "critical_infrastructure"
       ],
-      "geography": "U.S. Virgin Islands",
+      "geography": "Haiti",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Rolling blackouts are causing daily power loss, with residents warning of health and economic impacts; lawmakers approved $10 million for temporary generating capacity.",
+      "fact": "International forces’ fighting with gangs prompted thousands to evacuate Carrefour; about 2,586 people were displaced around Port-au-Prince since November 30.",
       "americas_relevant": true
     },
     {
       "id": "E11",
-      "title": "U.S. seasonal flu elevated",
-      "source": "CDC",
-      "url": "https://www.cdc.gov/fluview/surveillance/2026-week-48.html",
-      "source_domain": "cdc.gov",
+      "title": "El Niño: regional displacement risk",
+      "source": "Pan American Health Organization",
+      "url": "https://www.paho.org/sites/default/files/2026/12/phsaelninoregional2026updateeng.pdf",
+      "source_domain": "paho.org",
+      "source_tier": "C",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "age_days": 4,
+      "cluster": "americas_civil",
+      "domains": [
+        "natural",
+        "food",
+        "public_health"
+      ],
+      "geography": "Central America, Caribbean and South America",
+      "evidence_type": "forward",
+      "materiality": "high",
+      "fact": "PAHO reports emergency alerts across several countries and warns El Niño-linked drought, flooding and food insecurity could worsen through May 2027.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E12",
+      "title": "U.S.: shutdown risk eased",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/345a82bc368112e4615bca100d831313",
+      "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-12-11T00:00:00.000Z",
       "age_days": 1,
       "cluster": "americas_civil",
       "domains": [
-        "public_health",
-        "domestic"
+        "domestic",
+        "critical_infrastructure"
       ],
       "geography": "United States",
-      "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "CDC reports nationally elevated influenza activity and expects it to continue for several weeks, with forecasts indicating likely increases in hospital admissions and emergency visits.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E12",
-      "title": "CDC Ebola entry restriction renewed",
-      "source": "CDC",
-      "url": "https://portugues.cdc.gov/port-health/legal-authorities/evdorder.html",
-      "source_domain": "portugues.cdc.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "age_days": 2,
-      "cluster": "americas_civil",
-      "domains": [
-        "public_health",
-        "domestic"
-      ],
-      "geography": "United States; travelers from DRC, Uganda, and South Sudan",
       "evidence_type": "stabilizer",
       "materiality": "medium",
-      "fact": "CDC renewed a 30-day suspension of covered foreign-national entry from Ebola-affected countries, effective December 10, as a preventive public-health measure.",
+      "fact": "The Senate passed legislation to avert a federal shutdown and sent it to the president, reducing immediate risk to U.S. government services.",
       "americas_relevant": true
     },
     {
       "id": "E13",
-      "title": "El Niño food-security risk",
-      "source": "WHO",
-      "url": "https://cdn.who.int/media/docs/default-source/hq-whe/el-ni-o-data-pack_2026.12.09_public.pdf",
-      "source_domain": "cdn.who.int",
+      "title": "U.S. flu activity elevated",
+      "source": "CDC",
+      "url": "https://www.cdc.gov/fluview/surveillance/",
+      "source_domain": "cdc.gov",
       "source_tier": "A",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "food_health_natural",
       "domains": [
-        "food",
-        "natural",
         "public_health"
       ],
-      "geography": "Global",
-      "evidence_type": "forward",
+      "geography": "United States",
+      "evidence_type": "observed",
       "materiality": "high",
-      "fact": "WHO estimates El Niño exposure places 49 million additional people at risk of acute food insecurity by the end of 2027.",
+      "fact": "CDC reports elevated national influenza activity, 22,607 weekly hospital admissions, and 15 pediatric deaths this season.",
       "americas_relevant": true
     },
     {
       "id": "E14",
-      "title": "Central America crop losses",
-      "source": "PAHO",
-      "url": "https://www.paho.org/sites/default/files/2026/12/phsaelninoregional2026updateeng.pdf",
-      "source_domain": "paho.org",
-      "source_tier": "C",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "age_days": 3,
+      "title": "DRC Ebola outbreak expanding",
+      "source": "WHO",
+      "url": "https://www.who.int/emergencies/alert-and-response",
+      "source_domain": "who.int",
+      "source_tier": "A",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "age_days": 2,
       "cluster": "food_health_natural",
       "domains": [
-        "food",
-        "public_health",
-        "natural"
+        "public_health"
       ],
-      "geography": "Central America",
+      "geography": "Democratic Republic of the Congo",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "PAHO reports roughly eight in ten surveyed maize-producing households in the Dry Corridor lost 75–100% of their crop.",
-      "americas_relevant": true
+      "fact": "WHO reports 13,037 confirmed Bundibugyo-virus cases and 6,495 deaths in DRC through December 9, with ongoing transmission.",
+      "americas_relevant": false
     },
     {
       "id": "E15",
-      "title": "Active U.S. foodborne investigations",
-      "source": "CDC",
-      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "source_domain": "cdc.gov",
+      "title": "U.S. heavy-weather risk ahead",
+      "source": "NOAA Climate Prediction Center",
+      "url": "https://www.cpc.ncep.noaa.gov/products/predictions/experimental/threats/threats.php",
+      "source_domain": "cpc.ncep.noaa.gov",
       "source_tier": "A",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "age_days": 2,
       "cluster": "food_health_natural",
       "domains": [
-        "public_health",
-        "food"
+        "natural"
       ],
       "geography": "United States",
-      "evidence_type": "stabilizer",
+      "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "CDC’s December 9 update lists 21 active multistate investigations: two Campylobacter, four E. coli, five Listeria, and ten Salmonella.",
+      "fact": "NOAA forecasts potential atmospheric rivers, heavy precipitation, high-elevation snow, and coastal high winds across parts of the U.S. during December 18–24.",
       "americas_relevant": true
     }
   ],
   "api_usage": {
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
-    "web_search_calls": 7,
-    "estimated_run_cost_usd": 0.108818,
-    "estimated_period_spend_usd": 0.198402,
+    "web_search_calls": 5,
+    "estimated_run_cost_usd": 0.087906,
+    "estimated_period_spend_usd": 0.286309,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },
