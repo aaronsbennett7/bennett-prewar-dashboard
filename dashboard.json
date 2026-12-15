@@ -2,9 +2,9 @@
   "schema_version": 5,
   "engine_version": "5.3",
   "data_status": "VERIFIED",
-  "as_of": "2026-12-13",
-  "updated_at": "2026-12-14T03:48:01.630Z",
-  "last_successful_update": "2026-12-14T03:48:01.630Z",
+  "as_of": "2026-12-15",
+  "updated_at": "2026-12-15T10:05:11.645Z",
+  "last_successful_update": "2026-12-15T10:05:11.645Z",
   "preparedness_urgency": 87,
   "raw_preparedness_urgency": 87,
   "preparedness_stage": "HIGH ALERT",
@@ -13,7 +13,7 @@
   "observed_civilian_disruption": 85,
   "americas_exposure": 90,
   "americas_stage": "SEVERE",
-  "americas_summary": "The Americas face high exposure through global energy and supply-chain effects, U.S. state payment-system outages, Haiti displacement, Southeast U.S. storm risk, Ecuador flooding, and food-security risk in the Central American Dry Corridor.",
+  "americas_summary": "The Americas face direct exposure through energy and supply-chain pricing, U.S. state benefits-system outages, financial-sector cyber risk, Florida/Northeast weather, measles and foodborne outbreaks, and localized Haiti/Miami disruptions.",
   "americas_components": [
     {
       "name": "Military / geopolitical",
@@ -36,30 +36,30 @@
       "trend": "rising"
     },
     {
-      "name": "Critical infrastructure / cyber",
-      "score": 93,
+      "name": "Technology chokepoints",
+      "score": 92,
       "trend": "rising"
     },
     {
-      "name": "Technology chokepoints",
-      "score": 91,
+      "name": "Critical infrastructure / cyber",
+      "score": 93,
       "trend": "rising"
     }
   ],
   "conflict_escalation": 99,
-  "coupling_score": 82,
-  "momentum_score": 78,
+  "coupling_score": 78,
+  "momentum_score": 84,
   "confidence_score": 86,
   "confidence_level": "HIGH",
-  "confidence_rationale": "Fresh, direct Tier-A reporting covers key observed disruptions across energy, cyber, weather, displacement, and flooding; some trade signals rely on lower-tier reporting. Evidence gate: 14 items, 10 sources, 7 Tier-A sources, 5/5 clusters.",
+  "confidence_rationale": "Fresh, mostly Tier A evidence covers all domains, with direct observed disruptions in several U.S. and international systems; some forward risk remains inferential. Evidence gate: 15 items, 9 sources, 7 Tier-A sources, 5/5 clusters.",
   "preparedness_window": "Days to weeks",
-  "summary": "Severe, multi-domain disruption persists, led by conflict-related oil losses and cyber impacts on U.S. state payment systems; weather and displacement add regional Americas risks.",
-  "primary_driver": "Conflict-related energy infrastructure attacks and disrupted Hormuz shipping are constraining global oil supply and reinforcing logistics risk.",
+  "summary": "High, broad disruption risk persists, led by Hormuz attacks, cyber-service outages, U.S. health events, and severe-weather impacts. Trade agreements and continued escorted oil flows provide partial offsets.",
+  "primary_driver": "Interacting energy-shipping insecurity and cyber disruptions to essential/payment services.",
   "primary_stabilizers": [
-    "Oil shipments through key Middle East chokepoints increased 19% in 2026’s third quarter, indicating continued movement despite elevated security risks.",
-    "China extended suspension of several rare-earth, magnet, graphite, battery-material and related export controls affecting U.S. trade until January 10, 2027.",
-    "U.S. avocado inspections in western Mexico resumed normally after a temporary protest-related halt, reducing immediate risk to bilateral produce shipments.",
-    "A magnitude-5.6 earthquake southeast of Alaska’s Buldir Island triggered an information statement, but NOAA reported no tsunami warning, advisory, watch, or threat."
+    "November Middle East crude flows averaged about 13 million barrels daily, roughly 80% of prewar exports, with tankers using U.S.-protected lanes and bypass pipelines.",
+    "The United States and India signed an interim trade deal that could cap proposed U.S. tariffs on Indian imports at 17%.",
+    "The United States and Vietnam signed a trade deal under which Vietnam will eliminate tariffs on nearly all U.S. exports and remove other trade barriers.",
+    "FSOC says cyber incidents have not yet caused a systemic U.S. financial event, while agencies and institutions are strengthening continuity, third-party-risk, and incident-response capabilities."
   ],
   "domains": [
     {
@@ -68,7 +68,7 @@
       "impact": 93,
       "americas_exposure": 97,
       "trend": "rising",
-      "rationale": "Oil supply fell 2.3 mb/d amid accelerating attacks; Hormuz disruption affects global markets.",
+      "rationale": "Tanker attacks elevate Hormuz disruption risk, though escorted flows remain near 80% of prewar exports.",
       "name": "Energy security",
       "weight": 11
     },
@@ -78,7 +78,7 @@
       "impact": 98,
       "americas_exposure": 92,
       "trend": "rising",
-      "rationale": "Conflict is directly damaging Middle East and Russian energy infrastructure and disrupting shipping.",
+      "rationale": "Attacks on commercial tankers near Hormuz show active conflict spillover into maritime transit.",
       "name": "Military / geopolitical",
       "weight": 10
     },
@@ -88,27 +88,27 @@
       "impact": 91,
       "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "Energy losses and Hormuz disruption threaten freight and industrial inputs; alternate routes sustain some flows.",
+      "rationale": "Hormuz attacks threaten shipping; trade deals offer limited diversification support.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
     {
       "key": "trade",
-      "threat": 86,
+      "threat": 85,
       "impact": 76,
-      "americas_exposure": 86,
+      "americas_exposure": 85,
       "trend": "stable",
-      "rationale": "Battery-tariff probe raises forward risk, while Chinese export-control suspension and resumed avocado inspections stabilize flows.",
+      "rationale": "New U.S.-India and U.S.-Vietnam deals offset some friction, while expanded technology licensing constrains trade.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
     {
       "key": "technology",
-      "threat": 92,
-      "impact": 82,
-      "americas_exposure": 91,
+      "threat": 93,
+      "impact": 83,
+      "americas_exposure": 92,
       "trend": "rising",
-      "rationale": "Cyberattacks took multiple state payment portals offline; battery and critical-material policy risks persist.",
+      "rationale": "State-system attacks and financial incidents show active cyber disruption; semiconductor licensing adds access constraints.",
       "name": "Technology chokepoints",
       "weight": 7
     },
@@ -118,27 +118,27 @@
       "impact": 89,
       "americas_exposure": 93,
       "trend": "rising",
-      "rationale": "State service portals were taken offline; Haiti displacement and Southeast storm hazards add infrastructure pressure.",
+      "rationale": "State portals, temporary Miami access controls, and Florida flooding demonstrate service and mobility disruption.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
     {
       "key": "financial",
-      "threat": 84,
-      "impact": 74,
-      "americas_exposure": 85,
+      "threat": 85,
+      "impact": 75,
+      "americas_exposure": 86,
       "trend": "rising",
-      "rationale": "State payment-system cyber incidents caused access disruption; FSOC identifies plausible broader payment and liquidity consequences.",
+      "rationale": "Payment-system disruptions and financial-sector incidents raise risk, but FSOC reports no systemic U.S. event.",
       "name": "Financial-system stress",
       "weight": 10
     },
     {
       "key": "food",
       "threat": 91,
-      "impact": 76,
+      "impact": 77,
       "americas_exposure": 90,
       "trend": "rising",
-      "rationale": "FAO/WFP project worsening acute food insecurity, including the Central American Dry Corridor; Ecuador floods add regional pressure.",
+      "rationale": "Twenty-one active multistate foodborne investigations create direct consumer-health and product-access concerns.",
       "name": "Food & agriculture",
       "weight": 8
     },
@@ -148,27 +148,27 @@
       "impact": 85,
       "americas_exposure": 91,
       "trend": "rising",
-      "rationale": "Cyberattacks disrupted unemployment or payment access across more than a dozen U.S. states.",
+      "rationale": "Haiti displacement and temporary Miami security restrictions demonstrate localized civilian disruption.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
     {
       "key": "civil_unrest",
-      "threat": 69,
-      "impact": 68,
-      "americas_exposure": 71,
+      "threat": 70,
+      "impact": 69,
+      "americas_exposure": 72,
       "trend": "rising",
-      "rationale": "Gang fighting near Port-au-Prince displaced thousands; evidence indicates localized violence and evacuation.",
+      "rationale": "Haiti gang clashes and security operations displaced residents; evidence supports localized, not hemispheric, impact.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
     {
       "key": "public_health",
-      "threat": 88,
-      "impact": 87,
-      "americas_exposure": 85,
+      "threat": 89,
+      "impact": 88,
+      "americas_exposure": 86,
       "trend": "rising",
-      "rationale": "Ecuador flooding has affected 110,000 people and damaged homes; food-insecurity projections increase health risk.",
+      "rationale": "Measles outbreaks at a 35-year high and active foodborne investigations sustain elevated public-health pressure.",
       "name": "Public health / biological",
       "weight": 5
     },
@@ -178,7 +178,7 @@
       "impact": 95,
       "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "Active Ecuador flooding and an imminent Southeast U.S. flooding/severe-weather threat sustain high risk.",
+      "rationale": "Florida flooding and an imminent Northeast rain-wind event pose direct regional hazards.",
       "name": "Natural / environmental",
       "weight": 5
     }
@@ -187,9 +187,9 @@
     {
       "type": "payment_outage",
       "verified": true,
-      "scope": "regional",
+      "scope": "national",
       "status": "active",
-      "summary": "Cyberattacks affected unemployment or payment systems in more than a dozen U.S. states, with several portals taken offline; FSOC identifies payment disruption as a severe cyber-incident pathway.",
+      "summary": "Cyberattacks disrupted unemployment or payment systems in more than a dozen U.S. states, including offline benefits portals; separate financial transaction outages were reported.",
       "source_url": "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292",
       "evidence_ids": [
         "E7",
@@ -198,21 +198,21 @@
     }
   ],
   "verified_hard_trigger_count": 1,
-  "severe_hard_trigger_count": 0,
+  "severe_hard_trigger_count": 1,
   "score_calibration": {
     "raw_score": 87,
     "published_score": 87,
-    "previous_daily_anchor": 85,
+    "previous_daily_anchor": 87,
     "rate_limit_applied": false,
-    "daily_rate_limit": 6,
+    "daily_rate_limit": null,
     "sustained_90_for_48h": false,
     "high_impact_domain_count": 11
   },
   "score_components": {
     "global_threat_pressure": 90,
     "observed_civilian_disruption": 85,
-    "coupling": 82,
-    "momentum": 78,
+    "coupling": 78,
+    "momentum": 84,
     "americas_exposure": 90
   },
   "drivers": [
@@ -237,74 +237,74 @@
       "note": ""
     },
     {
-      "name": "Critical infrastructure / cyber",
+      "name": "Technology chokepoints",
       "severity": "critical",
       "note": ""
     },
     {
-      "name": "Technology chokepoints",
+      "name": "Critical infrastructure / cyber",
       "severity": "critical",
       "note": ""
     }
   ],
   "areas_to_watch": [
     {
-      "name": "Global oil supply and Strait of Hormuz shipping",
+      "name": "Strait of Hormuz energy and shipping",
       "severity": "critical",
-      "why": "Attacks have already reduced global oil supply and shipping disruption is affecting markets."
+      "why": "Recent tanker attacks could further impair energy flows and maritime logistics despite escorted transit."
     },
     {
-      "name": "U.S. state payment and unemployment systems",
+      "name": "U.S. cyber-dependent benefits and finance systems",
       "severity": "high",
-      "why": "Active cyber incidents have disrupted access across more than a dozen states."
+      "why": "Active state payment disruptions and financial-sector incidents could spread through shared dependencies."
     },
     {
-      "name": "Southeast U.S. severe weather",
+      "name": "U.S. weather and public health",
       "severity": "high",
-      "why": "Flooding, damaging winds, and isolated tornadoes are forecast through Monday night."
+      "why": "Flooding, severe-weather forecasts, measles outbreaks, and foodborne investigations create concurrent localized burdens."
     },
     {
-      "name": "Haiti, especially Port-au-Prince area",
+      "name": "Haiti security and displacement",
       "severity": "high",
-      "why": "Gang fighting has driven evacuations and new displacement."
+      "why": "Gang violence and security operations are causing active displacement and localized access disruption."
     },
     {
-      "name": "Ecuador and Central American food-security conditions",
-      "severity": "high",
-      "why": "Flood impacts are ongoing and El Niño-linked food insecurity is projected to worsen."
+      "name": "Miami G20 mobility restrictions",
+      "severity": "medium",
+      "why": "Temporary restricted areas and road diversions remain in effect through December 16."
     }
   ],
   "signals": [
     {
-      "title": "Oil supply falls amid infrastructure attacks",
-      "summary": "Global oil supply fell 2.3 million barrels per day in November as attacks on Middle Eastern and Russian energy infrastructure accelerated.",
-      "url": "https://www.iea.org/reports/oil-market-report-december-2026",
+      "title": "Two tankers attacked in Hormuz",
+      "summary": "Two tankers were attacked near the Strait of Hormuz on December 14; Nakilat said its LNG carrier Al Kharsaah was damaged and under assessment.",
+      "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60",
+      "source": "Associated Press",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "category": "MILITARY",
+      "impact": "up"
+    },
+    {
+      "title": "IEA warns of shipping vulnerability",
+      "summary": "The IEA says rising oil and gas shipping volumes increase exposure to infrastructure damage, disrupted trade routes, and worsening energy-security risks.",
+      "url": "https://www.iea.org/news/extreme-weather-poses-growing-risks-to-global-oil-and-natural-gas-shipping-new-iea-report-finds",
       "source": "International Energy Agency",
-      "published_at": "2026-12-10T00:00:00.000Z",
+      "published_at": "2026-11-18T00:00:00.000Z",
       "category": "ENERGY",
       "impact": "up"
     },
     {
-      "title": "Hormuz disruption reaches global markets",
-      "summary": "The IEA reports that Middle East conflict and disrupted Strait of Hormuz shipping are affecting energy markets worldwide, with further escalation posing additional risk.",
-      "url": "https://www.iea.org/reports/world-energy-outlook-2026",
-      "source": "International Energy Agency",
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "category": "ENERGY",
-      "impact": "up"
-    },
-    {
-      "title": "U.S. opens battery tariff probe",
-      "summary": "The U.S. opened a national-security investigation into imported batteries and related components, potentially leading to higher tariffs targeting China-linked supply chains.",
-      "url": "https://commoditynews.morgandowney.com/news/2026-12-12",
-      "source": "Reuters via Morgan Downey Commodity News",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "category": "TRADE",
+      "title": "Global quantum and semiconductor licensing",
+      "summary": "BIS imposed worldwide licensing requirements on selected quantum and semiconductor commodities, software, and technologies.",
+      "url": "https://public-inspection.federalregister.gov/2026-25447.pdf#page=1",
+      "source": "Federal Register",
+      "published_at": "2026-12-12T00:00:00.000Z",
+      "category": "TECH",
       "impact": "up"
     },
     {
       "title": "State payment systems disrupted",
-      "summary": "Cyberattacks affected unemployment or payment systems in more than a dozen states, with unusual banking-information changes and several portals taken offline.",
+      "summary": "Cyberattacks disrupted unemployment or payment systems in more than a dozen states, with some benefits portals taken offline and suspicious banking-detail changes reported.",
       "url": "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292",
       "source": "Associated Press",
       "published_at": "2026-12-11T00:00:00.000Z",
@@ -312,39 +312,30 @@
       "impact": "up"
     },
     {
-      "title": "Financial-system cyber risk",
-      "summary": "FSOC says severe cyber incidents could disrupt payments, impair liquidity access, compromise data, and undermine depositor and investor confidence, but no U.S. systemic event has occurred.",
-      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
-      "source": "U.S. Treasury FSOC",
-      "published_at": "2026-12-10T00:00:00.000Z",
+      "title": "Financial firms face cyber surge",
+      "summary": "Reuters reported recent financial-sector cyber incidents, including National Australia Bank’s internet-banking disruption and Principal Financial Group’s continuing retirement-account transaction outage.",
+      "url": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751",
+      "source": "Reuters",
+      "published_at": "2026-12-14T00:00:00.000Z",
       "category": "TECH",
       "impact": "up"
     },
     {
-      "title": "Haiti evacuations",
-      "summary": "Haitian and international forces battling gangs near Port-au-Prince prompted thousands to evacuate Carrefour by boat; 2,586 people were displaced since November 30.",
-      "url": "https://apnews.com/article/fb94f250eb33c06bffce2424f96b8e18",
+      "title": "Florida flooding and storm impacts",
+      "summary": "Heavy rain caused flooding and river warnings in central Florida, while strong winds and tornado watches affected parts of the East Coast.",
+      "url": "https://apnews.com/article/4e889ffba4adfb0d3ab1b699ef63f796",
       "source": "Associated Press",
-      "published_at": "2026-12-12T00:00:00.000Z",
-      "category": "CIVIL",
-      "impact": "up"
-    },
-    {
-      "title": "Southeast storm threat",
-      "summary": "NWS warned of 3–6 inches of rain, flooding, damaging winds and isolated tornadoes across northeast Florida and southeast Georgia through Monday night.",
-      "url": "https://www.weather.gov/media/jax/briefings/nws-jax-briefing.pdf",
-      "source": "National Weather Service",
-      "published_at": "2026-12-13T00:00:00.000Z",
+      "published_at": "2026-12-14T00:00:00.000Z",
       "category": "NATURAL",
       "impact": "up"
     },
     {
-      "title": "Ecuador floods persist",
-      "summary": "El Niño-linked rains have affected about 110,000 people in Ecuador since August, damaging roughly 52,000 homes and killing 47, according to officials.",
-      "url": "https://ftp.cpc.ncep.noaa.gov/fews/DroughtMonitor/hazard_news/index.html",
-      "source": "NOAA FEWS NET hazard tracker citing Reuters",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "category": "FOOD",
+      "title": "Haiti gang clashes displace residents",
+      "summary": "Gang clashes and security operations around Carrefour forced thousands to evacuate; UN OCHA reported more than 2,600 displaced since November 30.",
+      "url": "https://un-ocha.github.io/ocha-media-monitoring/editions/2026-12-13/",
+      "source": "UN OCHA media monitoring citing Associated Press",
+      "published_at": "2026-12-13T00:00:00.000Z",
+      "category": "CIVIL",
       "impact": "up"
     }
   ],
@@ -1005,12 +996,22 @@
       "americas": 90,
       "conflict": 99,
       "momentum": 78
+    },
+    {
+      "date": "2026-12-15",
+      "preparedness": 87,
+      "raw_preparedness": 87,
+      "threat": 90,
+      "impact": 85,
+      "americas": 90,
+      "conflict": 99,
+      "momentum": 84
     }
   ],
   "evidence_quality": {
-    "evidence_count": 14,
-    "fresh_count": 10,
-    "unique_sources": 10,
+    "evidence_count": 15,
+    "fresh_count": 12,
+    "unique_sources": 9,
     "tier_a_sources": 7,
     "clusters": 5,
     "domains_covered": 12,
@@ -1020,129 +1021,126 @@
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Oil supply falls amid infrastructure attacks",
-      "source": "International Energy Agency",
-      "url": "https://www.iea.org/reports/oil-market-report-december-2026",
-      "source_domain": "iea.org",
+      "title": "Two tankers attacked in Hormuz",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/eb82c77adf0e1bda46ce251a1779ed60",
+      "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
-        "energy",
         "military",
+        "energy",
         "supply_chain"
       ],
-      "geography": "Global; Middle East and Russia",
+      "geography": "Strait of Hormuz",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Global oil supply fell 2.3 million barrels per day in November as attacks on Middle Eastern and Russian energy infrastructure accelerated.",
+      "fact": "Two tankers were attacked near the Strait of Hormuz on December 14; Nakilat said its LNG carrier Al Kharsaah was damaged and under assessment.",
       "americas_relevant": true
     },
     {
       "id": "E2",
-      "title": "Hormuz disruption reaches global markets",
-      "source": "International Energy Agency",
-      "url": "https://www.iea.org/reports/world-energy-outlook-2026",
-      "source_domain": "iea.org",
+      "title": "Oil exports continue under escorts",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481",
+      "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "age_days": 23,
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "age_days": 14,
       "cluster": "military_energy_shipping",
       "domains": [
         "energy",
-        "military",
-        "supply_chain"
+        "supply_chain",
+        "military"
       ],
-      "geography": "Strait of Hormuz; global",
-      "evidence_type": "observed",
+      "geography": "Persian Gulf and Strait of Hormuz",
+      "evidence_type": "stabilizer",
       "materiality": "high",
-      "fact": "The IEA reports that Middle East conflict and disrupted Strait of Hormuz shipping are affecting energy markets worldwide, with further escalation posing additional risk.",
+      "fact": "November Middle East crude flows averaged about 13 million barrels daily, roughly 80% of prewar exports, with tankers using U.S.-protected lanes and bypass pipelines.",
       "americas_relevant": true
     },
     {
       "id": "E3",
-      "title": "Alternative routes sustain some oil flows",
-      "source": "U.S. Energy Information Administration",
-      "url": "https://www.eia.gov/TODAYinENERGY/detail.php?id=68485",
-      "source_domain": "eia.gov",
+      "title": "IEA warns of shipping vulnerability",
+      "source": "International Energy Agency",
+      "url": "https://www.iea.org/news/extreme-weather-poses-growing-risks-to-global-oil-and-natural-gas-shipping-new-iea-report-finds",
+      "source_domain": "iea.org",
       "source_tier": "A",
-      "published_at": "2026-11-20T00:00:00.000Z",
-      "age_days": 23,
+      "published_at": "2026-11-18T00:00:00.000Z",
+      "age_days": 27,
       "cluster": "military_energy_shipping",
       "domains": [
         "energy",
         "supply_chain",
-        "trade"
+        "natural"
       ],
-      "geography": "Middle East; global",
-      "evidence_type": "stabilizer",
+      "geography": "Global",
+      "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "Oil shipments through key Middle East chokepoints increased 19% in 2026’s third quarter, indicating continued movement despite elevated security risks.",
+      "fact": "The IEA says rising oil and gas shipping volumes increase exposure to infrastructure damage, disrupted trade routes, and worsening energy-security risks.",
       "americas_relevant": true
     },
     {
       "id": "E4",
-      "title": "U.S. opens battery tariff probe",
-      "source": "Reuters via Morgan Downey Commodity News",
-      "url": "https://commoditynews.morgandowney.com/news/2026-12-12",
-      "source_domain": "commoditynews.morgandowney.com",
-      "source_tier": "C",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "age_days": 2,
+      "title": "U.S.-India interim trade deal",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/3a551a6e7372d857076c2a4fe44fa081",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
-        "supply_chain",
-        "technology"
+        "supply_chain"
       ],
-      "geography": "United States; China",
-      "evidence_type": "forward",
+      "geography": "United States–India",
+      "evidence_type": "stabilizer",
       "materiality": "high",
-      "fact": "The U.S. opened a national-security investigation into imported batteries and related components, potentially leading to higher tariffs targeting China-linked supply chains.",
+      "fact": "The United States and India signed an interim trade deal that could cap proposed U.S. tariffs on Indian imports at 17%.",
       "americas_relevant": true
     },
     {
       "id": "E5",
-      "title": "China extends critical-materials pause",
-      "source": "Reuters via Morgan Downey Commodity News",
-      "url": "https://commoditynews.morgandowney.com/news/regulation",
-      "source_domain": "commoditynews.morgandowney.com",
-      "source_tier": "C",
-      "published_at": "2026-12-10T00:00:00.000Z",
+      "title": "Global quantum and semiconductor licensing",
+      "source": "Federal Register",
+      "url": "https://public-inspection.federalregister.gov/2026-25447.pdf#page=1",
+      "source_domain": "public-inspection.federalregister.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-12T00:00:00.000Z",
       "age_days": 3,
       "cluster": "trade_supply_technology",
       "domains": [
-        "trade",
-        "supply_chain",
-        "technology"
+        "technology",
+        "trade"
       ],
-      "geography": "China; United States",
-      "evidence_type": "stabilizer",
+      "geography": "Global",
+      "evidence_type": "observed",
       "materiality": "high",
-      "fact": "China extended suspension of several rare-earth, magnet, graphite, battery-material and related export controls affecting U.S. trade until January 10, 2027.",
+      "fact": "BIS imposed worldwide licensing requirements on selected quantum and semiconductor commodities, software, and technologies.",
       "americas_relevant": true
     },
     {
       "id": "E6",
-      "title": "EU targets China dependence",
-      "source": "Reuters",
-      "url": "https://www.investing.com/news/economic-indicators/eu-to-propose-diversification-trade-strikeback-tools-to-protect-critical-supplies-5075433",
-      "source_domain": "investing.com",
-      "source_tier": "C",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "age_days": 4,
+      "title": "U.S.-Vietnam tariff agreement",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/45fb3bb735487b06f693bdfa62f3f193",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
-        "supply_chain",
-        "technology"
+        "supply_chain"
       ],
-      "geography": "European Union; China",
-      "evidence_type": "forward",
+      "geography": "United States–Vietnam",
+      "evidence_type": "stabilizer",
       "materiality": "medium",
-      "fact": "The European Commission plans initial measures on permanent magnets and inverters, with semiconductors, batteries and critical materials among potential subsequent targets.",
-      "americas_relevant": false
+      "fact": "The United States and Vietnam signed a trade deal under which Vietnam will eliminate tariffs on nearly all U.S. exports and remove other trade barriers.",
+      "americas_relevant": true
     },
     {
       "id": "E7",
@@ -1152,158 +1150,176 @@
       "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-12-11T00:00:00.000Z",
-      "age_days": 2,
+      "age_days": 4,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "technology",
         "financial",
-        "domestic"
+        "critical_infrastructure"
       ],
       "geography": "United States",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Cyberattacks affected unemployment or payment systems in more than a dozen states, with unusual banking-information changes and several portals taken offline.",
+      "fact": "Cyberattacks disrupted unemployment or payment systems in more than a dozen states, with some benefits portals taken offline and suspicious banking-detail changes reported.",
       "americas_relevant": true
     },
     {
       "id": "E8",
-      "title": "Financial-system cyber risk",
-      "source": "U.S. Treasury FSOC",
-      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
-      "source_domain": "home.treasury.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "age_days": 3,
+      "title": "Financial firms face cyber surge",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751",
+      "source_domain": "investing.com",
+      "source_tier": "C",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "technology",
         "financial"
       ],
+      "geography": "Global",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "Reuters reported recent financial-sector cyber incidents, including National Australia Bank’s internet-banking disruption and Principal Financial Group’s continuing retirement-account transaction outage.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E9",
+      "title": "No systemic cyber event reported",
+      "source": "U.S. Treasury Financial Stability Oversight Council",
+      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+      "source_domain": "home.treasury.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "age_days": 4,
+      "cluster": "cyber_infrastructure_finance",
+      "domains": [
+        "technology",
+        "financial",
+        "critical_infrastructure"
+      ],
       "geography": "United States",
-      "evidence_type": "forward",
+      "evidence_type": "stabilizer",
       "materiality": "high",
-      "fact": "FSOC says severe cyber incidents could disrupt payments, impair liquidity access, compromise data, and undermine depositor and investor confidence, but no U.S. systemic event has occurred.",
+      "fact": "FSOC says cyber incidents have not yet caused a systemic U.S. financial event, while agencies and institutions are strengthening continuity, third-party-risk, and incident-response capabilities.",
       "americas_relevant": true
     },
     {
       "id": "E10",
-      "title": "Haiti evacuations",
+      "title": "Florida flooding and storm impacts",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/fb94f250eb33c06bffce2424f96b8e18",
+      "url": "https://apnews.com/article/4e889ffba4adfb0d3ab1b699ef63f796",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-12T00:00:00.000Z",
+      "published_at": "2026-12-14T00:00:00.000Z",
       "age_days": 1,
       "cluster": "americas_civil",
       "domains": [
-        "civil_unrest",
-        "domestic",
+        "natural",
         "critical_infrastructure"
       ],
-      "geography": "Haiti",
+      "geography": "United States",
       "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "Haitian and international forces battling gangs near Port-au-Prince prompted thousands to evacuate Carrefour by boat; 2,586 people were displaced since November 30.",
+      "materiality": "medium",
+      "fact": "Heavy rain caused flooding and river warnings in central Florida, while strong winds and tornado watches affected parts of the East Coast.",
       "americas_relevant": true
     },
     {
       "id": "E11",
-      "title": "Southeast storm threat",
-      "source": "National Weather Service",
-      "url": "https://www.weather.gov/media/jax/briefings/nws-jax-briefing.pdf",
-      "source_domain": "weather.gov",
-      "source_tier": "A",
+      "title": "Haiti gang clashes displace residents",
+      "source": "UN OCHA media monitoring citing Associated Press",
+      "url": "https://un-ocha.github.io/ocha-media-monitoring/editions/2026-12-13/",
+      "source_domain": "un-ocha.github.io",
+      "source_tier": "C",
       "published_at": "2026-12-13T00:00:00.000Z",
-      "age_days": 0,
+      "age_days": 2,
       "cluster": "americas_civil",
       "domains": [
-        "natural",
-        "critical_infrastructure"
+        "civil_unrest",
+        "domestic"
       ],
-      "geography": "Southeastern United States",
-      "evidence_type": "forward",
-      "materiality": "medium",
-      "fact": "NWS warned of 3–6 inches of rain, flooding, damaging winds and isolated tornadoes across northeast Florida and southeast Georgia through Monday night.",
+      "geography": "Haiti",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "Gang clashes and security operations around Carrefour forced thousands to evacuate; UN OCHA reported more than 2,600 displaced since November 30.",
       "americas_relevant": true
     },
     {
       "id": "E12",
-      "title": "Avocado inspections resume",
+      "title": "Miami G20 security restrictions",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/4ef28177e735db53448f7a3808fd2834",
+      "url": "https://apnews.com/article/896ea076bb6f0ff76894c01bfdeeb520",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "age_days": 6,
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "americas_civil",
       "domains": [
-        "trade",
-        "supply_chain"
+        "domestic",
+        "critical_infrastructure"
       ],
-      "geography": "Mexico–United States",
-      "evidence_type": "stabilizer",
+      "geography": "United States",
+      "evidence_type": "observed",
       "materiality": "medium",
-      "fact": "U.S. avocado inspections in western Mexico resumed normally after a temporary protest-related halt, reducing immediate risk to bilateral produce shipments.",
+      "fact": "The Miami-area G20 summit generated temporary security controls and traffic disruption, including restricted areas and road diversions through December 16.",
       "americas_relevant": true
     },
     {
       "id": "E13",
-      "title": "Ecuador floods persist",
-      "source": "NOAA FEWS NET hazard tracker citing Reuters",
-      "url": "https://ftp.cpc.ncep.noaa.gov/fews/DroughtMonitor/hazard_news/index.html",
-      "source_domain": "ftp.cpc.ncep.noaa.gov",
+      "title": "U.S. measles concern",
+      "source": "CDC",
+      "url": "https://portugues.cdc.gov/coca/hcp/trainings/measles-guidance-for-the-front-line-what-clinicians-need-to-know.html",
+      "source_domain": "portugues.cdc.gov",
       "source_tier": "A",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "food_health_natural",
       "domains": [
-        "food",
-        "natural",
         "public_health"
       ],
-      "geography": "Ecuador",
+      "geography": "United States",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "El Niño-linked rains have affected about 110,000 people in Ecuador since August, damaging roughly 52,000 homes and killing 47, according to officials.",
+      "fact": "CDC says U.S. measles cases reached a 35-year high, with ongoing outbreaks and loss of elimination status creating urgent clinical and prevention concerns.",
       "americas_relevant": true
     },
     {
       "id": "E14",
-      "title": "Alaska earthquake; no tsunami",
-      "source": "NOAA/NWS",
-      "url": "https://preview-tsunami8.ncep.noaa.gov/",
-      "source_domain": "preview-tsunami8.ncep.noaa.gov",
+      "title": "Northeast rain and wind",
+      "source": "National Weather Service",
+      "url": "https://www.ready.noaa.gov/ready2-bin/state.pl?product=discuss&state=ny",
+      "source_domain": "ready.noaa.gov",
       "source_tier": "A",
-      "published_at": "2026-12-13T00:00:00.000Z",
+      "published_at": "2026-12-15T00:00:00.000Z",
       "age_days": 0,
       "cluster": "food_health_natural",
       "domains": [
         "natural"
       ],
-      "geography": "Alaska and Pacific coast",
-      "evidence_type": "stabilizer",
+      "geography": "Northeastern United States",
+      "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "A magnitude-5.6 earthquake southeast of Alaska’s Buldir Island triggered an information statement, but NOAA reported no tsunami warning, advisory, watch, or threat.",
+      "fact": "NWS forecasts locally heavy rain, 45–55 mph gusts, localized flooding, coastal erosion, and minor coastal flooding across parts of the Northeast.",
       "americas_relevant": true
     },
     {
       "id": "E15",
-      "title": "Food-security risks expanding",
-      "source": "FAO/WFP",
-      "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/",
-      "source_domain": "fao.org",
-      "source_tier": "C",
-      "published_at": "2026-11-27T00:00:00.000Z",
-      "age_days": 16,
+      "title": "Active foodborne investigations",
+      "source": "CDC",
+      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
+      "source_domain": "cdc.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "age_days": 6,
       "cluster": "food_health_natural",
       "domains": [
         "food",
-        "natural"
+        "public_health"
       ],
-      "geography": "Southern Africa and Central American Dry Corridor",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "FAO and WFP project acute food insecurity will worsen significantly from December 2026 through May 2027 in newly identified El Niño-affected hotspots.",
+      "geography": "United States",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "CDC reports 21 active multistate investigations across Campylobacter, E. coli, Listeria, and Salmonella, including implicated sprouts, eggs, oysters, cheese, and infant formula.",
       "americas_relevant": true
     }
   ],
@@ -1311,8 +1327,8 @@
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
     "web_search_calls": 7,
-    "estimated_run_cost_usd": 0.108464,
-    "estimated_period_spend_usd": 0.394773,
+    "estimated_run_cost_usd": 0.108972,
+    "estimated_period_spend_usd": 0.503745,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },
