@@ -4,7 +4,7 @@
   "period_end": "2027-03-10",
   "allocated_usd": 10,
   "operational_stop_usd": 9,
-  "estimated_spent_usd": 0.503745,
+  "estimated_spent_usd": 0.602013,
   "entries": [
     {
       "run_id": "48723521801",
@@ -365,6 +365,66 @@
       "output_tokens": 1043,
       "web_search_calls": 0,
       "estimated_cost_usd": 0.021055
+    },
+    {
+      "run_id": "49730271042",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T05:54:52.702Z",
+      "stage": "research:military_energy_shipping",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13638,
+      "cached_input_tokens": 0,
+      "output_tokens": 608,
+      "web_search_calls": 3,
+      "estimated_cost_usd": 0.033702
+    },
+    {
+      "run_id": "49730271042",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T05:55:20.909Z",
+      "stage": "research:trade_supply_technology",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13373,
+      "cached_input_tokens": 0,
+      "output_tokens": 599,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013639
+    },
+    {
+      "run_id": "49730271042",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T05:55:49.202Z",
+      "stage": "research:cyber_infrastructure_finance",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13353,
+      "cached_input_tokens": 0,
+      "output_tokens": 582,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013615
+    },
+    {
+      "run_id": "49730271042",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T05:56:20.532Z",
+      "stage": "research:americas_civil",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13651,
+      "cached_input_tokens": 0,
+      "output_tokens": 641,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.023745
+    },
+    {
+      "run_id": "49730271042",
+      "date": "2026-12-16",
+      "timestamp": "2026-12-16T05:56:48.423Z",
+      "stage": "research:food_health_natural",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13208,
+      "cached_input_tokens": 0,
+      "output_tokens": 568,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013568
     }
   ]
 }
