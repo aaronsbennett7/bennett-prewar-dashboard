@@ -1,15 +1,23 @@
 {
   "schema_version": 1,
   "engine_version": "5.3",
-  "date": "2026-12-16",
-  "status": "STALE",
-  "started_at": "2026-12-16T21:00:10.404Z",
-  "completed_at": "2026-12-16T21:03:51.965Z",
-  "message": "Assessment: response status incomplete; max_output_tokens",
-  "dashboard_preserved": true,
-  "last_verified_update": "2026-12-15T10:05:11.645Z",
-  "web_search_calls": 6,
-  "estimated_partial_run_cost_usd": 0.077764,
-  "estimated_period_spend_usd": 0.679778,
+  "date": "2026-12-17",
+  "status": "VERIFIED",
+  "started_at": "2026-12-17T17:54:17.346Z",
+  "completed_at": "2026-12-17T17:57:55.171Z",
+  "message": "Published verified v5 assessment: 87 HIGH ALERT.",
+  "research_quality": {
+    "evidence_count": 15,
+    "fresh_count": 11,
+    "unique_sources": 9,
+    "tier_a_sources": 9,
+    "clusters": 5,
+    "domains_covered": 11,
+    "confidence_cap": 88,
+    "publishable": true
+  },
+  "web_search_calls": 7,
+  "estimated_run_cost_usd": 0.109794,
+  "estimated_period_spend_usd": 0.789572,
   "operational_stop_usd": 9
 }
