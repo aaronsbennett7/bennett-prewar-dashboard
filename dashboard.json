@@ -2,9 +2,9 @@
   "schema_version": 5,
   "engine_version": "5.3",
   "data_status": "VERIFIED",
-  "as_of": "2026-12-17",
-  "updated_at": "2026-12-17T17:57:55.170Z",
-  "last_successful_update": "2026-12-17T17:57:55.170Z",
+  "as_of": "2026-12-18",
+  "updated_at": "2026-12-18T17:44:30.870Z",
+  "last_successful_update": "2026-12-18T17:44:30.870Z",
   "preparedness_urgency": 87,
   "raw_preparedness_urgency": 87,
   "preparedness_stage": "HIGH ALERT",
@@ -13,7 +13,7 @@
   "observed_civilian_disruption": 86,
   "americas_exposure": 90,
   "americas_stage": "SEVERE",
-  "americas_summary": "Americas exposure is high through energy prices, shipping and technology dependencies, plus U.S. food-safety investigations and forecast winter transport hazards. Observed U.S. outages and road closures are localized.",
+  "americas_summary": "The Americas face exposure through energy and shipping costs, technology/trade constraints, a U.S. payment-service incident, Guatemala emergency restrictions, and western U.S. winter-weather risks.",
   "americas_components": [
     {
       "name": "Military / geopolitical",
@@ -48,18 +48,17 @@
   ],
   "conflict_escalation": 99,
   "coupling_score": 82,
-  "momentum_score": 76,
-  "confidence_score": 88,
-  "confidence_level": "HIGH",
-  "confidence_rationale": "Fresh, high-quality evidence from multiple Tier A sources directly documents maritime, regulatory, infrastructure, food-safety, and weather conditions; some systemic risks remain forward-looking. Evidence gate: 15 items, 9 sources, 9 Tier-A sources, 5/5 clusters.",
+  "momentum_score": 74,
+  "confidence_score": 75,
+  "confidence_level": "MODERATE",
+  "confidence_rationale": "Fresh, multi-source evidence covers all domains, including several Tier A sources; some cyber and trade details rely on lower-tier reporting. Evidence gate: 13 items, 9 sources, 5 Tier-A sources, 5/5 clusters.",
   "preparedness_window": "Days to weeks",
-  "summary": "Severe, multi-domain disruption risk remains centered on unresolved energy and maritime-security shocks, with active but localized U.S. infrastructure and food-safety impacts. Resilient oil flows, bank liquidity, and trade-truce talks provide partial offsets.",
-  "primary_driver": "Unresolved Hormuz disruption and a tanker sinking near Bab el-Mandeb, reinforcing energy, shipping, and supply-chain risks.",
+  "summary": "Severe, multi-domain disruption persists, led by attacks affecting commercial maritime routes, with concurrent U.S. payment-service degradation and winter-weather risks. Trade diplomacy provides a limited stabilizer.",
+  "primary_driver": "Military-linked disruption to commercial shipping in the Red Sea/Gulf of Aden and wider regional routes, with energy and supply-chain implications.",
   "primary_stabilizers": [
-    "Persian Gulf crude exports averaged about 13 million barrels daily in November, roughly 80% of prewar levels despite fragile shipping conditions.",
-    "China said it is working to extend the U.S. trade truce, with rare-earth export flows and U.S. technology restrictions central to negotiations.",
-    "The Federal Reserve says aggregate bank liquidity remained in the upper half of its historical distribution, despite continued declines for large banks.",
-    "NOAA reported a magnitude-5.5 Alaska earthquake but confirmed no tsunami warning, advisory, watch, or threat was in effect."
+    "China said its economic teams would work to extend the U.S.-China trade arrangements, reducing immediate risk of renewed tariff escalation.",
+    "Eswatini’s central bank reported stable aggregate liquidity and continued operational payment-system growth despite elevated cyber and sovereign-risk concerns.",
+    "Core financial and payment systems remain under continuous monitoring; no unverified reassurance is treated as evidence."
   ],
   "domains": [
     {
@@ -68,7 +67,7 @@
       "impact": 94,
       "americas_exposure": 97,
       "trend": "rising",
-      "rationale": "Unresolved Hormuz shock and tanker loss on the Suez approach sustain global energy disruption risk despite partial export resilience.",
+      "rationale": "Attacks and major route disruption threaten oil shipping and energy costs.",
       "name": "Energy security",
       "weight": 11
     },
@@ -78,37 +77,37 @@
       "impact": 98,
       "americas_exposure": 92,
       "trend": "rising",
-      "rationale": "A projectile attack sank an oil tanker near Bab el-Mandeb amid unresolved Hormuz disruption.",
+      "rationale": "Reported attacks by multiple forces are disrupting commercial maritime security.",
       "name": "Military / geopolitical",
       "weight": 10
     },
     {
       "key": "supply_chain",
       "threat": 96,
-      "impact": 92,
+      "impact": 93,
       "americas_exposure": 95,
       "trend": "rising",
-      "rationale": "Maritime insecurity, unresolved energy disruption, mineral concentration, and new technology controls reinforce logistics risk.",
+      "rationale": "Commercial-shipping attacks and unresolved rare-earth access risks constrain flows.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
     {
       "key": "trade",
-      "threat": 85,
+      "threat": 84,
       "impact": 77,
       "americas_exposure": 85,
       "trend": "stable",
-      "rationale": "New U.S. technology licensing requirements raise friction, while extension of the U.S.-China truce is being pursued.",
+      "rationale": "Unresolved tariffs and technology issues persist, partly offset by truce-extension efforts.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
     {
       "key": "technology",
       "threat": 94,
-      "impact": 84,
+      "impact": 85,
       "americas_exposure": 93,
       "trend": "rising",
-      "rationale": "Worldwide licensing controls add direct technology-access friction; cyber disruption remains a material financial-services risk.",
+      "rationale": "New U.S. controls and payment-service degradation raise operational friction.",
       "name": "Technology chokepoints",
       "weight": 7
     },
@@ -118,17 +117,17 @@
       "impact": 89,
       "americas_exposure": 93,
       "trend": "rising",
-      "rationale": "Localized Pennsylvania outages and road closures are active; cyber and winter-weather risks could disrupt essential services.",
+      "rationale": "U.S. payment disruption and forecast winter weather pose service-continuity risks.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
     {
       "key": "financial",
       "threat": 85,
-      "impact": 75,
+      "impact": 76,
       "americas_exposure": 86,
       "trend": "stable",
-      "rationale": "Financial-system cyber and funding vulnerabilities persist, but reported aggregate U.S. bank liquidity is resilient.",
+      "rationale": "A U.S. payment processor remains degraded, though restoration is underway.",
       "name": "Financial-system stress",
       "weight": 10
     },
@@ -138,7 +137,7 @@
       "impact": 79,
       "americas_exposure": 91,
       "trend": "rising",
-      "rationale": "Active multistate foodborne investigations and PFAS findings affect food safety; holiday weather may impair transport and agriculture.",
+      "rationale": "Cholera linked to contaminated food and water underscores ongoing food-safety vulnerability.",
       "name": "Food & agriculture",
       "weight": 8
     },
@@ -148,17 +147,17 @@
       "impact": 85,
       "americas_exposure": 91,
       "trend": "rising",
-      "rationale": "Localized road closures, outages, and South Florida emergency measures show active but geographically limited public-service strain.",
+      "rationale": "Expanded Guatemala emergency measures impose curfews and movement restrictions.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
     {
       "key": "civil_unrest",
       "threat": 70,
-      "impact": 69,
+      "impact": 70,
       "americas_exposure": 72,
       "trend": "stable",
-      "rationale": "No evidence supplied of material unrest-driven civilian disruption.",
+      "rationale": "Emergency restrictions are active in Guatemala; underlying unrest details are limited.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
@@ -168,7 +167,7 @@
       "impact": 89,
       "americas_exposure": 87,
       "trend": "rising",
-      "rationale": "Twenty active multistate foodborne investigations and PFAS detections support elevated ongoing health risk.",
+      "rationale": "DRC Ebola spread is accelerating; CDC reports low current U.S. public risk.",
       "name": "Public health / biological",
       "weight": 5
     },
@@ -178,41 +177,41 @@
       "impact": 95,
       "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "Forecast Christmas-week heavy precipitation, snow, and wind elevate near-term U.S. disruption risk; Alaska quake caused no tsunami threat.",
+      "rationale": "Major U.S. winter weather, including prolonged heavy western snow, is forecast.",
       "name": "Natural / environmental",
       "weight": 5
     }
   ],
   "hard_triggers": [
     {
-      "type": "shipping_chokepoint_closure",
+      "type": "emergency_civil_order",
       "verified": true,
-      "scope": "multinational",
+      "scope": "regional",
       "status": "active",
-      "summary": "Systemic Hormuz disruption remains unresolved, while a tanker was sunk near the Bab el-Mandeb route.",
-      "source_url": "https://apnews.com/article/c2cf5500fe2f465c4c482bcc134e4cfc",
+      "summary": "Guatemala expanded emergency measures, including curfews and restrictions on movement and public gatherings.",
+      "source_url": "https://gt.usembassy.gov/security-alert-u-s-embassy-guatemala-city-guatemala-december-17-2026/",
       "evidence_ids": [
-        "E1",
-        "E2"
+        "E10",
+        "E11"
       ]
     }
   ],
   "verified_hard_trigger_count": 1,
-  "severe_hard_trigger_count": 1,
+  "severe_hard_trigger_count": 0,
   "score_calibration": {
     "raw_score": 87,
     "published_score": 87,
     "previous_daily_anchor": 87,
     "rate_limit_applied": false,
-    "daily_rate_limit": null,
+    "daily_rate_limit": 6,
     "sustained_90_for_48h": false,
-    "high_impact_domain_count": 11
+    "high_impact_domain_count": 12
   },
   "score_components": {
     "global_threat_pressure": 90,
     "observed_civilian_disruption": 86,
     "coupling": 82,
-    "momentum": 76,
+    "momentum": 74,
     "americas_exposure": 90
   },
   "drivers": [
@@ -249,102 +248,93 @@
   ],
   "areas_to_watch": [
     {
-      "name": "Hormuz and Bab el-Mandeb maritime routes",
+      "name": "Maritime energy and shipping routes",
       "severity": "critical",
-      "why": "Unresolved energy-supply disruption and a tanker sinking can compound fuel and shipping impacts."
+      "why": "Further attacks could deepen route disruption, shipping delays, and energy-price pressure."
     },
     {
-      "name": "U.S. food safety",
+      "name": "U.S. payment-service restoration",
       "severity": "high",
-      "why": "Multiple active multistate investigations and PFAS findings affect consumer and supply confidence."
+      "why": "Ongoing degradation of payment, billing, and API services may constrain transactions."
     },
     {
-      "name": "Central and eastern U.S. holiday weather",
+      "name": "Western U.S. winter weather",
       "severity": "high",
-      "why": "Forecast snow, heavy precipitation, and winds may disrupt transport, power, and agriculture."
+      "why": "Heavy snow through December 21 may disrupt travel and infrastructure."
     },
     {
-      "name": "Technology and critical-mineral access",
-      "severity": "medium",
-      "why": "New licensing rules and concentrated mineral supply raise procurement risk."
+      "name": "DRC Ebola outbreak",
+      "severity": "high",
+      "why": "CDC reports accelerating spread, although current U.S. public risk is low."
     },
     {
-      "name": "Pennsylvania infrastructure conditions",
-      "severity": "medium",
-      "why": "Localized road closures and power outages warrant monitoring for expansion."
+      "name": "Guatemala emergency measures",
+      "severity": "high",
+      "why": "Curfews and movement restrictions remain active in additional departments."
     }
   ],
   "signals": [
     {
-      "title": "Tanker sunk near Bab el-Mandeb",
-      "summary": "An unidentified projectile struck and sank a Saudi-linked oil tanker near Djibouti, leaving seven missing on the Bab el-Mandeb route to Suez.",
-      "url": "https://apnews.com/article/c2cf5500fe2f465c4c482bcc134e4cfc",
+      "title": "Tanker attacks intensify",
+      "summary": "A Saudi-linked oil tanker remained afloat but burning near Djibouti after an attack, while India urged an end to attacks on commercial shipping.",
+      "url": "https://apnews.com/article/fade43a9ffd568495b5039172e8136f8",
       "source": "Associated Press",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "category": "MILITARY",
-      "impact": "up"
-    },
-    {
-      "title": "Hormuz disruption remains systemic",
-      "summary": "The IEA says 2026 disruption through Hormuz was the largest energy-supply shock recorded and remained unresolved as of November.",
-      "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary",
-      "source": "International Energy Agency",
-      "published_at": "2026-12-16T00:00:00.000Z",
+      "published_at": "2026-12-18T00:00:00.000Z",
       "category": "ENERGY",
       "impact": "up"
     },
     {
-      "title": "New semiconductor controls",
-      "summary": "BIS imposed worldwide licensing requirements covering selected quantum and semiconductor technologies, including backside-power-delivery software and technology.",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25447.pdf",
-      "source": "U.S. Federal Register / BIS",
-      "published_at": "2026-12-15T00:00:00.000Z",
+      "title": "Hormuz shipping risk expands",
+      "summary": "Germany convened regional powers over maritime security, citing attacks by Russia, Iran and Houthi forces causing major disruptions to shipping routes.",
+      "url": "https://apnews.com/article/3b9c8cabeea340f2e2840462fc15b3e0",
+      "source": "Associated Press",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "category": "MILITARY",
+      "impact": "up"
+    },
+    {
+      "title": "Rare-earth flows remain contested",
+      "summary": "U.S.-China talks ended without resolving tariffs, rare-earth supply, or advanced-chip access, leaving manufacturers exposed to continued policy uncertainty.",
+      "url": "https://uk.marketscreener.com/news/trump-xi-talks-end-with-tariffs-rare-earths-and-chips-unresolved-ce7850dfd18afe22",
+      "source": "Reuters via MarketScreener",
+      "published_at": "2026-12-16T00:00:00.000Z",
       "category": "TRADE",
       "impact": "up"
     },
     {
-      "title": "Critical-mineral concentration persists",
-      "summary": "IEA says many critical materials remain highly concentrated, difficult to substitute, strategically important, and subject to export restrictions.",
-      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/outlook",
-      "source": "International Energy Agency",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "category": "SUPPLY",
-      "impact": "up"
-    },
-    {
-      "title": "Cyber risk could impair markets",
-      "summary": "The Federal Reserve assesses that a cyber event affecting financial institutions or critical third parties could degrade market liquidity and disrupt financial services.",
-      "url": "https://www.federalreserve.gov/publications/2026-may-financial-stability-report-near-term-risks.htm",
-      "source": "Federal Reserve",
-      "published_at": "2026-05-08T00:00:00.000Z",
+      "title": "Advanced-technology controls took effect",
+      "summary": "BIS listed new controls on critical quantum and semiconductor technologies effective December 15, tightening U.S. technology-export compliance requirements.",
+      "url": "https://media.bis.gov/regulations/federal-register-notices?years=2026",
+      "source": "U.S. Bureau of Industry and Security",
+      "published_at": "2026-12-15T00:00:00.000Z",
       "category": "TECH",
       "impact": "up"
     },
     {
-      "title": "Pennsylvania roads and outages",
-      "summary": "Pennsylvania reported two major Pittsburgh-area road closures and 2,331 power-outage customers as of 0600 local time on December 17.",
-      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/daily-operations-reports/2026/daily%20report%20121726.pdf",
-      "source": "Pennsylvania Emergency Management Agency",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "category": "CYBER",
+      "title": "Payment processor disruption",
+      "summary": "CSG Forte reported an ongoing security incident degrading multiple payment, billing, and API services since December 16, with phased restoration underway.",
+      "url": "https://ti.gtfkd.com/briefing",
+      "source": "CSG Forte status page, summarized by TI brief",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "category": "FINANCE",
       "impact": "up"
     },
     {
-      "title": "PFAS detected in food chain",
-      "summary": "AP testing found PFAS contamination linked to sewage-sludge fertilizer in some U.S. farms and food products, while federal officials downplayed immediate consumer risk.",
-      "url": "https://apnews.com/article/4645c8ca5a52ea82419a0a3601027388",
-      "source": "Associated Press",
+      "title": "Polish energy cyberattack",
+      "summary": "Poland’s Orlen reported a major cyberattack on December 17; refineries and power units were safeguarded, but fuel-station card payments could be disrupted.",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/08/894921.htm",
+      "source": "Reuters/Bloomberg News summary via Insurance Journal",
       "published_at": "2026-12-17T00:00:00.000Z",
-      "category": "FOOD",
+      "category": "ENERGY",
       "impact": "up"
     },
     {
-      "title": "Active multistate foodborne investigations",
-      "summary": "CDC reported 20 active multistate investigations spanning Campylobacter, E. coli, Listeria, and Salmonella, including raw oysters, eggs, produce, cheese, and infant formula.",
-      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
-      "source": "CDC",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "category": "FOOD",
+      "title": "Guatemala emergency expanded",
+      "summary": "Guatemala extended emergency measures to additional departments, including curfews and restrictions on movement and public gatherings.",
+      "url": "https://gt.usembassy.gov/security-alert-u-s-embassy-guatemala-city-guatemala-december-17-2026/",
+      "source": "U.S. Embassy Guatemala City",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "category": "CIVIL",
       "impact": "up"
     }
   ],
@@ -1025,330 +1015,301 @@
       "americas": 90,
       "conflict": 99,
       "momentum": 76
+    },
+    {
+      "date": "2026-12-18",
+      "preparedness": 87,
+      "raw_preparedness": 87,
+      "threat": 90,
+      "impact": 86,
+      "americas": 90,
+      "conflict": 99,
+      "momentum": 74
     }
   ],
   "evidence_quality": {
-    "evidence_count": 15,
-    "fresh_count": 11,
+    "evidence_count": 13,
+    "fresh_count": 13,
     "unique_sources": 9,
-    "tier_a_sources": 9,
+    "tier_a_sources": 5,
     "clusters": 5,
-    "domains_covered": 11,
-    "confidence_cap": 88,
+    "domains_covered": 12,
+    "confidence_cap": 75,
     "publishable": true
   },
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Tanker sunk near Bab el-Mandeb",
+      "title": "Tanker attacks intensify",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/c2cf5500fe2f465c4c482bcc134e4cfc",
+      "url": "https://apnews.com/article/fade43a9ffd568495b5039172e8136f8",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-17T00:00:00.000Z",
+      "published_at": "2026-12-18T00:00:00.000Z",
       "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
-        "military",
         "energy",
+        "military",
         "supply_chain"
       ],
-      "geography": "Gulf of Aden / Bab el-Mandeb",
+      "geography": "Red Sea / Gulf of Aden",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "An unidentified projectile struck and sank a Saudi-linked oil tanker near Djibouti, leaving seven missing on the Bab el-Mandeb route to Suez.",
+      "fact": "A Saudi-linked oil tanker remained afloat but burning near Djibouti after an attack, while India urged an end to attacks on commercial shipping.",
       "americas_relevant": true
     },
     {
       "id": "E2",
-      "title": "Hormuz disruption remains systemic",
-      "source": "International Energy Agency",
-      "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary",
-      "source_domain": "iea.org",
-      "source_tier": "A",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "age_days": 1,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "energy",
-        "military",
-        "supply_chain"
-      ],
-      "geography": "Strait of Hormuz / global",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "The IEA says 2026 disruption through Hormuz was the largest energy-supply shock recorded and remained unresolved as of November.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E3",
-      "title": "Oil flows remain partly resilient",
+      "title": "Hormuz shipping risk expands",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481",
+      "url": "https://apnews.com/article/3b9c8cabeea340f2e2840462fc15b3e0",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "age_days": 16,
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
+        "military",
         "energy",
-        "supply_chain"
+        "supply_chain",
+        "trade"
       ],
-      "geography": "Persian Gulf / global",
-      "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "Persian Gulf crude exports averaged about 13 million barrels daily in November, roughly 80% of prewar levels despite fragile shipping conditions.",
+      "geography": "Middle East, Black Sea",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "Germany convened regional powers over maritime security, citing attacks by Russia, Iran and Houthi forces causing major disruptions to shipping routes.",
       "americas_relevant": true
     },
     {
       "id": "E4",
-      "title": "New semiconductor controls",
-      "source": "U.S. Federal Register / BIS",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25447.pdf",
-      "source_domain": "govinfo.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "age_days": 2,
-      "cluster": "trade_supply_technology",
-      "domains": [
-        "trade",
-        "technology",
-        "supply_chain"
-      ],
-      "geography": "United States / global",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "BIS imposed worldwide licensing requirements covering selected quantum and semiconductor technologies, including backside-power-delivery software and technology.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E5",
-      "title": "Trade-truce extension pursued",
-      "source": "Associated Press",
+      "title": "Trade truce extension pursued",
+      "source": "AP",
       "url": "https://apnews.com/article/4dc825c0b0ee818de07c81272f585936",
       "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-12-17T00:00:00.000Z",
-      "age_days": 0,
+      "age_days": 1,
+      "cluster": "trade_supply_technology",
+      "domains": [
+        "trade",
+        "supply_chain"
+      ],
+      "geography": "United States-China",
+      "evidence_type": "stabilizer",
+      "materiality": "high",
+      "fact": "China said its economic teams would work to extend the U.S.-China trade arrangements, reducing immediate risk of renewed tariff escalation.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E5",
+      "title": "Rare-earth flows remain contested",
+      "source": "Reuters via MarketScreener",
+      "url": "https://uk.marketscreener.com/news/trump-xi-talks-end-with-tariffs-rare-earths-and-chips-unresolved-ce7850dfd18afe22",
+      "source_domain": "uk.marketscreener.com",
+      "source_tier": "C",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "age_days": 2,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
         "supply_chain",
         "technology"
       ],
-      "geography": "United States / China",
-      "evidence_type": "stabilizer",
+      "geography": "United States-China",
+      "evidence_type": "observed",
       "materiality": "high",
-      "fact": "China said it is working to extend the U.S. trade truce, with rare-earth export flows and U.S. technology restrictions central to negotiations.",
+      "fact": "U.S.-China talks ended without resolving tariffs, rare-earth supply, or advanced-chip access, leaving manufacturers exposed to continued policy uncertainty.",
       "americas_relevant": true
     },
     {
       "id": "E6",
-      "title": "Critical-mineral concentration persists",
-      "source": "International Energy Agency",
-      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/outlook",
-      "source_domain": "iea.org",
+      "title": "Advanced-technology controls took effect",
+      "source": "U.S. Bureau of Industry and Security",
+      "url": "https://media.bis.gov/regulations/federal-register-notices?years=2026",
+      "source_domain": "media.bis.gov",
       "source_tier": "A",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "age_days": 0,
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "age_days": 3,
       "cluster": "trade_supply_technology",
       "domains": [
-        "supply_chain",
+        "technology",
         "trade"
       ],
-      "geography": "Global",
-      "evidence_type": "forward",
+      "geography": "United States",
+      "evidence_type": "observed",
       "materiality": "high",
-      "fact": "IEA says many critical materials remain highly concentrated, difficult to substitute, strategically important, and subject to export restrictions.",
+      "fact": "BIS listed new controls on critical quantum and semiconductor technologies effective December 15, tightening U.S. technology-export compliance requirements.",
       "americas_relevant": true
     },
     {
       "id": "E7",
-      "title": "Bank liquidity remains resilient",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-      "source_domain": "federalreserve.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "age_days": 7,
+      "title": "Payment processor disruption",
+      "source": "CSG Forte status page, summarized by TI brief",
+      "url": "https://ti.gtfkd.com/briefing",
+      "source_domain": "ti.gtfkd.com",
+      "source_tier": "C",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
-        "financial"
+        "financial",
+        "critical_infrastructure",
+        "technology"
       ],
       "geography": "United States",
-      "evidence_type": "stabilizer",
+      "evidence_type": "observed",
       "materiality": "medium",
-      "fact": "The Federal Reserve says aggregate bank liquidity remained in the upper half of its historical distribution, despite continued declines for large banks.",
+      "fact": "CSG Forte reported an ongoing security incident degrading multiple payment, billing, and API services since December 16, with phased restoration underway.",
       "americas_relevant": true
     },
     {
       "id": "E8",
-      "title": "Short-term funding is a stress channel",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
-      "source_domain": "federalreserve.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "age_days": 2,
+      "title": "Polish energy cyberattack",
+      "source": "Reuters/Bloomberg News summary via Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/08/894921.htm",
+      "source_domain": "insurancejournal.com",
+      "source_tier": "C",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
-        "financial"
+        "energy",
+        "critical_infrastructure",
+        "technology"
       ],
-      "geography": "United States",
-      "evidence_type": "forward",
+      "geography": "Poland",
+      "evidence_type": "observed",
       "materiality": "medium",
-      "fact": "The Federal Reserve warns short-term wholesale funding can evaporate rapidly when confidence falls or liquidity pressures intensify, amplifying systemic stress.",
-      "americas_relevant": true
+      "fact": "Poland’s Orlen reported a major cyberattack on December 17; refineries and power units were safeguarded, but fuel-station card payments could be disrupted.",
+      "americas_relevant": false
     },
     {
       "id": "E9",
-      "title": "Cyber risk could impair markets",
-      "source": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/publications/2026-may-financial-stability-report-near-term-risks.htm",
-      "source_domain": "federalreserve.gov",
-      "source_tier": "A",
-      "published_at": "2026-05-08T00:00:00.000Z",
-      "age_days": 223,
+      "title": "Financial-system stabilizer",
+      "source": "BIS",
+      "url": "https://www.bis.org/speeches/20261216-2026-financial-stability-review-launch",
+      "source_domain": "bis.org",
+      "source_tier": "C",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "age_days": 2,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
-        "technology",
-        "critical_infrastructure",
-        "financial"
+        "financial",
+        "technology"
       ],
-      "geography": "United States",
-      "evidence_type": "forward",
+      "geography": "Eswatini",
+      "evidence_type": "stabilizer",
       "materiality": "medium",
-      "fact": "The Federal Reserve assesses that a cyber event affecting financial institutions or critical third parties could degrade market liquidity and disrupt financial services.",
-      "americas_relevant": true
+      "fact": "Eswatini’s central bank reported stable aggregate liquidity and continued operational payment-system growth despite elevated cyber and sovereign-risk concerns.",
+      "americas_relevant": false
     },
     {
       "id": "E10",
-      "title": "Pennsylvania roads and outages",
-      "source": "Pennsylvania Emergency Management Agency",
-      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/daily-operations-reports/2026/daily%20report%20121726.pdf",
-      "source_domain": "pa.gov",
+      "title": "Guatemala emergency expanded",
+      "source": "U.S. Embassy Guatemala City",
+      "url": "https://gt.usembassy.gov/security-alert-u-s-embassy-guatemala-city-guatemala-december-17-2026/",
+      "source_domain": "gt.usembassy.gov",
       "source_tier": "A",
       "published_at": "2026-12-17T00:00:00.000Z",
-      "age_days": 0,
+      "age_days": 1,
       "cluster": "americas_civil",
       "domains": [
-        "critical_infrastructure",
-        "domestic"
+        "domestic",
+        "civil_unrest"
       ],
-      "geography": "United States—Pennsylvania",
+      "geography": "Guatemala",
       "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "Pennsylvania reported two major Pittsburgh-area road closures and 2,331 power-outage customers as of 0600 local time on December 17.",
+      "materiality": "high",
+      "fact": "Guatemala extended emergency measures to additional departments, including curfews and restrictions on movement and public gatherings.",
       "americas_relevant": true
     },
     {
       "id": "E11",
-      "title": "No tsunami threat after Alaska quake",
+      "title": "U.S. winter hazards continue",
       "source": "National Weather Service / NOAA",
-      "url": "https://preview-tsunami8.ncep.noaa.gov/",
-      "source_domain": "preview-tsunami8.ncep.noaa.gov",
+      "url": "https://www.wpc.ncep.noaa.gov/?dom=prime",
+      "source_domain": "wpc.ncep.noaa.gov",
       "source_tier": "A",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "age_days": 1,
-      "cluster": "americas_civil",
-      "domains": [
-        "natural",
-        "domestic"
-      ],
-      "geography": "United States—Alaska and Pacific coast",
-      "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "NOAA reported a magnitude-5.5 Alaska earthquake but confirmed no tsunami warning, advisory, watch, or threat was in effect.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E12",
-      "title": "South Florida summit controls",
-      "source": "Florida Office of Financial Regulation",
-      "url": "https://flofr.gov/docs/default-source/default-document-library/proclamation-g-20-summit-ofr-2026-602.pdf",
-      "source_domain": "flofr.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "age_days": 6,
-      "cluster": "americas_civil",
-      "domains": [
-        "domestic",
-        "critical_infrastructure"
-      ],
-      "geography": "United States—South Florida",
-      "evidence_type": "observed",
-      "materiality": "low",
-      "fact": "Florida’s emergency proclamation for G20-related demands on infrastructure and public-safety services remains effective through December 17, covering Miami-Dade, Broward, and Palm Beach counties.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E13",
-      "title": "PFAS detected in food chain",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/4645c8ca5a52ea82419a0a3601027388",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-12-17T00:00:00.000Z",
+      "published_at": "2026-12-18T00:00:00.000Z",
       "age_days": 0,
-      "cluster": "food_health_natural",
-      "domains": [
-        "food",
-        "public_health",
-        "natural"
-      ],
-      "geography": "United States",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "AP testing found PFAS contamination linked to sewage-sludge fertilizer in some U.S. farms and food products, while federal officials downplayed immediate consumer risk.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E14",
-      "title": "Active multistate foodborne investigations",
-      "source": "CDC",
-      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
-      "source_domain": "cdc.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "age_days": 1,
-      "cluster": "food_health_natural",
-      "domains": [
-        "food",
-        "public_health"
-      ],
-      "geography": "United States",
-      "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "CDC reported 20 active multistate investigations spanning Campylobacter, E. coli, Listeria, and Salmonella, including raw oysters, eggs, produce, cheese, and infant formula.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E15",
-      "title": "Christmas-week U.S. weather hazards",
-      "source": "NOAA Climate Prediction Center",
-      "url": "https://www.cpc.ncep.noaa.gov/products/predictions/threats/threats.php/prcp_prob_D8_14.kml",
-      "source_domain": "cpc.ncep.noaa.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "age_days": 2,
-      "cluster": "food_health_natural",
+      "cluster": "americas_civil",
       "domains": [
         "natural",
-        "food"
+        "critical_infrastructure"
       ],
       "geography": "United States",
       "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "NOAA forecasts heavy precipitation, snow, and high winds across central and eastern U.S. areas during December 23–25, creating potential transport and agricultural disruption.",
+      "fact": "NOAA’s December 18 outlook indicates ongoing major winter-weather impacts, requiring continued monitoring for travel and infrastructure disruption.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E12",
+      "title": "Mozambique cholera outbreak",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/2ae0262826374c7fb162fb4352fda1e0",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "food_health_natural",
+      "domains": [
+        "public_health",
+        "food"
+      ],
+      "geography": "Mozambique",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "Mozambique’s Manica province has confirmed 222 cholera cases over three months, with 150 people hospitalized; contaminated food and water are identified causes.",
+      "americas_relevant": false
+    },
+    {
+      "id": "E13",
+      "title": "Ebola outbreak accelerates",
+      "source": "U.S. Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "source_domain": "cdc.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "age_days": 1,
+      "cluster": "food_health_natural",
+      "domains": [
+        "public_health"
+      ],
+      "geography": "Democratic Republic of the Congo; United States",
+      "evidence_type": "forward",
+      "materiality": "high",
+      "fact": "CDC says the DRC Bundibugyo-virus outbreak is spreading faster than previous Ebola outbreaks, while no U.S. cases are confirmed and public risk remains low.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E14",
+      "title": "Heavy western U.S. snow",
+      "source": "National Weather Service Weather Prediction Center",
+      "url": "https://www.wpc.ncep.noaa.gov/",
+      "source_domain": "wpc.ncep.noaa.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "food_health_natural",
+      "domains": [
+        "natural",
+        "critical_infrastructure"
+      ],
+      "geography": "Western United States",
+      "evidence_type": "forward",
+      "materiality": "high",
+      "fact": "NWS forecasts prolonged heavy snow through December 21, with more than 24 inches likely across parts of the Cascades and northern Rockies.",
       "americas_relevant": true
     }
   ],
   "api_usage": {
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
-    "web_search_calls": 7,
-    "estimated_run_cost_usd": 0.109794,
-    "estimated_period_spend_usd": 0.789572,
+    "web_search_calls": 5,
+    "estimated_run_cost_usd": 0.087461,
+    "estimated_period_spend_usd": 0.877033,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },
