@@ -2,18 +2,18 @@
   "schema_version": 5,
   "engine_version": "5.3",
   "data_status": "VERIFIED",
-  "as_of": "2026-12-20",
-  "updated_at": "2026-12-20T17:20:25.443Z",
-  "last_successful_update": "2026-12-20T17:20:25.443Z",
+  "as_of": "2026-12-21",
+  "updated_at": "2026-12-21T21:04:52.233Z",
+  "last_successful_update": "2026-12-21T21:04:52.233Z",
   "preparedness_urgency": 87,
   "raw_preparedness_urgency": 87,
   "preparedness_stage": "HIGH ALERT",
   "global_threat_pressure": 90,
   "leading_threat_pressure": 90,
-  "observed_civilian_disruption": 86,
-  "americas_exposure": 90,
+  "observed_civilian_disruption": 87,
+  "americas_exposure": 91,
   "americas_stage": "SEVERE",
-  "americas_summary": "Americas exposure remains high through energy and freight prices, semiconductor/mineral controls, U.S. storm travel disruption, and food-safety concerns; no evidence shows a broad Americas payment, fuel, or essential-service outage.",
+  "americas_summary": "Direct Americas impacts include U.S./Canada power and travel disruptions, U.S. state payment-portal suspensions, sustained U.S. measles transmission, Haiti displacement and health-service collapse, and exposure to global LNG and supply-chain stress.",
   "americas_components": [
     {
       "name": "Military / geopolitical",
@@ -22,17 +22,17 @@
     },
     {
       "name": "Natural / environmental",
-      "score": 97,
-      "trend": "rising"
-    },
-    {
-      "name": "Energy security",
-      "score": 96,
+      "score": 98,
       "trend": "rising"
     },
     {
       "name": "Supply chain & transportation",
       "score": 95,
+      "trend": "rising"
+    },
+    {
+      "name": "Energy security",
+      "score": 96,
       "trend": "rising"
     },
     {
@@ -42,32 +42,31 @@
     },
     {
       "name": "Critical infrastructure / cyber",
-      "score": 93,
+      "score": 94,
       "trend": "rising"
     }
   ],
   "conflict_escalation": 99,
-  "coupling_score": 82,
-  "momentum_score": 75,
+  "coupling_score": 78,
+  "momentum_score": 79,
   "confidence_score": 75,
   "confidence_level": "MODERATE",
-  "confidence_rationale": "Fresh, diverse evidence includes multiple Tier A sources and direct observed events; some key market and cyber reporting is secondary and several risks remain forward-looking. Evidence gate: 13 items, 9 sources, 4 Tier-A sources, 5/5 clusters.",
-  "preparedness_window": "Days to weeks",
-  "summary": "Severe, multi-domain risk remains centered on military-linked shipping and energy disruption, while trade, finance, and some energy indicators show partial stabilization. U.S. storm, food-safety, and health signals add localized Americas exposure.",
-  "primary_driver": "Conflict-linked maritime disruption affecting Hormuz and Black Sea shipping, with spillover risk to energy and supply chains.",
+  "confidence_rationale": "Fresh, multi-source evidence covers all domains, with several Tier A sources and direct observed impacts; some cyber and Poland reporting is lower-tier or indirect. Evidence gate: 12 items, 8 sources, 5 Tier-A sources, 5/5 clusters.",
+  "preparedness_window": "Immediate / ongoing",
+  "summary": "Severe, multi-domain disruption remains active: LNG/shipping risk, U.S. cyber-service interruptions, major Pacific Northwest weather impacts, Haiti humanitarian disruption, and sustained U.S. measles transmission. Trade-truce talks modestly stabilize trade risk.",
+  "primary_driver": "Concurrent energy/shipping, cyber-service, weather, and public-health disruptions affecting essential services and mobility.",
   "primary_stabilizers": [
-    "Despite continuing attacks, Gulf exports recovered and European gas prices fell nearly 30% from late October, indicating partial market stabilization.",
-    "China said it is working to extend the U.S. trade truce, preserving tariff limits and rare-earth export-control waivers before the January 10 expiration.",
-    "U.S. money markets face modest year-end stress, but analysts expect disruption to remain contained, supported by seasonal cash inflows and the Federal Reserve’s repo facility."
+    "China said it was working toward extending the U.S. trade truce, which covers tariffs while negotiations address rare-earth exports and technology restrictions.",
+    "Core financial and payment systems remain under continuous monitoring; no unverified reassurance is treated as evidence."
   ],
   "domains": [
     {
       "key": "energy",
       "threat": 96,
-      "impact": 93,
+      "impact": 92,
       "americas_exposure": 96,
       "trend": "rising",
-      "rationale": "Hormuz restrictions threaten oil and gas transit, partly offset by recovered Gulf exports and lower European gas prices.",
+      "rationale": "Record-scale projected LNG decline and continuing shipping disruption sustain energy risk; Poland fuel-payment disruption was partly restored.",
       "name": "Energy security",
       "weight": 11
     },
@@ -77,7 +76,7 @@
       "impact": 98,
       "americas_exposure": 92,
       "trend": "rising",
-      "rationale": "Commercial vessels were struck near Black Sea NATO ports and attacks continue around Hormuz.",
+      "rationale": "Reported attacks on commercial Black Sea vessels show active conflict-related maritime risk.",
       "name": "Military / geopolitical",
       "weight": 10
     },
@@ -87,119 +86,144 @@
       "impact": 93,
       "americas_exposure": 95,
       "trend": "rising",
-      "rationale": "Maritime insecurity and new semiconductor licensing requirements threaten freight and component flows.",
+      "rationale": "Black Sea vessel attacks, Hormuz-linked LNG disruption assumptions, and chip-policy uncertainty sustain logistics risk.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
     {
       "key": "trade",
-      "threat": 82,
-      "impact": 76,
+      "threat": 81,
+      "impact": 77,
       "americas_exposure": 84,
       "trend": "stable",
-      "rationale": "New export licensing raises friction, but a U.S.-China truce extension is being pursued.",
+      "rationale": "Vehicle restrictions are active, while pursuit of a U.S.-China trade-truce extension is a material stabilizer.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
     {
       "key": "technology",
       "threat": 94,
-      "impact": 86,
+      "impact": 87,
       "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "Worldwide semiconductor and quantum licensing controls add access risk; payment-system cyber risk remains material.",
+      "rationale": "Cyberattacks affected state systems and chip-policy uncertainty persists.",
       "name": "Technology chokepoints",
       "weight": 7
     },
     {
       "key": "critical_infrastructure",
-      "threat": 89,
-      "impact": 89,
-      "americas_exposure": 93,
+      "threat": 90,
+      "impact": 91,
+      "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "Cyber risk to payments and an approaching eastern U.S. storm sustain infrastructure exposure; no clearing outage was reported.",
+      "rationale": "State portals were suspended and Pacific Northwest weather caused extensive power outages and transport disruption.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
     {
       "key": "financial",
       "threat": 85,
-      "impact": 78,
-      "americas_exposure": 87,
-      "trend": "stable",
-      "rationale": "Payment-system failure remains a systemic concern, while U.S. year-end funding stress is expected to remain contained.",
+      "impact": 79,
+      "americas_exposure": 88,
+      "trend": "rising",
+      "rationale": "Cyberattacks disrupted U.S. public payment-related portals; Polish fuel card-payment disruption adds corroborating operational risk.",
       "name": "Financial-system stress",
       "weight": 10
     },
     {
       "key": "food",
       "threat": 91,
-      "impact": 80,
+      "impact": 81,
       "americas_exposure": 91,
       "trend": "rising",
-      "rationale": "PFAS findings in U.S. farm-linked food and active multistate investigations sustain food-safety disruption risk.",
+      "rationale": "Haiti violence is displacing civilians and degrading essential services, increasing local food-access risk.",
       "name": "Food & agriculture",
       "weight": 8
     },
     {
       "key": "domestic",
-      "threat": 82,
-      "impact": 86,
-      "americas_exposure": 92,
+      "threat": 83,
+      "impact": 88,
+      "americas_exposure": 93,
       "trend": "rising",
-      "rationale": "The forecast eastern U.S. storm could disrupt holiday travel, flood-prone areas, and local services.",
+      "rationale": "Major U.S./Canada weather disruption and severe Haiti displacement affect mobility and essential services.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
     {
       "key": "civil_unrest",
-      "threat": 70,
-      "impact": 71,
-      "americas_exposure": 73,
-      "trend": "stable",
-      "rationale": "No new evidence of material civil-unrest disruption was provided.",
+      "threat": 71,
+      "impact": 73,
+      "americas_exposure": 75,
+      "trend": "rising",
+      "rationale": "Armed violence in Haiti caused major displacement and school closures; evidence does not establish broader Americas unrest.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
     {
       "key": "public_health",
-      "threat": 89,
-      "impact": 89,
-      "americas_exposure": 87,
+      "threat": 90,
+      "impact": 91,
+      "americas_exposure": 89,
       "trend": "rising",
-      "rationale": "Nipah cases in India and U.S. PFAS and foodborne-investigation signals sustain health and food-safety concerns.",
+      "rationale": "Sustained U.S. measles transmission and Haiti health-service degradation raise direct regional health risk.",
       "name": "Public health / biological",
       "weight": 5
     },
     {
       "key": "natural",
       "threat": 97,
-      "impact": 94,
-      "americas_exposure": 97,
+      "impact": 95,
+      "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "A major eastern U.S. storm is forecast to bring snow, wind, flooding, and widespread travel disruption.",
+      "rationale": "Pacific Northwest snow caused widespread outages and flight cancellations; Montana winds pose additional outage risk.",
       "name": "Natural / environmental",
       "weight": 5
     }
   ],
-  "hard_triggers": [],
-  "verified_hard_trigger_count": 0,
+  "hard_triggers": [
+    {
+      "type": "grid_outage",
+      "verified": true,
+      "scope": "regional",
+      "status": "active",
+      "summary": "Pacific Northwest snow knocked out power for hundreds of thousands, while Montana high-wind conditions create further near-term outage risk.",
+      "source_url": "https://apnews.com/article/885be61e6c0e074468f9e9383ce9c439",
+      "evidence_ids": [
+        "E10",
+        "E15"
+      ]
+    },
+    {
+      "type": "transport_shutdown",
+      "verified": true,
+      "scope": "regional",
+      "status": "active",
+      "summary": "Pacific Northwest snow snarled Seattle traffic and canceled hundreds of flights; high winds in Montana may further impede travel.",
+      "source_url": "https://apnews.com/article/885be61e6c0e074468f9e9383ce9c439",
+      "evidence_ids": [
+        "E10",
+        "E15"
+      ]
+    }
+  ],
+  "verified_hard_trigger_count": 2,
   "severe_hard_trigger_count": 0,
   "score_calibration": {
     "raw_score": 87,
     "published_score": 87,
-    "previous_daily_anchor": 88,
+    "previous_daily_anchor": 87,
     "rate_limit_applied": false,
-    "daily_rate_limit": 3,
+    "daily_rate_limit": 6,
     "sustained_90_for_48h": false,
     "high_impact_domain_count": 12
   },
   "score_components": {
     "global_threat_pressure": 90,
-    "observed_civilian_disruption": 86,
-    "coupling": 82,
-    "momentum": 75,
-    "americas_exposure": 90
+    "observed_civilian_disruption": 87,
+    "coupling": 78,
+    "momentum": 79,
+    "americas_exposure": 91
   },
   "drivers": [
     {
@@ -213,12 +237,12 @@
       "note": ""
     },
     {
-      "name": "Energy security",
+      "name": "Supply chain & transportation",
       "severity": "critical",
       "note": ""
     },
     {
-      "name": "Supply chain & transportation",
+      "name": "Energy security",
       "severity": "critical",
       "note": ""
     },
@@ -235,103 +259,94 @@
   ],
   "areas_to_watch": [
     {
-      "name": "Hormuz and Black Sea commercial shipping",
+      "name": "U.S. public payment and unemployment systems",
+      "severity": "high",
+      "why": "Reported cyber activity has suspended online access in multiple states."
+    },
+    {
+      "name": "Pacific Northwest and Montana weather impacts",
+      "severity": "high",
+      "why": "Active power and transport disruptions, with additional wind-related outage potential."
+    },
+    {
+      "name": "Global LNG and maritime shipping",
       "severity": "critical",
-      "why": "Observed attacks and restrictions could further impair energy and freight transit."
+      "why": "Projected record LNG decline is tied to continued Hormuz disruption, alongside Black Sea vessel attacks."
     },
     {
-      "name": "Eastern U.S. holiday storm",
+      "name": "Haiti essential services",
+      "severity": "critical",
+      "why": "Armed violence has displaced tens of thousands and sharply reduced health and education access."
+    },
+    {
+      "name": "U.S. measles transmission",
       "severity": "high",
-      "why": "Forecast snow, flooding, wind, delays, and cancellations could disrupt travel and local services within days."
-    },
-    {
-      "name": "Semiconductor and critical-mineral trade controls",
-      "severity": "high",
-      "why": "New licensing requirements and uncertain truce terms could constrain technology supply chains."
-    },
-    {
-      "name": "U.S. food-safety monitoring",
-      "severity": "medium",
-      "why": "PFAS findings and active multistate foodborne investigations warrant targeted monitoring."
-    },
-    {
-      "name": "Payment-system cyber resilience",
-      "severity": "medium",
-      "why": "Systemic risk is credible, but the cited Hong Kong incident did not disrupt clearing operations."
+      "why": "CDC reports sustained transmission and increased holiday-travel propagation risk."
     }
   ],
   "signals": [
     {
-      "title": "Black Sea commercial vessels hit",
-      "summary": "Three commercial vessels were struck by drones in Romanian waters, intensifying maritime-security risks near NATO ports and Black Sea shipping routes.",
+      "title": "Black Sea vessel attacks",
+      "summary": "Romania blamed Russia for drone attacks on three commercial vessels, including an oil-and-chemical tanker near Sulina, signaling continued risk to Black Sea shipping.",
       "url": "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b",
-      "source": "Associated Press",
+      "source": "AP",
       "published_at": "2026-12-19T00:00:00.000Z",
       "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "Hormuz tanker attacks escalate",
-      "summary": "A Houthi drone reportedly targeted a gas company in Jeddah while Iran restricted shipping through Hormuz, threatening oil and gas transit.",
-      "url": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee",
-      "source": "Associated Press",
+      "title": "Global LNG supply shock",
+      "summary": "The IEA projects 2026 global LNG supply will fall 3%, nearly 20 bcm, the largest annual decline on record, assuming continued Hormuz disruption.",
+      "url": "https://www.iea.org/reports/global-gas-security-review-2026/executive-summary",
+      "source": "IEA",
       "published_at": "2026-12-20T00:00:00.000Z",
-      "category": "MILITARY",
+      "category": "ENERGY",
       "impact": "up"
     },
     {
-      "title": "New global semiconductor licensing rule",
-      "summary": "U.S. BIS imposed worldwide licensing requirements on selected quantum- and semiconductor-related commodities, software, and technologies.",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25447.pdf",
-      "source": "Federal Register",
-      "published_at": "2026-12-15T00:00:00.000Z",
+      "title": "Chip-policy uncertainty persists",
+      "summary": "U.S. remarks about Taiwanese chip production raised policy uncertainty, although Taiwan reported no evidence of a fundamental change in official U.S. policy.",
+      "url": "https://apnews.com/article/6208cd3c5ac556eafe80899f51643451",
+      "source": "AP",
+      "published_at": "2026-12-21T00:00:00.000Z",
       "category": "TECH",
       "impact": "up"
     },
     {
-      "title": "Payment-system cyber risk remains systemic",
-      "summary": "A central-bank survey found over 70% viewed a 24-hour failure of key payment systems as a significant or critical financial-stability threat.",
-      "url": "https://www.investing.com/news/stock-market-news/central-banks-concerned-about-global-payments-systems-attacks-study-shows-5058983",
-      "source": "Reuters",
-      "published_at": "2026-12-01T00:00:00.000Z",
+      "title": "Vehicle restrictions approved",
+      "summary": "Congress approved legislation banning Chinese vehicles from U.S. markets for at least 15 years, extending restrictions to certain Iran- and North Korea-linked vehicles.",
+      "url": "https://apnews.com/article/bb606b464ce9a42ec769bfee03b49dda",
+      "source": "AP",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "category": "TRADE",
+      "impact": "up"
+    },
+    {
+      "title": "State payment systems targeted",
+      "summary": "Cyberattacks reportedly targeted unemployment-insurance and payment systems in nearly 40 states; at least seven suspended online portals.",
+      "url": "https://www.fitchratings.com/research/us-public-finance/state-cyberattacks-disrupt-operations-credit-impact-limited-18-12-2026",
+      "source": "Fitch Ratings",
+      "published_at": "2026-12-18T00:00:00.000Z",
       "category": "TECH",
       "impact": "up"
     },
     {
-      "title": "Eastern U.S. storm threatens holiday travel",
-      "summary": "A major storm may disrupt holiday travel across the eastern U.S., with snow, heavy rain, strong winds, flooding, delays, and cancellations expected around December 23.",
-      "url": "https://apnews.com/article/c942ee3c4aee9c25d021020842536f7b",
-      "source": "Associated Press",
+      "title": "Polish energy payments disrupted",
+      "summary": "A cyberattack on Orlen disrupted gas trading and card payments at some petrol stations; fuel depots reportedly resumed operations by December 18.",
+      "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-19-2026/",
+      "source": "Reuters reporting summarized by Security Boulevard",
       "published_at": "2026-12-19T00:00:00.000Z",
+      "category": "ENERGY",
+      "impact": "up"
+    },
+    {
+      "title": "Pacific Northwest snow disrupts travel",
+      "summary": "Heavy snow snarled Seattle traffic, canceled hundreds of flights, and knocked out power for hundreds of thousands during the Christmas travel period.",
+      "url": "https://apnews.com/article/885be61e6c0e074468f9e9383ce9c439",
+      "source": "Associated Press",
+      "published_at": "2026-12-21T00:00:00.000Z",
       "category": "CIVIL",
       "impact": "up"
-    },
-    {
-      "title": "Nipah cluster in Telangana",
-      "summary": "WHO reported seven laboratory-confirmed Nipah cases and five deaths in Telangana between December 7–17, with locally produced palm wine a suspected common exposure.",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
-      "source": "WHO",
-      "published_at": "2026-12-19T00:00:00.000Z",
-      "category": "HEALTH",
-      "impact": "up"
-    },
-    {
-      "title": "PFAS detected in farm-linked foods",
-      "summary": "An AP investigation found PFAS in soil, feed, and food from farms using contaminated sewage sludge; 13 of 22 samples exceeded FDA dietary benchmarks.",
-      "url": "https://apnews.com/article/4645c8ca5a52ea82419a0a3601027388",
-      "source": "Associated Press",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "category": "FOOD",
-      "impact": "up"
-    },
-    {
-      "title": "U.S. foodborne investigations remain active",
-      "summary": "CDC reported active multistate investigations involving 2 Campylobacter, 3 E. coli, 5 Listeria, and 10 Salmonella investigations as of December 16.",
-      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "source": "CDC",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "category": "STABILIZER",
-      "impact": "down"
     }
   ],
   "preparedness_actions": [
@@ -1041,283 +1056,272 @@
       "americas": 90,
       "conflict": 99,
       "momentum": 75
+    },
+    {
+      "date": "2026-12-21",
+      "preparedness": 87,
+      "raw_preparedness": 87,
+      "threat": 90,
+      "impact": 87,
+      "americas": 91,
+      "conflict": 99,
+      "momentum": 79
     }
   ],
   "evidence_quality": {
-    "evidence_count": 13,
-    "fresh_count": 11,
-    "unique_sources": 9,
-    "tier_a_sources": 4,
+    "evidence_count": 12,
+    "fresh_count": 10,
+    "unique_sources": 8,
+    "tier_a_sources": 5,
     "clusters": 5,
-    "domains_covered": 11,
+    "domains_covered": 12,
     "confidence_cap": 75,
     "publishable": true
   },
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Black Sea commercial vessels hit",
-      "source": "Associated Press",
+      "title": "Black Sea vessel attacks",
+      "source": "AP",
       "url": "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b",
       "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-12-19T00:00:00.000Z",
-      "age_days": 1,
+      "age_days": 2,
       "cluster": "military_energy_shipping",
       "domains": [
         "military",
         "supply_chain"
       ],
-      "geography": "Black Sea; Romania and Bulgaria",
+      "geography": "Black Sea/Romania",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Three commercial vessels were struck by drones in Romanian waters, intensifying maritime-security risks near NATO ports and Black Sea shipping routes.",
+      "fact": "Romania blamed Russia for drone attacks on three commercial vessels, including an oil-and-chemical tanker near Sulina, signaling continued risk to Black Sea shipping.",
       "americas_relevant": true
     },
     {
       "id": "E2",
-      "title": "Hormuz tanker attacks escalate",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/0efe534fcfd665b91bb13676cf8f85ee",
-      "source_domain": "apnews.com",
+      "title": "Global LNG supply shock",
+      "source": "IEA",
+      "url": "https://www.iea.org/reports/global-gas-security-review-2026/executive-summary",
+      "source_domain": "iea.org",
       "source_tier": "A",
       "published_at": "2026-12-20T00:00:00.000Z",
-      "age_days": 0,
+      "age_days": 1,
       "cluster": "military_energy_shipping",
       "domains": [
-        "military",
         "energy",
         "supply_chain"
       ],
-      "geography": "Strait of Hormuz; Persian Gulf",
+      "geography": "Global",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "A Houthi drone reportedly targeted a gas company in Jeddah while Iran restricted shipping through Hormuz, threatening oil and gas transit.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E3",
-      "title": "Energy-market stabilizer persists",
-      "source": "Gulf Times, citing Reuters",
-      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/20/business-20261220-2-1797715033.pdf?ts=1797715033",
-      "source_domain": "gulf-times.com",
-      "source_tier": "C",
-      "published_at": "2026-12-20T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "energy",
-        "supply_chain"
-      ],
-      "geography": "Global energy markets",
-      "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "Despite continuing attacks, Gulf exports recovered and European gas prices fell nearly 30% from late October, indicating partial market stabilization.",
+      "fact": "The IEA projects 2026 global LNG supply will fall 3%, nearly 20 bcm, the largest annual decline on record, assuming continued Hormuz disruption.",
       "americas_relevant": true
     },
     {
       "id": "E4",
-      "title": "U.S.-China truce extension pursued",
-      "source": "Associated Press",
+      "title": "Trade-truce extension pursued",
+      "source": "AP",
       "url": "https://apnews.com/article/4dc825c0b0ee818de07c81272f585936",
       "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-12-17T00:00:00.000Z",
-      "age_days": 3,
+      "age_days": 4,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
         "supply_chain"
       ],
-      "geography": "China–United States",
+      "geography": "United States-China",
       "evidence_type": "stabilizer",
       "materiality": "high",
-      "fact": "China said it is working to extend the U.S. trade truce, preserving tariff limits and rare-earth export-control waivers before the January 10 expiration.",
+      "fact": "China said it was working toward extending the U.S. trade truce, which covers tariffs while negotiations address rare-earth exports and technology restrictions.",
       "americas_relevant": true
     },
     {
       "id": "E5",
-      "title": "New global semiconductor licensing rule",
-      "source": "Federal Register",
-      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25447.pdf",
-      "source_domain": "govinfo.gov",
+      "title": "Chip-policy uncertainty persists",
+      "source": "AP",
+      "url": "https://apnews.com/article/6208cd3c5ac556eafe80899f51643451",
+      "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "age_days": 5,
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "trade_supply_technology",
       "domains": [
         "technology",
         "trade",
         "supply_chain"
       ],
-      "geography": "Global",
-      "evidence_type": "observed",
+      "geography": "United States-Taiwan-China",
+      "evidence_type": "forward",
       "materiality": "high",
-      "fact": "U.S. BIS imposed worldwide licensing requirements on selected quantum- and semiconductor-related commodities, software, and technologies.",
+      "fact": "U.S. remarks about Taiwanese chip production raised policy uncertainty, although Taiwan reported no evidence of a fundamental change in official U.S. policy.",
       "americas_relevant": true
     },
     {
       "id": "E6",
-      "title": "Critical minerals remain negotiation leverage",
-      "source": "Reuters",
-      "url": "https://finance.yahoo.com/economy/policy/articles/china-us-extend-trade-truce-092553413.html",
-      "source_domain": "finance.yahoo.com",
-      "source_tier": "C",
+      "title": "Vehicle restrictions approved",
+      "source": "AP",
+      "url": "https://apnews.com/article/bb606b464ce9a42ec769bfee03b49dda",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
       "published_at": "2026-12-17T00:00:00.000Z",
-      "age_days": 3,
+      "age_days": 4,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
-        "supply_chain",
-        "technology"
+        "technology",
+        "supply_chain"
       ],
-      "geography": "China–United States",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "The prospective truce extension links tariff stability with Chinese waivers on critical-mineral controls and U.S. demands for normal rare-earth export flows.",
+      "geography": "United States-China",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "Congress approved legislation banning Chinese vehicles from U.S. markets for at least 15 years, extending restrictions to certain Iran- and North Korea-linked vehicles.",
       "americas_relevant": true
     },
     {
       "id": "E7",
-      "title": "Hong Kong clearing website suspended",
-      "source": "Reuters",
-      "url": "https://new.streetinsider.com/Reuters?before_id=27492956",
-      "source_domain": "new.streetinsider.com",
+      "title": "State payment systems targeted",
+      "source": "Fitch Ratings",
+      "url": "https://www.fitchratings.com/research/us-public-finance/state-cyberattacks-disrupt-operations-credit-impact-limited-18-12-2026",
+      "source_domain": "fitchratings.com",
       "source_tier": "C",
       "published_at": "2026-12-18T00:00:00.000Z",
-      "age_days": 2,
+      "age_days": 3,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "technology",
         "financial",
         "critical_infrastructure"
       ],
-      "geography": "Hong Kong",
+      "geography": "United States",
       "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "Hong Kong’s interbank-clearing operator briefly suspended its public website after a cybersecurity incident; reporting did not indicate disruption to clearing operations.",
-      "americas_relevant": false
+      "materiality": "high",
+      "fact": "Cyberattacks reportedly targeted unemployment-insurance and payment systems in nearly 40 states; at least seven suspended online portals.",
+      "americas_relevant": true
     },
     {
       "id": "E8",
-      "title": "Year-end funding pressure contained",
-      "source": "Reuters",
-      "url": "https://ae.marketscreener.com/news/us-funding-markets-face-modest-year-end-stress-but-debt-ceiling-risks-loom-ce7850ddd081f525",
-      "source_domain": "ae.marketscreener.com",
+      "title": "Polish energy payments disrupted",
+      "source": "Reuters reporting summarized by Security Boulevard",
+      "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-19-2026/",
+      "source_domain": "securityboulevard.com",
       "source_tier": "C",
-      "published_at": "2026-12-18T00:00:00.000Z",
+      "published_at": "2026-12-19T00:00:00.000Z",
       "age_days": 2,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
+        "energy",
         "financial",
-        "trade"
-      ],
-      "geography": "United States",
-      "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "U.S. money markets face modest year-end stress, but analysts expect disruption to remain contained, supported by seasonal cash inflows and the Federal Reserve’s repo facility.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E9",
-      "title": "Payment-system cyber risk remains systemic",
-      "source": "Reuters",
-      "url": "https://www.investing.com/news/stock-market-news/central-banks-concerned-about-global-payments-systems-attacks-study-shows-5058983",
-      "source_domain": "investing.com",
-      "source_tier": "C",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "age_days": 19,
-      "cluster": "cyber_infrastructure_finance",
-      "domains": [
-        "technology",
-        "financial",
-        "critical_infrastructure"
-      ],
-      "geography": "Global",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "A central-bank survey found over 70% viewed a 24-hour failure of key payment systems as a significant or critical financial-stability threat.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E10",
-      "title": "Eastern U.S. storm threatens holiday travel",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/c942ee3c4aee9c25d021020842536f7b",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-12-19T00:00:00.000Z",
-      "age_days": 1,
-      "cluster": "americas_civil",
-      "domains": [
-        "domestic",
         "critical_infrastructure",
-        "natural"
+        "technology"
       ],
-      "geography": "United States",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "A major storm may disrupt holiday travel across the eastern U.S., with snow, heavy rain, strong winds, flooding, delays, and cancellations expected around December 23.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E12",
-      "title": "Nipah cluster in Telangana",
-      "source": "WHO",
-      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
-      "source_domain": "who.int",
-      "source_tier": "A",
-      "published_at": "2026-12-19T00:00:00.000Z",
-      "age_days": 1,
-      "cluster": "food_health_natural",
-      "domains": [
-        "public_health",
-        "food"
-      ],
-      "geography": "India",
+      "geography": "Poland",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "WHO reported seven laboratory-confirmed Nipah cases and five deaths in Telangana between December 7–17, with locally produced palm wine a suspected common exposure.",
+      "fact": "A cyberattack on Orlen disrupted gas trading and card payments at some petrol stations; fuel depots reportedly resumed operations by December 18.",
       "americas_relevant": false
     },
     {
-      "id": "E13",
-      "title": "PFAS detected in farm-linked foods",
+      "id": "E10",
+      "title": "Pacific Northwest snow disrupts travel",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/4645c8ca5a52ea82419a0a3601027388",
+      "url": "https://apnews.com/article/885be61e6c0e074468f9e9383ce9c439",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-17T00:00:00.000Z",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "americas_civil",
+      "domains": [
+        "domestic",
+        "natural",
+        "critical_infrastructure"
+      ],
+      "geography": "United States and Canada",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "Heavy snow snarled Seattle traffic, canceled hundreds of flights, and knocked out power for hundreds of thousands during the Christmas travel period.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E11",
+      "title": "Haiti violence displaces civilians",
+      "source": "UN OCHA",
+      "url": "https://www.unocha.org/publications/report/haiti/latin-america-caribbean-weekly-situation-update-18-december-2026",
+      "source_domain": "unocha.org",
+      "source_tier": "C",
+      "published_at": "2026-12-18T00:00:00.000Z",
       "age_days": 3,
+      "cluster": "americas_civil",
+      "domains": [
+        "civil_unrest",
+        "public_health",
+        "food",
+        "domestic"
+      ],
+      "geography": "Haiti",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "Armed violence around Carrefour displaced over 30,400 people, left one partially functioning health facility, and closed about 90% of schools.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E13",
+      "title": "U.S. measles transmission persists",
+      "source": "CDC",
+      "url": "https://www.cdc.gov/han/php/notices/han00534.html",
+      "source_domain": "cdc.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "age_days": 17,
       "cluster": "food_health_natural",
       "domains": [
-        "food",
         "public_health"
       ],
       "geography": "United States",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "An AP investigation found PFAS in soil, feed, and food from farms using contaminated sewage sludge; 13 of 22 samples exceeded FDA dietary benchmarks.",
+      "fact": "CDC reported 9,210 confirmed U.S. measles cases by December 17, with sustained transmission and holiday travel expected to generate additional cases.",
       "americas_relevant": true
     },
     {
       "id": "E14",
-      "title": "U.S. foodborne investigations remain active",
-      "source": "CDC",
-      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/",
-      "source_domain": "cdc.gov",
+      "title": "DRC Ebola outbreak remains severe",
+      "source": "WHO",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "source_domain": "who.int",
       "source_tier": "A",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "age_days": 4,
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "age_days": 17,
       "cluster": "food_health_natural",
       "domains": [
-        "food",
         "public_health"
       ],
-      "geography": "United States",
-      "evidence_type": "stabilizer",
+      "geography": "Democratic Republic of the Congo",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "WHO reported 12,550 confirmed Bundibugyo Ebola cases and 6,209 deaths across 69 health zones, with active transmission in 44 zones.",
+      "americas_relevant": false
+    },
+    {
+      "id": "E15",
+      "title": "Montana high winds threaten outages",
+      "source": "National Weather Service",
+      "url": "https://www.ready.noaa.gov/ready2-bin/state.pl?product=warn&state=mt",
+      "source_domain": "ready.noaa.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "food_health_natural",
+      "domains": [
+        "natural"
+      ],
+      "geography": "Southwest Phillips County, Montana, United States",
+      "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "CDC reported active multistate investigations involving 2 Campylobacter, 3 E. coli, 5 Listeria, and 10 Salmonella investigations as of December 16.",
+      "fact": "NWS warned of gusts up to 55 mph on December 21, with possible tree and power-line damage, widespread outages, and difficult travel.",
       "americas_relevant": true
     }
   ],
@@ -1325,8 +1329,8 @@
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
     "web_search_calls": 5,
-    "estimated_run_cost_usd": 0.08734,
-    "estimated_period_spend_usd": 1.073452,
+    "estimated_run_cost_usd": 0.088846,
+    "estimated_period_spend_usd": 1.162299,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },

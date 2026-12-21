@@ -4,7 +4,7 @@
   "period_end": "2027-03-10",
   "allocated_usd": 10,
   "operational_stop_usd": 9,
-  "estimated_spent_usd": 1.073452,
+  "estimated_spent_usd": 1.162299,
   "entries": [
     {
       "run_id": "48723521801",
@@ -773,6 +773,78 @@
       "output_tokens": 999,
       "web_search_calls": 0,
       "estimated_cost_usd": 0.019784
+    },
+    {
+      "run_id": "50898133995",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:01:41.167Z",
+      "stage": "research:military_energy_shipping",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13248,
+      "cached_input_tokens": 0,
+      "output_tokens": 539,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013542
+    },
+    {
+      "run_id": "50898133995",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:02:08.671Z",
+      "stage": "research:trade_supply_technology",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13389,
+      "cached_input_tokens": 0,
+      "output_tokens": 496,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013518
+    },
+    {
+      "run_id": "50898133995",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:02:33.892Z",
+      "stage": "research:cyber_infrastructure_finance",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13260,
+      "cached_input_tokens": 0,
+      "output_tokens": 533,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013537
+    },
+    {
+      "run_id": "50898133995",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:03:01.538Z",
+      "stage": "research:americas_civil",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13290,
+      "cached_input_tokens": 0,
+      "output_tokens": 536,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013547
+    },
+    {
+      "run_id": "50898133995",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:03:27.575Z",
+      "stage": "research:food_health_natural",
+      "model": "gpt-5.6-luna",
+      "input_tokens": 13245,
+      "cached_input_tokens": 0,
+      "output_tokens": 609,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.013625
+    },
+    {
+      "run_id": "50898133995",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:04:52.231Z",
+      "stage": "assessment",
+      "model": "gpt-5.6-terra",
+      "input_tokens": 2926,
+      "cached_input_tokens": 0,
+      "output_tokens": 1147,
+      "web_search_calls": 0,
+      "estimated_cost_usd": 0.021077
     }
   ]
 }
