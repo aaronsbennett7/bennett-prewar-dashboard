@@ -2,18 +2,18 @@
   "schema_version": 5,
   "engine_version": "5.3",
   "data_status": "VERIFIED",
-  "as_of": "2026-12-22",
-  "updated_at": "2026-12-22T19:19:05.651Z",
-  "last_successful_update": "2026-12-22T19:19:05.651Z",
-  "preparedness_urgency": 88,
-  "raw_preparedness_urgency": 88,
+  "as_of": "2026-12-23",
+  "updated_at": "2026-12-23T19:01:18.387Z",
+  "last_successful_update": "2026-12-23T19:01:18.387Z",
+  "preparedness_urgency": 87,
+  "raw_preparedness_urgency": 87,
   "preparedness_stage": "HIGH ALERT",
   "global_threat_pressure": 90,
   "leading_threat_pressure": 90,
   "observed_civilian_disruption": 88,
   "americas_exposure": 91,
   "americas_stage": "SEVERE",
-  "americas_summary": "Americas exposure remains high through energy and shipping prices, semiconductor supply risk, Haiti and Cuba service crises, Canadian cyber-preparedness concerns, and imminent Midwest travel disruption.",
+  "americas_summary": "Direct Americas impacts include U.S. payment-processing disruption, holiday travel and power outages, Ecuador emergency flooding, and elevated dengue and supply-chain exposure. Gulf shipping and critical-mineral controls present indirect price and availability risks.",
   "americas_components": [
     {
       "name": "Military / geopolitical",
@@ -27,47 +27,47 @@
     },
     {
       "name": "Supply chain & transportation",
-      "score": 95,
+      "score": 94,
       "trend": "rising"
     },
     {
       "name": "Energy security",
-      "score": 96,
-      "trend": "rising"
-    },
-    {
-      "name": "Technology chokepoints",
-      "score": 95,
+      "score": 94,
       "trend": "rising"
     },
     {
       "name": "Critical infrastructure / cyber",
       "score": 95,
       "trend": "rising"
+    },
+    {
+      "name": "Technology chokepoints",
+      "score": 94,
+      "trend": "rising"
     }
   ],
   "conflict_escalation": 99,
-  "coupling_score": 78,
-  "momentum_score": 81,
-  "confidence_score": 75,
-  "confidence_level": "MODERATE",
-  "confidence_rationale": "Fresh, direct reporting from multiple Tier A sources covers major clusters; several cyber/financial signals are lower-tier or indirect. Evidence gate: 15 items, 7 sources, 3 Tier-A sources, 5/5 clusters.",
+  "coupling_score": 76,
+  "momentum_score": 79,
+  "confidence_score": 84,
+  "confidence_level": "HIGH",
+  "confidence_rationale": "Fresh, direct Tier-A reporting supports most major signals; payment and fuel-payment incident details rely partly on lower-tier summaries. Evidence gate: 15 items, 10 sources, 7 Tier-A sources, 5/5 clusters.",
   "preparedness_window": "Days to weeks",
-  "summary": "Severe, multi-domain disruption persists, led by conflict-related energy and shipping risks, Caribbean essential-service failures, and Midwest winter hazards. Stabilizers partly cushion LNG and minerals exposure.",
-  "primary_driver": "Conflict-linked attacks on commercial shipping and energy infrastructure, compounded by Americas civilian-service disruptions.",
+  "summary": "Concurrent disruptions span energy shipping, payments, infrastructure and severe weather, with strongest observed civilian effects in the Americas from U.S. storms, Ecuador flooding and a U.S. payment-services cyber incident.",
+  "primary_driver": "Multi-region infrastructure stress: severe weather in the Americas and cyber-related payment disruption, compounded by attacks affecting Gulf shipping and Ukrainian infrastructure.",
   "primary_stabilizers": [
-    "IEA projects 2026 global LNG supply falling 3%, while increased Atlantic Basin output offsets roughly two-thirds of Gulf LNG losses.",
-    "China extended its suspension of U.S.-specific export restrictions on gallium, germanium and antimony through January 27, 2027.",
-    "More than 70% of surveyed central banks viewed a 24-hour total payments-system failure as a significant or critical financial-stability threat."
+    "EIA expects ship-to-ship transfers, overland bypasses and UAE pipeline capacity to support Middle East exports, though constrained tanker availability keeps disruption risk elevated.",
+    "Commerce and State updated space-related export controls to open pathways for less-sensitive items while retaining protections for critical technologies and improving allied cooperation.",
+    "FSOC reported no cyber incident had yet caused a systemic U.S. financial event, while warning interconnected payment, clearing, and settlement failures could propagate stress."
   ],
   "domains": [
     {
       "key": "energy",
-      "threat": 96,
-      "impact": 93,
-      "americas_exposure": 96,
+      "threat": 94,
+      "impact": 91,
+      "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "Tanker strike and persistent LNG losses sustain global supply and price risk; Atlantic output offsets part of the loss.",
+      "rationale": "Tanker strikes and energy-infrastructure attacks elevate supply risk; export workarounds limit immediate shortage risk.",
       "name": "Energy security",
       "weight": 11
     },
@@ -77,37 +77,37 @@
       "impact": 98,
       "americas_exposure": 92,
       "trend": "rising",
-      "rationale": "Attacks on a Basra-area tanker and three Black Sea commercial vessels show active conflict spillover into civilian shipping.",
+      "rationale": "Strikes on commercial tankers and major Ukrainian infrastructure show active conflict spillover.",
       "name": "Military / geopolitical",
       "weight": 10
     },
     {
       "key": "supply_chain",
-      "threat": 96,
-      "impact": 94,
-      "americas_exposure": 95,
+      "threat": 95,
+      "impact": 93,
+      "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "Commercial-vessel attacks and semiconductor-control escalation threaten logistics and industrial inputs.",
+      "rationale": "Maritime attacks and mineral-control enforcement threaten transport and strategic-input flows.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
     {
       "key": "trade",
-      "threat": 83,
-      "impact": 77,
-      "americas_exposure": 85,
+      "threat": 85,
+      "impact": 78,
+      "americas_exposure": 86,
       "trend": "rising",
-      "rationale": "Advanced-chip restrictions raise retaliation risk, partly moderated by the temporary minerals-export pause.",
+      "rationale": "Active gallium enforcement and potential broader rare-earth curbs raise trade-friction risk.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
     {
       "key": "technology",
-      "threat": 95,
+      "threat": 94,
       "impact": 87,
-      "americas_exposure": 95,
+      "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "Chip-control escalation raises shortage risk; cyber incidents and Canadian preparedness warnings sustain disruption concern.",
+      "rationale": "Critical-mineral controls threaten semiconductor inputs; U.S. export-rule changes provide partial mitigation.",
       "name": "Technology chokepoints",
       "weight": 7
     },
@@ -117,47 +117,47 @@
       "impact": 92,
       "americas_exposure": 95,
       "trend": "rising",
-      "rationale": "Cuba’s prolonged blackouts and service shortages show active essential-service disruption; cyber risks remain material.",
+      "rationale": "U.S. payment disruption, storm outages, Ukrainian strikes and Ecuador flooding show active infrastructure stress.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
     {
       "key": "financial",
-      "threat": 86,
-      "impact": 79,
-      "americas_exposure": 88,
+      "threat": 87,
+      "impact": 81,
+      "americas_exposure": 89,
       "trend": "rising",
-      "rationale": "Major alleged French bank theft and Canadian cyber-disruption planning sustain financial-system risk, without Americas payment outage evidence.",
+      "rationale": "CSG Forte disruption affects payments and transfers; FSOC reports no systemic U.S. financial event.",
       "name": "Financial-system stress",
       "weight": 10
     },
     {
       "key": "food",
-      "threat": 91,
+      "threat": 90,
       "impact": 81,
-      "americas_exposure": 91,
-      "trend": "rising",
-      "rationale": "Shipping and energy shocks retain food-price and availability risks; no new broad food-access constraint is reported.",
+      "americas_exposure": 90,
+      "trend": "stable",
+      "rationale": "South Sudan food emergency and U.S. PFAS findings sustain concern, without broad Americas availability disruption.",
       "name": "Food & agriculture",
       "weight": 8
     },
     {
       "key": "domestic",
-      "threat": 84,
-      "impact": 89,
-      "americas_exposure": 94,
+      "threat": 85,
+      "impact": 90,
+      "americas_exposure": 95,
       "trend": "rising",
-      "rationale": "Haiti displacement and constrained emergency access, Cuba service failures, and Midwest storm conditions raise civilian disruption.",
+      "rationale": "U.S. storm travel disruption and Ecuador’s emergency measures are active civilian impacts.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
     {
       "key": "civil_unrest",
-      "threat": 72,
-      "impact": 74,
-      "americas_exposure": 76,
-      "trend": "rising",
-      "rationale": "Haitian gang violence is causing displacement and access constraints; conflict also impedes Congo outbreak response.",
+      "threat": 70,
+      "impact": 73,
+      "americas_exposure": 75,
+      "trend": "stable",
+      "rationale": "No new evidence establishes material unrest-related civilian disruption.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
@@ -167,7 +167,7 @@
       "impact": 92,
       "americas_exposure": 89,
       "trend": "rising",
-      "rationale": "Cuban healthcare shortages and constrained Haiti access are active regional impacts; Congo Ebola containment is impaired.",
+      "rationale": "Large global dengue burden and El Niño transmission risk persist; U.S. PFAS findings add localized concern.",
       "name": "Public health / biological",
       "weight": 5
     },
@@ -177,28 +177,65 @@
       "impact": 95,
       "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "NOAA forecasts hazardous to impossible Midwest travel through Christmas, creating near-term disruption risk.",
+      "rationale": "Severe U.S. winter weather and Ecuador flooding are causing active transport, power and displacement impacts.",
       "name": "Natural / environmental",
       "weight": 5
     }
   ],
-  "hard_triggers": [],
-  "verified_hard_trigger_count": 0,
-  "severe_hard_trigger_count": 0,
+  "hard_triggers": [
+    {
+      "type": "payment_outage",
+      "verified": true,
+      "scope": "national",
+      "status": "active",
+      "summary": "Cyberattack-related CSG Forte disruption continues to affect online bill pay, card terminals, ACH processing and bank transfers in the United States.",
+      "source_url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+      "evidence_ids": [
+        "E7",
+        "E9"
+      ]
+    },
+    {
+      "type": "grid_outage",
+      "verified": true,
+      "scope": "regional",
+      "status": "active",
+      "summary": "Severe winter weather left about 50,000 power outages in Washington state, with continuing broad U.S. hazardous-weather risk.",
+      "source_url": "https://apnews.com/article/b6f5cac849e1807df84455ea1d38fcf4",
+      "evidence_ids": [
+        "E10",
+        "E12"
+      ]
+    },
+    {
+      "type": "emergency_civil_order",
+      "verified": true,
+      "scope": "national",
+      "status": "active",
+      "summary": "Ecuador declared a nationwide 90-day emergency amid flooding and landslides, with evacuations, class suspensions and military-assisted rescues.",
+      "source_url": "https://apnews.com/article/f1d18667e016db512d30bfd39027476e",
+      "evidence_ids": [
+        "E11",
+        "E12"
+      ]
+    }
+  ],
+  "verified_hard_trigger_count": 3,
+  "severe_hard_trigger_count": 2,
   "score_calibration": {
-    "raw_score": 88,
-    "published_score": 88,
-    "previous_daily_anchor": 87,
+    "raw_score": 87,
+    "published_score": 87,
+    "previous_daily_anchor": 88,
     "rate_limit_applied": false,
-    "daily_rate_limit": 3,
+    "daily_rate_limit": null,
     "sustained_90_for_48h": false,
     "high_impact_domain_count": 12
   },
   "score_components": {
     "global_threat_pressure": 90,
     "observed_civilian_disruption": 88,
-    "coupling": 78,
-    "momentum": 81,
+    "coupling": 76,
+    "momentum": 79,
     "americas_exposure": 91
   },
   "drivers": [
@@ -223,114 +260,114 @@
       "note": ""
     },
     {
-      "name": "Technology chokepoints",
+      "name": "Critical infrastructure / cyber",
       "severity": "critical",
       "note": ""
     },
     {
-      "name": "Critical infrastructure / cyber",
+      "name": "Technology chokepoints",
       "severity": "critical",
       "note": ""
     }
   ],
   "areas_to_watch": [
     {
-      "name": "Persian Gulf and Black Sea shipping",
+      "name": "U.S. payment-service restoration",
       "severity": "critical",
-      "why": "Recent attacks on commercial vessels could tighten energy and freight flows."
+      "why": "Continued disruption to card, ACH, transfer and bill-pay functions could widen access impacts."
     },
     {
-      "name": "Cuba essential services",
-      "severity": "critical",
-      "why": "Extended blackouts and shortages are already disrupting health, education, and industry."
-    },
-    {
-      "name": "U.S. Midwest winter storm",
+      "name": "Gulf commercial shipping and energy exports",
       "severity": "high",
-      "why": "Hazardous to impossible travel is forecast through Christmas."
+      "why": "Further attacks could overwhelm current routing and export workarounds."
     },
     {
-      "name": "Semiconductor trade controls",
+      "name": "Americas severe-weather impacts",
       "severity": "high",
-      "why": "Escalating restrictions risk retaliation and wider industrial shortages."
+      "why": "Active U.S. storm hazards and Ecuador flooding are disrupting mobility, power and essential services."
     },
     {
-      "name": "Haiti humanitarian access",
+      "name": "Critical-mineral export controls",
       "severity": "high",
-      "why": "Violence has displaced thousands and constrained emergency access."
+      "why": "Potential Chinese rare-earth restrictions could constrain technology and industrial supply chains."
+    },
+    {
+      "name": "Dengue transmission",
+      "severity": "medium",
+      "why": "High global caseload and El Niño-related conditions may increase regional transmission risk."
     }
   ],
   "signals": [
     {
-      "title": "Basra tanker hit",
-      "summary": "An unidentified projectile struck an oil tanker near Iraq’s southern Basra port amid continuing regional attacks on energy infrastructure and shipping.",
-      "url": "https://apnews.com/article/058cf9a85800b18c3d2d453c118da459",
-      "source": "Associated Press",
-      "published_at": "2026-12-22T00:00:00.000Z",
+      "title": "LNG tanker hit off UAE",
+      "summary": "An unidentified projectile struck an LNG tanker off the UAE; separate drones hit two oil tankers near Iraq’s Basra export area, with no reported casualties.",
+      "url": "https://apnews.com/article/bec382f82f7c4c127cb72b0f628f8e50",
+      "source": "UK Maritime Trade Operations, as reported by AP",
+      "published_at": "2026-12-23T00:00:00.000Z",
       "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "Black Sea commercial ships attacked",
-      "summary": "Romania reported drone attacks on three commercial vessels, while authorities raised security around critical infrastructure, transport routes and logistics facilities.",
-      "url": "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+      "title": "Ukraine barrage damages energy and port infrastructure",
+      "summary": "A Russian missile-and-drone barrage reportedly struck Ukrainian energy, transportation, storage and port infrastructure, killing 17 and damaging a key Kyiv bridge.",
+      "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6",
       "source": "Associated Press",
-      "published_at": "2026-12-19T00:00:00.000Z",
+      "published_at": "2026-12-23T00:00:00.000Z",
       "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "AI chip export controls advance",
-      "summary": "The U.S. House passed legislation tightening advanced-chip and semiconductor-equipment exports to China, increasing retaliation and supply-chain disruption risks.",
-      "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7",
-      "source": "Associated Press",
-      "published_at": "2026-12-22T00:00:00.000Z",
+      "title": "China weighs rare-earth ban",
+      "summary": "China is considering broader rare-earth export restrictions, potentially an outright ban, in retaliation for U.S. legislation targeting advanced chips and chipmaking equipment.",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+      "source": "Reuters",
+      "published_at": "2026-12-23T00:00:00.000Z",
       "category": "TRADE",
       "impact": "up"
     },
     {
-      "title": "Europe objects to chip controls",
-      "summary": "The EU and Netherlands opposed proposed U.S. restrictions on semiconductor equipment, while ASML warned they could worsen shortages across global industries.",
-      "url": "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3",
+      "title": "China fines Japanese gallium exporters",
+      "summary": "China fined two Japanese companies over unauthorized gallium exports, signaling active enforcement of critical-mineral controls affecting semiconductor and defense supply chains.",
+      "url": "https://apnews.com/article/8fa1e64f36344bad9ff340311be7bb66",
       "source": "Associated Press",
-      "published_at": "2026-12-22T00:00:00.000Z",
+      "published_at": "2026-12-23T00:00:00.000Z",
       "category": "TRADE",
       "impact": "up"
     },
     {
-      "title": "Bank cyber heist estimate rises",
-      "summary": "French prosecutors said suspected hackers may have stolen up to €220 million from Crédit Mutuel Arkéa, though the estimate remains preliminary.",
-      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/21/main-20261221-1-1797803181.pdf?ts=1797803181#page=11",
-      "source": "Reuters via Gulf Times",
-      "published_at": "2026-12-21T00:00:00.000Z",
+      "title": "CSG Forte payment disruption",
+      "summary": "A cyberattack on CSG Forte continued disrupting online bill pay, card terminals, ACH processing, and bank transfers; restoration remained staged with no full-recovery date.",
+      "url": "https://cyberfeed6.com/",
+      "source": "CSG Forte status updates summarized by Cyberfeed6",
+      "published_at": "2026-12-22T00:00:00.000Z",
       "category": "FINANCE",
       "impact": "up"
     },
     {
-      "title": "Libyan government websites disrupted",
-      "summary": "A December 19 cyberattack on Libya’s state telecom hosting servers partially disrupted access to multiple government websites.",
-      "url": "https://anassahel.com/en/watch/2026/12/",
-      "source": "Anas Sahel threat watch",
-      "published_at": "2026-12-20T00:00:00.000Z",
-      "category": "TECH",
-      "impact": "up"
-    },
-    {
-      "title": "Haiti displacement and access crisis",
-      "summary": "Gang violence and anti-gang operations displaced over 30,000 people since November 30, while thousands remained stranded and emergency access stayed constrained.",
-      "url": "https://apnews.com/article/f85d7419ffd2e2f662321d52f8c75c98",
+      "title": "U.S. storm disrupts holiday travel",
+      "summary": "Winter weather produced hazardous roads, flight disruption, and approximately 50,000 remaining power outages in Washington state during peak holiday travel.",
+      "url": "https://apnews.com/article/b6f5cac849e1807df84455ea1d38fcf4",
       "source": "Associated Press",
-      "published_at": "2026-12-17T00:00:00.000Z",
+      "published_at": "2026-12-23T00:00:00.000Z",
       "category": "CIVIL",
       "impact": "up"
     },
     {
-      "title": "Cuba civilian hardship and military tension",
-      "summary": "U.S. restrictions and escalating military tension have coincided with blackouts exceeding 30 hours, shortages affecting healthcare and education, and industrial shutdowns.",
-      "url": "https://apnews.com/article/b6bccd3040fc57fa1ccf8023ee34b009",
+      "title": "Ecuador flooding worsens",
+      "summary": "El Niño-linked flooding and landslides prompted evacuations, suspended classes, and military-assisted rescues after Ecuador declared a nationwide 90-day emergency.",
+      "url": "https://apnews.com/article/f1d18667e016db512d30bfd39027476e",
       "source": "Associated Press",
-      "published_at": "2026-12-22T00:00:00.000Z",
-      "category": "CIVIL",
+      "published_at": "2026-12-19T00:00:00.000Z",
+      "category": "NATURAL",
+      "impact": "up"
+    },
+    {
+      "title": "U.S. storm risk remains active",
+      "summary": "NOAA forecast continuing hazardous holiday travel from snow, heavy rain, strong winds, and an Arctic blast across broad U.S. regions through December 24.",
+      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+      "source": "NOAA",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "category": "NATURAL",
       "impact": "up"
     }
   ],
@@ -1061,27 +1098,37 @@
       "americas": 91,
       "conflict": 99,
       "momentum": 81
+    },
+    {
+      "date": "2026-12-23",
+      "preparedness": 87,
+      "raw_preparedness": 87,
+      "threat": 90,
+      "impact": 88,
+      "americas": 91,
+      "conflict": 99,
+      "momentum": 79
     }
   ],
   "evidence_quality": {
     "evidence_count": 15,
     "fresh_count": 11,
-    "unique_sources": 7,
-    "tier_a_sources": 3,
+    "unique_sources": 10,
+    "tier_a_sources": 7,
     "clusters": 5,
     "domains_covered": 11,
-    "confidence_cap": 75,
+    "confidence_cap": 88,
     "publishable": true
   },
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Basra tanker hit",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/058cf9a85800b18c3d2d453c118da459",
+      "title": "LNG tanker hit off UAE",
+      "source": "UK Maritime Trade Operations, as reported by AP",
+      "url": "https://apnews.com/article/bec382f82f7c4c127cb72b0f628f8e50",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-22T00:00:00.000Z",
+      "published_at": "2026-12-23T00:00:00.000Z",
       "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
@@ -1089,306 +1136,307 @@
         "energy",
         "supply_chain"
       ],
-      "geography": "Iraq / Persian Gulf",
+      "geography": "UAE coast / Gulf of Oman",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "An unidentified projectile struck an oil tanker near Iraq’s southern Basra port amid continuing regional attacks on energy infrastructure and shipping.",
+      "fact": "An unidentified projectile struck an LNG tanker off the UAE; separate drones hit two oil tankers near Iraq’s Basra export area, with no reported casualties.",
       "americas_relevant": true
     },
     {
       "id": "E2",
-      "title": "Black Sea commercial ships attacked",
+      "title": "Ukraine barrage damages energy and port infrastructure",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+      "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-19T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
         "military",
-        "supply_chain",
-        "energy"
+        "energy",
+        "critical_infrastructure"
       ],
-      "geography": "Romania / Black Sea",
+      "geography": "Ukraine",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Romania reported drone attacks on three commercial vessels, while authorities raised security around critical infrastructure, transport routes and logistics facilities.",
+      "fact": "A Russian missile-and-drone barrage reportedly struck Ukrainian energy, transportation, storage and port infrastructure, killing 17 and damaging a key Kyiv bridge.",
       "americas_relevant": true
     },
     {
       "id": "E3",
-      "title": "LNG supply shock persists",
-      "source": "International Energy Agency",
-      "url": "https://www.iea.org/reports/global-gas-security-review-2026/executive-summary",
-      "source_domain": "iea.org",
+      "title": "Oil-flow workarounds limit immediate shortage",
+      "source": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php?mod=article_inline",
+      "source_domain": "eia.gov",
       "source_tier": "A",
-      "published_at": "2026-12-21T00:00:00.000Z",
-      "age_days": 1,
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "age_days": 14,
       "cluster": "military_energy_shipping",
       "domains": [
         "energy",
         "supply_chain",
         "trade"
       ],
-      "geography": "Global / Strait of Hormuz",
+      "geography": "Global / Middle East",
       "evidence_type": "stabilizer",
-      "materiality": "high",
-      "fact": "IEA projects 2026 global LNG supply falling 3%, while increased Atlantic Basin output offsets roughly two-thirds of Gulf LNG losses.",
+      "materiality": "medium",
+      "fact": "EIA expects ship-to-ship transfers, overland bypasses and UAE pipeline capacity to support Middle East exports, though constrained tanker availability keeps disruption risk elevated.",
       "americas_relevant": true
     },
     {
       "id": "E4",
-      "title": "AI chip export controls advance",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-12-22T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "trade_supply_technology",
-      "domains": [
-        "trade",
-        "technology",
-        "supply_chain"
-      ],
-      "geography": "United States-China-Europe",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "The U.S. House passed legislation tightening advanced-chip and semiconductor-equipment exports to China, increasing retaliation and supply-chain disruption risks.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E5",
-      "title": "Europe objects to chip controls",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-12-22T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "trade_supply_technology",
-      "domains": [
-        "trade",
-        "technology",
-        "supply_chain"
-      ],
-      "geography": "United States-European Union-China",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "The EU and Netherlands opposed proposed U.S. restrictions on semiconductor equipment, while ASML warned they could worsen shortages across global industries.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E6",
-      "title": "Minerals export pause extended",
-      "source": "S&P Global",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027",
-      "source_domain": "spglobal.com",
+      "title": "China weighs rare-earth ban",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+      "source_domain": "investing.com",
       "source_tier": "C",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "age_days": 26,
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
         "supply_chain",
         "technology"
       ],
-      "geography": "China-United States",
+      "geography": "China–United States",
+      "evidence_type": "forward",
+      "materiality": "high",
+      "fact": "China is considering broader rare-earth export restrictions, potentially an outright ban, in retaliation for U.S. legislation targeting advanced chips and chipmaking equipment.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E5",
+      "title": "China fines Japanese gallium exporters",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/8fa1e64f36344bad9ff340311be7bb66",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "trade_supply_technology",
+      "domains": [
+        "trade",
+        "supply_chain",
+        "technology"
+      ],
+      "geography": "China–Japan",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "China fined two Japanese companies over unauthorized gallium exports, signaling active enforcement of critical-mineral controls affecting semiconductor and defense supply chains.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E6",
+      "title": "U.S. space-export rules modernized",
+      "source": "U.S. Department of Commerce",
+      "url": "https://space.commerce.gov/commerce-state-modernize-u-s-space-related-export-controls/",
+      "source_domain": "space.commerce.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "age_days": 2,
+      "cluster": "trade_supply_technology",
+      "domains": [
+        "trade",
+        "technology"
+      ],
+      "geography": "United States",
       "evidence_type": "stabilizer",
       "materiality": "medium",
-      "fact": "China extended its suspension of U.S.-specific export restrictions on gallium, germanium and antimony through January 27, 2027.",
+      "fact": "Commerce and State updated space-related export controls to open pathways for less-sensitive items while retaining protections for critical technologies and improving allied cooperation.",
       "americas_relevant": true
     },
     {
       "id": "E7",
-      "title": "Bank cyber heist estimate rises",
-      "source": "Reuters via Gulf Times",
-      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/21/main-20261221-1-1797803181.pdf?ts=1797803181#page=11",
-      "source_domain": "gulf-times.com",
+      "title": "CSG Forte payment disruption",
+      "source": "CSG Forte status updates summarized by Cyberfeed6",
+      "url": "https://cyberfeed6.com/",
+      "source_domain": "cyberfeed6.com",
       "source_tier": "C",
-      "published_at": "2026-12-21T00:00:00.000Z",
+      "published_at": "2026-12-22T00:00:00.000Z",
       "age_days": 1,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "financial",
-        "technology"
+        "critical_infrastructure"
       ],
-      "geography": "France",
+      "geography": "United States",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "French prosecutors said suspected hackers may have stolen up to €220 million from Crédit Mutuel Arkéa, though the estimate remains preliminary.",
-      "americas_relevant": false
+      "fact": "A cyberattack on CSG Forte continued disrupting online bill pay, card terminals, ACH processing, and bank transfers; restoration remained staged with no full-recovery date.",
+      "americas_relevant": true
     },
     {
       "id": "E8",
-      "title": "Libyan government websites disrupted",
-      "source": "Anas Sahel threat watch",
-      "url": "https://anassahel.com/en/watch/2026/12/",
-      "source_domain": "anassahel.com",
+      "title": "Orlen attack disrupted fuel payments",
+      "source": "SITG-Consulting incident summary",
+      "url": "https://www.sitg-consulting.com/post/cyber-incidents-top-40-23-december-2026",
+      "source_domain": "sitg-consulting.com",
       "source_tier": "C",
-      "published_at": "2026-12-20T00:00:00.000Z",
-      "age_days": 2,
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
-        "technology",
+        "energy",
+        "financial",
         "critical_infrastructure"
       ],
-      "geography": "Libya",
+      "geography": "Poland, Lithuania, Slovakia",
       "evidence_type": "observed",
       "materiality": "medium",
-      "fact": "A December 19 cyberattack on Libya’s state telecom hosting servers partially disrupted access to multiple government websites.",
+      "fact": "A December 17 cyberattack disrupted Orlen gas trading and card payments at some petrol stations, while the Płock refinery continued operating normally.",
       "americas_relevant": false
     },
     {
       "id": "E9",
-      "title": "Payment-system resilience concern",
-      "source": "Reuters via Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/central-banks-concerned-about-global-payments-systems-attacks-study-shows-5058983",
-      "source_domain": "investing.com",
-      "source_tier": "C",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "age_days": 21,
+      "title": "Financial-sector cyber risk remains systemic",
+      "source": "U.S. Treasury FSOC 2026 Annual Report",
+      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
+      "source_domain": "home.treasury.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "age_days": 7,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "financial",
         "technology"
       ],
-      "geography": "Global",
+      "geography": "United States/global",
       "evidence_type": "stabilizer",
       "materiality": "medium",
-      "fact": "More than 70% of surveyed central banks viewed a 24-hour total payments-system failure as a significant or critical financial-stability threat.",
+      "fact": "FSOC reported no cyber incident had yet caused a systemic U.S. financial event, while warning interconnected payment, clearing, and settlement failures could propagate stress.",
       "americas_relevant": true
     },
     {
       "id": "E10",
-      "title": "Haiti displacement and access crisis",
+      "title": "U.S. storm disrupts holiday travel",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/f85d7419ffd2e2f662321d52f8c75c98",
+      "url": "https://apnews.com/article/b6f5cac849e1807df84455ea1d38fcf4",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "age_days": 5,
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "americas_civil",
       "domains": [
         "domestic",
-        "civil_unrest",
-        "public_health"
+        "critical_infrastructure",
+        "natural"
       ],
-      "geography": "Haiti",
+      "geography": "United States",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Gang violence and anti-gang operations displaced over 30,000 people since November 30, while thousands remained stranded and emergency access stayed constrained.",
+      "fact": "Winter weather produced hazardous roads, flight disruption, and approximately 50,000 remaining power outages in Washington state during peak holiday travel.",
       "americas_relevant": true
     },
     {
       "id": "E11",
-      "title": "Cuba civilian hardship and military tension",
+      "title": "Ecuador flooding worsens",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/b6bccd3040fc57fa1ccf8023ee34b009",
+      "url": "https://apnews.com/article/f1d18667e016db512d30bfd39027476e",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-22T00:00:00.000Z",
-      "age_days": 0,
+      "published_at": "2026-12-19T00:00:00.000Z",
+      "age_days": 4,
       "cluster": "americas_civil",
       "domains": [
+        "natural",
         "domestic",
-        "public_health",
         "critical_infrastructure"
       ],
-      "geography": "Cuba",
+      "geography": "Ecuador",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "U.S. restrictions and escalating military tension have coincided with blackouts exceeding 30 hours, shortages affecting healthcare and education, and industrial shutdowns.",
+      "fact": "El Niño-linked flooding and landslides prompted evacuations, suspended classes, and military-assisted rescues after Ecuador declared a nationwide 90-day emergency.",
       "americas_relevant": true
     },
     {
       "id": "E12",
-      "title": "Canada cyber-disruption preparedness",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/0596e3a38bed8e6a0b7f6a12c391e4a5",
-      "source_domain": "apnews.com",
+      "title": "U.S. storm risk remains active",
+      "source": "NOAA",
+      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+      "source_domain": "noaa.gov",
       "source_tier": "A",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "age_days": 5,
+      "published_at": "2026-12-21T00:00:00.000Z",
+      "age_days": 2,
       "cluster": "americas_civil",
       "domains": [
-        "technology",
-        "critical_infrastructure",
-        "financial"
+        "natural",
+        "domestic",
+        "critical_infrastructure"
       ],
-      "geography": "Canada",
+      "geography": "United States",
       "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "Canada urged households to keep emergency cash, paper maps, and printed records, citing potential cyber disruptions spanning banking, electricity, communications, transport, and healthcare.",
+      "fact": "NOAA forecast continuing hazardous holiday travel from snow, heavy rain, strong winds, and an Arctic blast across broad U.S. regions through December 24.",
       "americas_relevant": true
     },
     {
       "id": "E13",
-      "title": "Midwest winter storm threat",
-      "source": "NOAA Weather Prediction Center",
-      "url": "https://www.wpc.ncep.noaa.gov/index.shtml",
-      "source_domain": "wpc.ncep.noaa.gov",
+      "title": "South Sudan famine risk",
+      "source": "United Nations",
+      "url": "https://www.un.org/en/",
+      "source_domain": "un.org",
       "source_tier": "A",
-      "published_at": "2026-12-22T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "food_health_natural",
-      "domains": [
-        "natural",
-        "domestic"
-      ],
-      "geography": "United States Midwest",
-      "evidence_type": "forward",
-      "materiality": "high",
-      "fact": "NOAA forecasts hazardous to impossible travel across the Midwest through Christmas, with significant snow and disruptive conditions expected.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E14",
-      "title": "Ebola response disrupted in Congo",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/2ed0ec11e372900e0ab5ca48bbb9296f",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-12-20T00:00:00.000Z",
+      "published_at": "2026-12-21T00:00:00.000Z",
       "age_days": 2,
       "cluster": "food_health_natural",
       "domains": [
-        "public_health",
-        "civil_unrest"
+        "food",
+        "natural"
       ],
-      "geography": "Democratic Republic of the Congo",
+      "geography": "South Sudan",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Conflict displaced five confirmed Ebola patients and about 1,000 high-risk people, severely hampering contact tracing and outbreak containment.",
+      "fact": "Prolonged drought has devastated crops and livestock in South Sudan, with famine projected in three areas before the end of March 2027 without urgent assistance.",
       "americas_relevant": false
     },
     {
-      "id": "E15",
-      "title": "Congo Ebola outbreak persists",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/a08f1fecad8c97d1fa54ae8bb0b78ebc",
-      "source_domain": "apnews.com",
+      "id": "E14",
+      "title": "Global dengue burden",
+      "source": "World Health Organization",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+      "source_domain": "who.int",
       "source_tier": "A",
-      "published_at": "2026-12-21T00:00:00.000Z",
-      "age_days": 1,
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "age_days": 14,
       "cluster": "food_health_natural",
       "domains": [
-        "public_health"
+        "public_health",
+        "natural"
       ],
-      "geography": "Democratic Republic of the Congo",
+      "geography": "Global",
       "evidence_type": "forward",
       "materiality": "high",
-      "fact": "WHO’s director warned violence could prolong Congo’s Ebola outbreak until an effective vaccine becomes available, while trials continue.",
-      "americas_relevant": false
+      "fact": "WHO reported approximately 2.5 million dengue cases and 1,503 deaths through September 2026, while El Niño may increase mosquito transmission risks.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E15",
+      "title": "PFAS in farm products",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/4645c8ca5a52ea82419a0a3601027388",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "age_days": 6,
+      "cluster": "food_health_natural",
+      "domains": [
+        "food",
+        "public_health"
+      ],
+      "geography": "United States",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "Testing found substantially higher PFAS levels in soil, feed and food from farms using sewage sludge, while USDA says nationwide surveillance generally finds products safe.",
+      "americas_relevant": true
     }
   ],
   "api_usage": {
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
     "web_search_calls": 6,
-    "estimated_run_cost_usd": 0.098692,
-    "estimated_period_spend_usd": 1.26099,
+    "estimated_run_cost_usd": 0.100079,
+    "estimated_period_spend_usd": 1.361069,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },
