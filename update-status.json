@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "engine_version": "5.3",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "status": "VERIFIED",
-  "started_at": "2026-12-25T18:41:15.786Z",
-  "completed_at": "2026-12-25T18:44:30.520Z",
+  "started_at": "2026-12-26T17:38:42.409Z",
+  "completed_at": "2026-12-26T17:41:54.064Z",
   "message": "Published verified v5 assessment: 83 HIGH ALERT.",
   "research_quality": {
-    "evidence_count": 14,
-    "fresh_count": 12,
-    "unique_sources": 10,
+    "evidence_count": 12,
+    "fresh_count": 10,
+    "unique_sources": 8,
     "tier_a_sources": 5,
     "clusters": 5,
     "domains_covered": 11,
-    "confidence_cap": 88,
+    "confidence_cap": 75,
     "publishable": true
   },
-  "web_search_calls": 5,
-  "estimated_run_cost_usd": 0.090883,
-  "estimated_period_spend_usd": 1.561068,
+  "web_search_calls": 6,
+  "estimated_run_cost_usd": 0.098025,
+  "estimated_period_spend_usd": 1.659094,
   "operational_stop_usd": 9
 }
