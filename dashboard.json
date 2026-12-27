@@ -2,18 +2,18 @@
   "schema_version": 5,
   "engine_version": "5.3",
   "data_status": "VERIFIED",
-  "as_of": "2026-12-26",
-  "updated_at": "2026-12-26T17:41:54.063Z",
-  "last_successful_update": "2026-12-26T17:41:54.063Z",
-  "preparedness_urgency": 83,
-  "raw_preparedness_urgency": 83,
+  "as_of": "2026-12-27",
+  "updated_at": "2026-12-27T18:04:48.019Z",
+  "last_successful_update": "2026-12-27T18:04:48.019Z",
+  "preparedness_urgency": 84,
+  "raw_preparedness_urgency": 84,
   "preparedness_stage": "HIGH ALERT",
   "global_threat_pressure": 88,
   "leading_threat_pressure": 88,
   "observed_civilian_disruption": 86,
   "americas_exposure": 89,
   "americas_stage": "SEVERE",
-  "americas_summary": "The Americas face direct exposure through U.S. storm-related transport and infrastructure disruption, global energy and shipping risk, and potential semiconductor/rare-earth supply constraints. North American LNG supply and the extended U.S.–China truce are meaningful stabilizers.",
+  "americas_summary": "Americas exposure remains high from U.S. weather-related travel disruption, degraded payment functions, Caribbean fuel enforcement, and globally linked shipping and technology supply risks.",
   "americas_components": [
     {
       "name": "Natural / environmental",
@@ -23,12 +23,17 @@
     {
       "name": "Military / geopolitical",
       "score": 91,
-      "trend": "rising"
+      "trend": "stable"
     },
     {
       "name": "Supply chain & transportation",
       "score": 92,
       "trend": "stable"
+    },
+    {
+      "name": "Energy security",
+      "score": 91,
+      "trend": "rising"
     },
     {
       "name": "Critical infrastructure / cyber",
@@ -38,36 +43,32 @@
     {
       "name": "Technology chokepoints",
       "score": 92,
-      "trend": "stable"
-    },
-    {
-      "name": "Energy security",
-      "score": 91,
-      "trend": "stable"
+      "trend": "rising"
     }
   ],
   "conflict_escalation": 98,
   "coupling_score": 78,
-  "momentum_score": 52,
+  "momentum_score": 58,
   "confidence_score": 75,
   "confidence_level": "MODERATE",
-  "confidence_rationale": "Fresh, multi-source evidence covers most domains, including several Tier A sources; direct evidence is strongest for maritime, weather, food/health, and trade conditions. Some cyber evidence is lower-tier and non-Americas. Evidence gate: 12 items, 8 sources, 5 Tier-A sources, 5/5 clusters.",
+  "confidence_rationale": "Fresh, mostly Tier-A reporting directly confirms several disruptions; some forward supply-chain and payment details rely on limited or lower-tier corroboration. Evidence gate: 13 items, 6 sources, 4 Tier-A sources, 5/5 clusters.",
   "preparedness_window": "Days to weeks",
-  "summary": "High, multi-domain disruption persists, led by military-maritime risk, energy/shipping exposure, and active U.S. storm impacts. Trade-truce and LNG-offset evidence provide partial buffers.",
-  "primary_driver": "Sustained Middle East maritime incidents and related energy/shipping risk, alongside active U.S. severe-weather disruption.",
+  "summary": "High disruption environment persists: maritime attacks, U.S. payment-service degradation, and severe U.S. winter travel impacts are active; trade stabilization partly offsets supply-chain risk.",
+  "primary_driver": "Concurrent physical and cyber disruptions affecting transport, energy/shipping, and payments.",
   "primary_stabilizers": [
-    "Higher LNG output from North America, Africa, Asia and Russia offset roughly two-thirds of Gulf LNG delivery losses between March and October.",
-    "The United States and China extended their trade truce through July 10, 2027, preserving lower tariffs and easing selected rare-earth export restrictions.",
-    "FSOC reported that cyber incidents had not yet caused a systemic U.S. financial event, while warning attacks on payments or market infrastructure could propagate stress."
+    "The U.S. reportedly coordinated with Israel on a Lebanon strike, while Washington has indicated no immediate plan for renewed major action against Iran.",
+    "The United States and China extended their trade truce six months, preserving lower tariffs and easing some rare-earth export restrictions through July 10, 2027.",
+    "FSOC reported no cyber incident had yet caused a U.S. systemic financial event, while emphasizing resilience and continuity planning for payments and market infrastructure.",
+    "The National Weather Service reported no tsunami warning, advisory, watch, or threat in effect as of December 25."
   ],
   "domains": [
     {
       "key": "energy",
-      "threat": 92,
+      "threat": 93,
       "impact": 88,
       "americas_exposure": 91,
-      "trend": "stable",
-      "rationale": "Maritime incidents and damage near oil facilities sustain disruption risk; non-Gulf LNG has offset much of lost Gulf supply.",
+      "trend": "rising",
+      "rationale": "Commercial-vessel attacks near Hormuz and Red Sea raise energy-shipping risk; Cuba-bound diesel seizure is a regional constraint.",
       "name": "Energy security",
       "weight": 11
     },
@@ -76,8 +77,8 @@
       "threat": 98,
       "impact": 97,
       "americas_exposure": 91,
-      "trend": "rising",
-      "rationale": "Missile debris caused fatalities in Riyadh and 183 confirmed regional maritime incidents remain recorded.",
+      "trend": "stable",
+      "rationale": "Attacks on commercial vessels confirm active regional security disruption; no immediate renewed major U.S. action against Iran is indicated.",
       "name": "Military / geopolitical",
       "weight": 10
     },
@@ -87,67 +88,67 @@
       "impact": 90,
       "americas_exposure": 92,
       "trend": "stable",
-      "rationale": "Hormuz/Gulf incidents and prospective chip restrictions sustain risk; trade truce and LNG diversification buffer impacts.",
+      "rationale": "Maritime insecurity persists, while the U.S.-China truce reduces immediate trade friction.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
     {
       "key": "trade",
-      "threat": 79,
-      "impact": 74,
-      "americas_exposure": 82,
+      "threat": 76,
+      "impact": 73,
+      "americas_exposure": 80,
       "trend": "easing",
-      "rationale": "U.S.–China truce extension preserves lower tariffs and eases selected rare-earth restrictions, despite retaliation risk.",
+      "rationale": "Six-month trade-truce extension and eased rare-earth restrictions stabilize near-term trade, despite conditional retaliation risk.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
     {
       "key": "technology",
       "threat": 93,
-      "impact": 86,
+      "impact": 87,
       "americas_exposure": 92,
-      "trend": "stable",
-      "rationale": "Potential rare-earth controls and semiconductor restrictions could worsen chip-equipment shortages; no systemic U.S. cyber event is reported.",
+      "trend": "rising",
+      "rationale": "Payment-related cyber degradation is active; chip-control and rare-earth risks could disrupt semiconductor supply.",
       "name": "Technology chokepoints",
       "weight": 7
     },
     {
       "key": "critical_infrastructure",
       "threat": 90,
-      "impact": 90,
+      "impact": 91,
       "americas_exposure": 94,
       "trend": "rising",
-      "rationale": "U.S. storms caused flooding, road closures, evacuations, and widespread flight disruption; trade easing is a partial offset.",
+      "rationale": "U.S. storms are disrupting aviation and roads; Vodafone intrusion did not interrupt communications service.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
     {
       "key": "financial",
-      "threat": 84,
-      "impact": 79,
-      "americas_exposure": 87,
-      "trend": "stable",
-      "rationale": "Bank of India suspended digital payment services after a cyber incident, while FSOC reports no systemic U.S. financial cyber event.",
+      "threat": 85,
+      "impact": 81,
+      "americas_exposure": 88,
+      "trend": "rising",
+      "rationale": "CSG Forte reports degraded payment components, although no systemic U.S. financial cyber event is reported.",
       "name": "Financial-system stress",
       "weight": 10
     },
     {
       "key": "food",
-      "threat": 89,
+      "threat": 88,
       "impact": 81,
       "americas_exposure": 89,
       "trend": "stable",
-      "rationale": "Active U.S. foodborne investigations and screwworm cases sustain food-system risk; Ethiopian drought adds global pressure.",
+      "rationale": "No fresh evidence establishes a material food-access disruption; shipping risk remains an indirect exposure.",
       "name": "Food & agriculture",
       "weight": 8
     },
     {
       "key": "domestic",
-      "threat": 85,
-      "impact": 90,
-      "americas_exposure": 94,
+      "threat": 86,
+      "impact": 91,
+      "americas_exposure": 95,
       "trend": "rising",
-      "rationale": "Severe U.S. storms caused evacuations, rescues, closures, flooding, and major holiday travel disruption.",
+      "rationale": "Winter storms caused major holiday flight delays, cancellations, road flooding, and further broad disruption is forecast.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
@@ -157,7 +158,7 @@
       "impact": 70,
       "americas_exposure": 74,
       "trend": "stable",
-      "rationale": "No evidence of new civil-unrest disruption was provided.",
+      "rationale": "No evidence of material unrest-related civilian disruption.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
@@ -167,40 +168,40 @@
       "impact": 90,
       "americas_exposure": 88,
       "trend": "stable",
-      "rationale": "CDC lists 20 active multistate foodborne investigations; confirmed screwworm cases also affect animal and pet health.",
+      "rationale": "WHO notes MERS and Nipah reporting but no newly reported seven-day cases in displayed totals; no Americas service disruption evidenced.",
       "name": "Public health / biological",
       "weight": 5
     },
     {
       "key": "natural",
       "threat": 97,
-      "impact": 96,
+      "impact": 97,
       "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "Active U.S. severe storms are causing direct disruption; drought, crop losses, and displacement persist in Ethiopia.",
+      "rationale": "Active U.S. winter-storm impacts are substantial, with a rapidly intensifying additional storm forecast across 14 or more states.",
       "name": "Natural / environmental",
       "weight": 5
     }
   ],
   "hard_triggers": [
     {
-      "type": "transport_shutdown",
+      "type": "payment_outage",
       "verified": true,
-      "scope": "multinational",
+      "scope": "national",
       "status": "active",
-      "summary": "Severe U.S. storms caused road closures and thousands of holiday flight disruptions across multiple regions.",
-      "source_url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
+      "summary": "CSG Forte reports 11 of 36 payment-service components degraded, including virtual-terminal and some card-terminal services, indicating an active U.S. payment-access constraint.",
+      "source_url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
       "evidence_ids": [
-        "E10",
-        "E2"
+        "E8",
+        "E9"
       ]
     }
   ],
   "verified_hard_trigger_count": 1,
   "severe_hard_trigger_count": 1,
   "score_calibration": {
-    "raw_score": 83,
-    "published_score": 83,
+    "raw_score": 84,
+    "published_score": 84,
     "previous_daily_anchor": 83,
     "rate_limit_applied": false,
     "daily_rate_limit": null,
@@ -211,7 +212,7 @@
     "global_threat_pressure": 88,
     "observed_civilian_disruption": 86,
     "coupling": 78,
-    "momentum": 52,
+    "momentum": 58,
     "americas_exposure": 89
   },
   "drivers": [
@@ -231,6 +232,11 @@
       "note": ""
     },
     {
+      "name": "Energy security",
+      "severity": "critical",
+      "note": ""
+    },
+    {
       "name": "Critical infrastructure / cyber",
       "severity": "critical",
       "note": ""
@@ -239,111 +245,106 @@
       "name": "Technology chokepoints",
       "severity": "critical",
       "note": ""
-    },
-    {
-      "name": "Energy security",
-      "severity": "critical",
-      "note": ""
     }
   ],
   "areas_to_watch": [
     {
-      "name": "Middle East maritime and energy routes",
+      "name": "U.S. East Coast winter storm",
       "severity": "critical",
-      "why": "Confirmed maritime incidents, vessel damage, and attacks sustain risk to oil, LNG, and shipping flows."
+      "why": "Forecast impacts to roughly 60 million people could compound active aviation and road disruption."
     },
     {
-      "name": "U.S. severe-weather recovery",
+      "name": "Payment-service recovery",
       "severity": "high",
-      "why": "Flooding, closures, evacuations, rescues, and flight disruptions are active across multiple regions."
+      "why": "Degraded virtual and card-terminal functions could broaden merchant and consumer access issues if prolonged."
     },
     {
-      "name": "Semiconductor and rare-earth policy escalation",
+      "name": "Hormuz and Red Sea commercial shipping",
       "severity": "high",
-      "why": "Proposed U.S. restrictions and potential Chinese export controls could disrupt technology supply chains."
+      "why": "Confirmed attacks create risk of further shipping, energy, and supply-chain disruption."
     },
     {
-      "name": "Food and animal-health pressures",
+      "name": "U.S.-China technology controls",
       "severity": "medium",
-      "why": "Active multistate foodborne investigations and expanding screwworm response warrant monitoring."
+      "why": "Rare-earth retaliation remains conditional, but could rapidly affect semiconductor supply chains."
     },
     {
-      "name": "Digital payments and financial cyber resilience",
+      "name": "Emerging infectious-disease reporting",
       "severity": "medium",
-      "why": "India's bank-service suspension demonstrates operational vulnerability, though no systemic U.S. event is reported."
+      "why": "WHO dashboard signals warrant monitoring, though current evidence does not show a new broad outbreak."
     }
   ],
   "signals": [
     {
-      "title": "Saudi missile debris kills two",
-      "summary": "Debris from an intercepted missile killed two women in Riyadh, while Saudi Arabia reported coalition action against four vessels allegedly smuggling resources to Houthis.",
-      "url": "https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818",
+      "title": "Gulf shipping incidents",
+      "summary": "UKMTO confirmed attacks on commercial vessels in the Strait of Hormuz and surrounding waters, including a December 20 Red Sea incident.",
+      "url": "https://apnews.com/article/06b9ffa293c44917b64384025629e09f",
       "source": "Associated Press",
-      "published_at": "2026-12-26T00:00:00.000Z",
+      "published_at": "2026-12-27T00:00:00.000Z",
       "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "Hormuz incidents remain elevated",
-      "summary": "IMO recorded 183 confirmed Middle East maritime incidents by December 24, including recent damage to vessels near Gulf of Oman and Basrah oil facilities.",
-      "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx?ftag=YHFa5b931b",
-      "source": "International Maritime Organization",
-      "published_at": "2026-12-25T00:00:00.000Z",
+      "title": "Diesel seized en route to Cuba",
+      "summary": "Dominican authorities seized 70,000 gallons of diesel aboard a ship bound for Cuba amid escalating U.S. pressure and regional maritime exercises.",
+      "url": "https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4",
+      "source": "Associated Press",
+      "published_at": "2026-12-27T00:00:00.000Z",
       "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "Rare-earth retaliation weighed",
-      "summary": "China is considering broad rare-earth export controls, potentially including a ban, if Washington enacts new restrictions on advanced chips and chipmaking equipment.",
-      "url": "https://www.investing.com/news/world-news/us-and-china-agree-on-6month-extension-of-busan-trade-pact-5102970",
+      "title": "Rare-earth retaliation risk",
+      "summary": "China is considering broader rare-earth export restrictions, potentially including a ban, if Washington enacts sweeping advanced-chip controls.",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-5102036",
       "source": "Reuters",
       "published_at": "2026-12-23T00:00:00.000Z",
       "category": "TRADE",
       "impact": "up"
     },
     {
-      "title": "Chip controls trigger warnings",
-      "summary": "European officials and ASML warned proposed U.S. semiconductor restrictions could disrupt global chip-equipment supply chains and worsen existing shortages.",
-      "url": "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3",
+      "title": "Chip supply-chain warning",
+      "summary": "ASML warned proposed chip restrictions could further disrupt global semiconductor supply chains, worsening shortages across the United States, Europe, and other economies.",
+      "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b",
       "source": "Associated Press",
       "published_at": "2026-12-22T00:00:00.000Z",
       "category": "TECH",
       "impact": "up"
     },
     {
-      "title": "Bank of India suspends digital services",
-      "summary": "Bank of India suspended fund transfers, QR payments, and internet banking after an attempted cyber incident and suspected compromise of some customer credentials.",
-      "url": "https://anassahel.com/en/watch/2026/12/",
-      "source": "Bank of India regulatory disclosure, reported by Anas Sahel",
-      "published_at": "2026-12-24T00:00:00.000Z",
+      "title": "Vodafone digital systems attacked",
+      "summary": "Vodafone said unauthorized access detected December 22 affected limited digital activities, but communications services remained operational.",
+      "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614",
+      "source": "Associated Press",
+      "published_at": "2026-12-27T00:00:00.000Z",
+      "category": "TECH",
+      "impact": "up"
+    },
+    {
+      "title": "CSG payment services remain degraded",
+      "summary": "After a cyberattack, CSG’s Forte payment arm reported 11 of 36 components degraded, including virtual-terminal and some card-terminal services.",
+      "url": "https://0400report.com/reports/2026-12-26",
+      "source": "CSG status reporting summarized by 0400 Report",
+      "published_at": "2026-12-26T00:00:00.000Z",
       "category": "FINANCE",
       "impact": "up"
     },
     {
-      "title": "U.S. storms disrupt travel",
-      "summary": "Severe storms caused flooding, road closures, evacuations, rescues and thousands of holiday flight disruptions across multiple U.S. regions.",
-      "url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
+      "title": "Holiday travel disrupted",
+      "summary": "Winter storms caused over 7,000 flight delays, 700 cancellations, flooded roads, and coastal flooding during U.S. holiday travel.",
+      "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f",
       "source": "Associated Press",
-      "published_at": "2026-12-26T00:00:00.000Z",
+      "published_at": "2026-12-24T00:00:00.000Z",
       "category": "CIVIL",
       "impact": "up"
     },
     {
-      "title": "Screwworm response expands",
-      "summary": "USDA will establish an Arizona sterile-fly facility after 120 New World screwworm cases were confirmed in December, threatening livestock, wildlife, and pets.",
-      "url": "https://apnews.com/article/6ca0a0afa5cd665516e0bff818d06885",
+      "title": "East Coast storm risk",
+      "summary": "A rapidly intensifying storm was forecast to affect about 60 million people across at least 14 states, increasing Monday travel disruption.",
+      "url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
       "source": "Associated Press",
-      "published_at": "2026-12-23T00:00:00.000Z",
-      "category": "FOOD",
-      "impact": "up"
-    },
-    {
-      "title": "Foodborne investigations remain elevated",
-      "summary": "CDC’s latest update listed 20 active multistate foodborne investigations: two Campylobacter, three E. coli, five Listeria, and ten Salmonella.",
-      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
-      "source": "CDC",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "category": "FOOD",
+      "published_at": "2026-12-26T00:00:00.000Z",
+      "category": "CIVIL",
       "impact": "up"
     }
   ],
@@ -1114,78 +1115,90 @@
       "americas": 89,
       "conflict": 98,
       "momentum": 52
+    },
+    {
+      "date": "2026-12-27",
+      "preparedness": 84,
+      "raw_preparedness": 84,
+      "threat": 88,
+      "impact": 86,
+      "americas": 89,
+      "conflict": 98,
+      "momentum": 58
     }
   ],
   "evidence_quality": {
-    "evidence_count": 12,
-    "fresh_count": 10,
-    "unique_sources": 8,
-    "tier_a_sources": 5,
+    "evidence_count": 13,
+    "fresh_count": 11,
+    "unique_sources": 6,
+    "tier_a_sources": 4,
     "clusters": 5,
-    "domains_covered": 11,
+    "domains_covered": 10,
     "confidence_cap": 75,
     "publishable": true
   },
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Saudi missile debris kills two",
+      "title": "Gulf shipping incidents",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818",
+      "url": "https://apnews.com/article/06b9ffa293c44917b64384025629e09f",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-26T00:00:00.000Z",
+      "published_at": "2026-12-27T00:00:00.000Z",
       "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
         "military",
-        "energy"
+        "energy",
+        "supply_chain"
       ],
-      "geography": "Saudi Arabia",
+      "geography": "Persian Gulf, Strait of Hormuz, Red Sea",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Debris from an intercepted missile killed two women in Riyadh, while Saudi Arabia reported coalition action against four vessels allegedly smuggling resources to Houthis.",
+      "fact": "UKMTO confirmed attacks on commercial vessels in the Strait of Hormuz and surrounding waters, including a December 20 Red Sea incident.",
       "americas_relevant": true
     },
     {
       "id": "E2",
-      "title": "Hormuz incidents remain elevated",
-      "source": "International Maritime Organization",
-      "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx?ftag=YHFa5b931b",
-      "source_domain": "imo.org",
-      "source_tier": "C",
-      "published_at": "2026-12-25T00:00:00.000Z",
+      "title": "Diesel seized en route to Cuba",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/dc44950b2b0bf90b9931e6a265db58d4",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-27T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "military_energy_shipping",
+      "domains": [
+        "military",
+        "energy",
+        "trade"
+      ],
+      "geography": "Caribbean, Dominican Republic, Cuba",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "Dominican authorities seized 70,000 gallons of diesel aboard a ship bound for Cuba amid escalating U.S. pressure and regional maritime exercises.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E3",
+      "title": "Limited near-term escalation signal",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/6258d868814cc80d84033723ce013083",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-26T00:00:00.000Z",
       "age_days": 1,
       "cluster": "military_energy_shipping",
       "domains": [
         "military",
         "energy",
-        "supply_chain"
+        "critical_infrastructure"
       ],
-      "geography": "Strait of Hormuz and Gulf of Oman",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "IMO recorded 183 confirmed Middle East maritime incidents by December 24, including recent damage to vessels near Gulf of Oman and Basrah oil facilities.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E3",
-      "title": "Non-Gulf LNG offsets losses",
-      "source": "International Energy Agency",
-      "url": "https://www.iea.org/reports/global-gas-security-review-2026/executive-summary",
-      "source_domain": "iea.org",
-      "source_tier": "A",
-      "published_at": "2026-12-26T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "energy",
-        "supply_chain"
-      ],
-      "geography": "Global",
+      "geography": "Middle East",
       "evidence_type": "stabilizer",
-      "materiality": "high",
-      "fact": "Higher LNG output from North America, Africa, Asia and Russia offset roughly two-thirds of Gulf LNG delivery losses between March and October.",
+      "materiality": "medium",
+      "fact": "The U.S. reportedly coordinated with Israel on a Lebanon strike, while Washington has indicated no immediate plan for renewed major action against Iran.",
       "americas_relevant": true
     },
     {
@@ -1196,28 +1209,28 @@
       "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-12-24T00:00:00.000Z",
-      "age_days": 2,
+      "age_days": 3,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
         "supply_chain",
-        "critical_infrastructure"
+        "technology"
       ],
       "geography": "United States-China",
       "evidence_type": "stabilizer",
       "materiality": "high",
-      "fact": "The United States and China extended their trade truce through July 10, 2027, preserving lower tariffs and easing selected rare-earth export restrictions.",
+      "fact": "The United States and China extended their trade truce six months, preserving lower tariffs and easing some rare-earth export restrictions through July 10, 2027.",
       "americas_relevant": true
     },
     {
       "id": "E5",
-      "title": "Rare-earth retaliation weighed",
+      "title": "Rare-earth retaliation risk",
       "source": "Reuters",
-      "url": "https://www.investing.com/news/world-news/us-and-china-agree-on-6month-extension-of-busan-trade-pact-5102970",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-5102036",
       "source_domain": "investing.com",
       "source_tier": "C",
       "published_at": "2026-12-23T00:00:00.000Z",
-      "age_days": 3,
+      "age_days": 4,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
@@ -1227,59 +1240,78 @@
       "geography": "China-United States",
       "evidence_type": "forward",
       "materiality": "high",
-      "fact": "China is considering broad rare-earth export controls, potentially including a ban, if Washington enacts new restrictions on advanced chips and chipmaking equipment.",
+      "fact": "China is considering broader rare-earth export restrictions, potentially including a ban, if Washington enacts sweeping advanced-chip controls.",
       "americas_relevant": true
     },
     {
       "id": "E6",
-      "title": "Chip controls trigger warnings",
+      "title": "Chip supply-chain warning",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3",
+      "url": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b",
       "source_domain": "apnews.com",
       "source_tier": "A",
       "published_at": "2026-12-22T00:00:00.000Z",
-      "age_days": 4,
+      "age_days": 5,
       "cluster": "trade_supply_technology",
       "domains": [
         "technology",
-        "supply_chain",
-        "trade"
+        "supply_chain"
       ],
-      "geography": "United States-Europe-China",
+      "geography": "Global",
       "evidence_type": "forward",
       "materiality": "medium",
-      "fact": "European officials and ASML warned proposed U.S. semiconductor restrictions could disrupt global chip-equipment supply chains and worsen existing shortages.",
+      "fact": "ASML warned proposed chip restrictions could further disrupt global semiconductor supply chains, worsening shortages across the United States, Europe, and other economies.",
       "americas_relevant": true
     },
     {
       "id": "E7",
-      "title": "Bank of India suspends digital services",
-      "source": "Bank of India regulatory disclosure, reported by Anas Sahel",
-      "url": "https://anassahel.com/en/watch/2026/12/",
-      "source_domain": "anassahel.com",
+      "title": "Vodafone digital systems attacked",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-27T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "cyber_infrastructure_finance",
+      "domains": [
+        "technology",
+        "critical_infrastructure"
+      ],
+      "geography": "United Kingdom",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "Vodafone said unauthorized access detected December 22 affected limited digital activities, but communications services remained operational.",
+      "americas_relevant": false
+    },
+    {
+      "id": "E8",
+      "title": "CSG payment services remain degraded",
+      "source": "CSG status reporting summarized by 0400 Report",
+      "url": "https://0400report.com/reports/2026-12-26",
+      "source_domain": "0400report.com",
       "source_tier": "C",
-      "published_at": "2026-12-24T00:00:00.000Z",
-      "age_days": 2,
+      "published_at": "2026-12-26T00:00:00.000Z",
+      "age_days": 1,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "financial",
         "technology"
       ],
-      "geography": "India",
+      "geography": "United States",
       "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "Bank of India suspended fund transfers, QR payments, and internet banking after an attempted cyber incident and suspected compromise of some customer credentials.",
-      "americas_relevant": false
+      "materiality": "high",
+      "fact": "After a cyberattack, CSG’s Forte payment arm reported 11 of 36 components degraded, including virtual-terminal and some card-terminal services.",
+      "americas_relevant": true
     },
     {
       "id": "E9",
-      "title": "No systemic cyber event yet",
+      "title": "Treasury warns of systemic cyber risk",
       "source": "U.S. Treasury Financial Stability Oversight Council",
-      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf#page=22",
+      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
       "source_domain": "home.treasury.gov",
       "source_tier": "A",
-      "published_at": "2026-12-12T00:00:00.000Z",
-      "age_days": 14,
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "age_days": 17,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
         "financial",
@@ -1287,19 +1319,19 @@
       ],
       "geography": "United States",
       "evidence_type": "stabilizer",
-      "materiality": "high",
-      "fact": "FSOC reported that cyber incidents had not yet caused a systemic U.S. financial event, while warning attacks on payments or market infrastructure could propagate stress.",
+      "materiality": "medium",
+      "fact": "FSOC reported no cyber incident had yet caused a U.S. systemic financial event, while emphasizing resilience and continuity planning for payments and market infrastructure.",
       "americas_relevant": true
     },
     {
       "id": "E10",
-      "title": "U.S. storms disrupt travel",
+      "title": "Holiday travel disrupted",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
+      "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-26T00:00:00.000Z",
-      "age_days": 0,
+      "published_at": "2026-12-24T00:00:00.000Z",
+      "age_days": 3,
       "cluster": "americas_civil",
       "domains": [
         "domestic",
@@ -1309,76 +1341,76 @@
       "geography": "United States",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Severe storms caused flooding, road closures, evacuations, rescues and thousands of holiday flight disruptions across multiple U.S. regions.",
+      "fact": "Winter storms caused over 7,000 flight delays, 700 cancellations, flooded roads, and coastal flooding during U.S. holiday travel.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E11",
+      "title": "East Coast storm risk",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-26T00:00:00.000Z",
+      "age_days": 1,
+      "cluster": "americas_civil",
+      "domains": [
+        "domestic",
+        "critical_infrastructure",
+        "natural"
+      ],
+      "geography": "United States",
+      "evidence_type": "forward",
+      "materiality": "high",
+      "fact": "A rapidly intensifying storm was forecast to affect about 60 million people across at least 14 states, increasing Monday travel disruption.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E12",
+      "title": "No tsunami threat",
+      "source": "National Weather Service",
+      "url": "https://preview-tsunami8.ncep.noaa.gov/",
+      "source_domain": "preview-tsunami8.ncep.noaa.gov",
+      "source_tier": "A",
+      "published_at": "2026-12-25T00:00:00.000Z",
+      "age_days": 2,
+      "cluster": "americas_civil",
+      "domains": [
+        "natural",
+        "public_health"
+      ],
+      "geography": "United States and Pacific coasts",
+      "evidence_type": "stabilizer",
+      "materiality": "medium",
+      "fact": "The National Weather Service reported no tsunami warning, advisory, watch, or threat in effect as of December 25.",
       "americas_relevant": true
     },
     {
       "id": "E13",
-      "title": "Screwworm response expands",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/6ca0a0afa5cd665516e0bff818d06885",
-      "source_domain": "apnews.com",
+      "title": "WHO emergency dashboard updated",
+      "source": "WHO",
+      "url": "https://extranet.who.int/publicemergency/?ftag=MSF0951a18",
+      "source_domain": "extranet.who.int",
       "source_tier": "A",
-      "published_at": "2026-12-23T00:00:00.000Z",
-      "age_days": 3,
+      "published_at": "2026-12-25T00:00:00.000Z",
+      "age_days": 2,
       "cluster": "food_health_natural",
       "domains": [
-        "food",
-        "natural"
-      ],
-      "geography": "United States–Mexico border region",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "USDA will establish an Arizona sterile-fly facility after 120 New World screwworm cases were confirmed in December, threatening livestock, wildlife, and pets.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E14",
-      "title": "Foodborne investigations remain elevated",
-      "source": "CDC",
-      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
-      "source_domain": "cdc.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "age_days": 10,
-      "cluster": "food_health_natural",
-      "domains": [
-        "food",
         "public_health"
       ],
-      "geography": "United States",
+      "geography": "Global",
       "evidence_type": "observed",
       "materiality": "medium",
-      "fact": "CDC’s latest update listed 20 active multistate foodborne investigations: two Campylobacter, three E. coli, five Listeria, and ten Salmonella.",
+      "fact": "WHO’s emergency dashboard, updated December 25, lists recent MERS reporting in China and Nipah reporting in India, but provides no newly reported seven-day cases in its displayed totals.",
       "americas_relevant": true
-    },
-    {
-      "id": "E15",
-      "title": "Ethiopia drought pressures persist",
-      "source": "NOAA CPC FEWS NET hazard tracker",
-      "url": "https://ftp.cpc.ncep.noaa.gov/fews/DroughtMonitor/hazard_news/index.html",
-      "source_domain": "ftp.cpc.ncep.noaa.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-26T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "food_health_natural",
-      "domains": [
-        "food",
-        "natural"
-      ],
-      "geography": "Ethiopia",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "NOAA’s tracker reports drought and repeated crop burning in Ethiopia are pushing farmers toward hunger, with livestock losses and displacement reported in affected areas.",
-      "americas_relevant": false
     }
   ],
   "api_usage": {
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
-    "web_search_calls": 6,
-    "estimated_run_cost_usd": 0.098025,
-    "estimated_period_spend_usd": 1.659094,
+    "web_search_calls": 7,
+    "estimated_run_cost_usd": 0.107729,
+    "estimated_period_spend_usd": 1.766823,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },
