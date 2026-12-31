@@ -2,18 +2,18 @@
   "schema_version": 5,
   "engine_version": "5.3",
   "data_status": "VERIFIED",
-  "as_of": "2026-12-30",
-  "updated_at": "2026-12-30T23:49:28.006Z",
-  "last_successful_update": "2026-12-30T23:49:28.006Z",
-  "preparedness_urgency": 84,
-  "raw_preparedness_urgency": 84,
+  "as_of": "2026-12-31",
+  "updated_at": "2026-12-31T19:51:27.160Z",
+  "last_successful_update": "2026-12-31T19:51:27.160Z",
+  "preparedness_urgency": 85,
+  "raw_preparedness_urgency": 85,
   "preparedness_stage": "HIGH ALERT",
   "global_threat_pressure": 88,
   "leading_threat_pressure": 88,
-  "observed_civilian_disruption": 86,
+  "observed_civilian_disruption": 87,
   "americas_exposure": 89,
   "americas_stage": "SEVERE",
-  "americas_summary": "Over 500,000 eastern U.S. customers remain without power; Caribbean aviation disruption affects Miami–Cuba and Cancun routes; Hawaii fire evacuations and smoke precautions are active. Trade and cyber risks are indirect but material for the Americas.",
+  "americas_summary": "Americas exposure remains high through Caribbean flight cancellations/rerouting, global gas and shipping-price spillovers, and the January 1 U.S. copper tariff. Evidence does not establish broad Americas utility, banking, food, or health-system failures.",
   "americas_components": [
     {
       "name": "Natural / environmental",
@@ -22,8 +22,8 @@
     },
     {
       "name": "Military / geopolitical",
-      "score": 93,
-      "trend": "rising"
+      "score": 92,
+      "trend": "stable"
     },
     {
       "name": "Critical infrastructure / cyber",
@@ -36,68 +36,68 @@
       "trend": "rising"
     },
     {
-      "name": "Domestic institutional stress",
-      "score": 95,
+      "name": "Supply chain & transportation",
+      "score": 91,
       "trend": "rising"
     },
     {
-      "name": "Supply chain & transportation",
-      "score": 91,
-      "trend": "stable"
+      "name": "Domestic institutional stress",
+      "score": 95,
+      "trend": "rising"
     }
   ],
-  "conflict_escalation": 98,
-  "coupling_score": 72,
-  "momentum_score": 70,
+  "conflict_escalation": 97,
+  "coupling_score": 78,
+  "momentum_score": 64,
   "confidence_score": 75,
   "confidence_level": "MODERATE",
-  "confidence_rationale": "Fresh evidence is broad and includes several Tier A sources, but some cyber and shipping reporting is lower-tier and several high-severity baseline conditions lack direct new corroboration. Evidence gate: 12 items, 8 sources, 3 Tier-A sources, 5/5 clusters.",
-  "preparedness_window": "Immediate / ongoing",
-  "summary": "Severe, multi-domain disruption remains concentrated in the Americas from storm outages, flight restrictions, and Hawaii wildfire evacuations, while cyber-payment incidents abroad and trade/technology risks add forward pressure.",
-  "primary_driver": "Observed U.S. weather-related infrastructure disruption, compounded by regional aviation restrictions.",
+  "confidence_rationale": "Fresh evidence is broad and includes multiple Tier A sources, though several finance/cyber reports are indirect for the Americas and no direct Americas-wide system-failure evidence is supplied. Evidence gate: 12 items, 6 sources, 3 Tier-A sources, 5/5 clusters.",
+  "preparedness_window": "Days to weeks",
+  "summary": "High, multi-domain disruption persists, led by shipping attacks, energy-price stress, cyber/payment restrictions abroad, and Caribbean aviation disruption. Direct Americas impacts are most evident in air travel and imminent input-cost pressures.",
+  "primary_driver": "Maritime insecurity around Hormuz/Red Sea is reinforcing global energy and supply-chain risk.",
   "primary_stabilizers": [
-    "Two loaded LNG carriers diverted toward the Yucatán Channel, while six continued through the Florida Straits; no discharge delays or freight changes were reported.",
-    "The U.S. and China extended their trade truce through July 10, 2027, keeping tariffs lower and easing several export restrictions, including on rare earths.",
-    "Banks are deploying patches, manual checks, incident testing, and stronger third-party controls; Pakistan’s central bank said deposits and customer funds remained safe."
+    "Russia and Ukraine began a 48-hour New Year ceasefire and exchanged hundreds of prisoners, temporarily reducing direct escalation risk.",
+    "The United States and China extended their trade truce through July 10, 2027, preserving tariff caps and critical-mineral flows despite chip tensions.",
+    "Canada, Brazil and Mexico offered to facilitate dialogue with Cuba, providing a regional diplomatic channel amid continuing security and travel disruption."
   ],
   "domains": [
     {
       "key": "energy",
-      "threat": 91,
-      "impact": 86,
+      "threat": 92,
+      "impact": 88,
       "americas_exposure": 90,
-      "trend": "stable",
-      "rationale": "Refinery tanker strike raises regional risk, but no confirmed loading disruption; Florida-Straits LNG movements continue.",
+      "trend": "rising",
+      "rationale": "Hormuz attacks and LNG disruption are lifting Asian and European gas prices.",
       "name": "Energy security",
       "weight": 11
     },
     {
       "key": "military",
-      "threat": 98,
-      "impact": 98,
-      "americas_exposure": 93,
-      "trend": "rising",
-      "rationale": "Tanker strike and piracy incident show continuing maritime security disruption.",
+      "threat": 97,
+      "impact": 97,
+      "americas_exposure": 92,
+      "trend": "stable",
+      "rationale": "Shipping attacks continue, partly offset by the temporary Ukraine ceasefire.",
       "name": "Military / geopolitical",
       "weight": 10
     },
     {
       "key": "supply_chain",
       "threat": 92,
-      "impact": 88,
+      "impact": 89,
       "americas_exposure": 91,
-      "trend": "stable",
-      "rationale": "Maritime incidents and prospective chip/rare-earth measures sustain risk; no confirmed local LNG delay.",
+      "trend": "rising",
+      "rationale": "Maritime insecurity and impending chip controls sustain logistics risk.",
       "name": "Supply chain & transportation",
       "weight": 10
     },
     {
       "key": "trade",
-      "threat": 74,
-      "impact": 73,
-      "americas_exposure": 80,
+      "threat": 75,
+      "impact": 74,
+      "americas_exposure": 81,
       "trend": "stable",
-      "rationale": "Potential reciprocal controls are offset by the extended U.S.–China trade truce.",
+      "rationale": "New U.S. copper tariff raises input-cost risk; trade truce moderates broader disruption.",
       "name": "Global trade fragmentation",
       "weight": 10
     },
@@ -107,7 +107,7 @@
       "impact": 88,
       "americas_exposure": 92,
       "trend": "rising",
-      "rationale": "Observed banking cyber incidents and prospective semiconductor/rare-earth restrictions sustain elevated risk.",
+      "rationale": "Chip-control risk and cyber-driven financial access restrictions persist.",
       "name": "Technology chokepoints",
       "weight": 7
     },
@@ -117,7 +117,7 @@
       "impact": 93,
       "americas_exposure": 95,
       "trend": "rising",
-      "rationale": "More than 500,000 eastern U.S. customers remain without electricity; regional aviation service is disrupted.",
+      "rationale": "Caribbean aviation restrictions are actively disrupting regional transport access.",
       "name": "Critical infrastructure / cyber",
       "weight": 11
     },
@@ -125,9 +125,9 @@
       "key": "financial",
       "threat": 86,
       "impact": 82,
-      "americas_exposure": 88,
-      "trend": "rising",
-      "rationale": "Digital-payment disruptions abroad and tightened corporate-payment checks indicate active cyber-financial stress.",
+      "americas_exposure": 87,
+      "trend": "stable",
+      "rationale": "Asian restrictions and Pakistan payment-warning show localized access controls, not Americas outages.",
       "name": "Financial-system stress",
       "weight": 10
     },
@@ -137,7 +137,7 @@
       "impact": 81,
       "americas_exposure": 88,
       "trend": "stable",
-      "rationale": "No new direct food availability or price disruption is evidenced.",
+      "rationale": "Somalia famine risk and a limited U.S. cheese investigation do not show broad Americas shortage.",
       "name": "Food & agriculture",
       "weight": 8
     },
@@ -147,7 +147,7 @@
       "impact": 93,
       "americas_exposure": 95,
       "trend": "rising",
-      "rationale": "Storm emergency conditions, flooding, prolonged outages, and flight cancellations affect civilian access and mobility.",
+      "rationale": "Continuing Caribbean security and travel disruption affects regional mobility.",
       "name": "Domestic institutional stress",
       "weight": 6
     },
@@ -157,17 +157,17 @@
       "impact": 69,
       "americas_exposure": 73,
       "trend": "stable",
-      "rationale": "No new evidence of material civil-unrest disruption.",
+      "rationale": "No new evidence of material civil-unrest disruption was provided.",
       "name": "Civil unrest / public order",
       "weight": 7
     },
     {
       "key": "public_health",
-      "threat": 89,
-      "impact": 90,
+      "threat": 88,
+      "impact": 89,
       "americas_exposure": 88,
       "trend": "stable",
-      "rationale": "Hawaii wildfire smoke precautions and storm impacts sustain health-service risk, without new broad service interruption.",
+      "rationale": "Two hospitalizations tied to recalled cheese indicate limited, active health impact.",
       "name": "Public health / biological",
       "weight": 5
     },
@@ -177,53 +177,28 @@
       "impact": 98,
       "americas_exposure": 98,
       "trend": "rising",
-      "rationale": "Deadly East Coast storm outages/flooding and active Hawaii wildfire evacuations show major ongoing impacts.",
+      "rationale": "Baseline severe natural-risk conditions remain; new evidence adds Somalia drought risk.",
       "name": "Natural / environmental",
       "weight": 5
     }
   ],
-  "hard_triggers": [
-    {
-      "type": "grid_outage",
-      "verified": true,
-      "scope": "regional",
-      "status": "active",
-      "summary": "More than 500,000 eastern U.S. electricity customers remain without power after a winter storm, alongside flooding and emergency measures.",
-      "source_url": "https://ftp.cpc.ncep.noaa.gov/fews/DroughtMonitor/hazard_news/hazard_summary.html",
-      "evidence_ids": [
-        "E10",
-        "E13"
-      ]
-    },
-    {
-      "type": "transport_shutdown",
-      "verified": true,
-      "scope": "regional",
-      "status": "active",
-      "summary": "Cuba-related airspace restrictions continue to cancel and reroute Caribbean air service affecting Miami–Cuba and Cancun routes.",
-      "source_url": "https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d",
-      "evidence_ids": [
-        "E10",
-        "E11"
-      ]
-    }
-  ],
-  "verified_hard_trigger_count": 2,
+  "hard_triggers": [],
+  "verified_hard_trigger_count": 0,
   "severe_hard_trigger_count": 0,
   "score_calibration": {
-    "raw_score": 84,
-    "published_score": 84,
-    "previous_daily_anchor": 87,
+    "raw_score": 85,
+    "published_score": 85,
+    "previous_daily_anchor": 84,
     "rate_limit_applied": false,
-    "daily_rate_limit": 6,
+    "daily_rate_limit": 3,
     "sustained_90_for_48h": false,
     "high_impact_domain_count": 11
   },
   "score_components": {
     "global_threat_pressure": 88,
-    "observed_civilian_disruption": 86,
-    "coupling": 72,
-    "momentum": 70,
+    "observed_civilian_disruption": 87,
+    "coupling": 78,
+    "momentum": 64,
     "americas_exposure": 89
   },
   "drivers": [
@@ -248,114 +223,114 @@
       "note": ""
     },
     {
-      "name": "Domestic institutional stress",
+      "name": "Supply chain & transportation",
       "severity": "critical",
       "note": ""
     },
     {
-      "name": "Supply chain & transportation",
+      "name": "Domestic institutional stress",
       "severity": "critical",
       "note": ""
     }
   ],
   "areas_to_watch": [
     {
-      "name": "Eastern U.S. power restoration and flooding",
+      "name": "Hormuz and Red Sea shipping",
       "severity": "critical",
-      "why": "Large active outage footprint and persistent flooding can extend essential-service disruption."
+      "why": "Continued attacks and reported mining threaten energy flows and maritime logistics."
     },
     {
       "name": "Caribbean aviation access",
       "severity": "high",
-      "why": "Airspace restrictions continue to cancel and reroute regional passenger service."
+      "why": "FAA restrictions and airspace uncertainty are causing active regional flight disruption."
     },
     {
-      "name": "Financial-sector cyber resilience",
+      "name": "Cyber-linked payment access",
       "severity": "high",
-      "why": "Payment disruptions and settlement-account compromise show escalating operational risk."
+      "why": "Restrictions in Asian financial systems and Pakistan's planned upgrade show elevated payment-continuity risk."
     },
     {
-      "name": "U.S.–China technology and critical-material controls",
-      "severity": "high",
-      "why": "Potential new chip and rare-earth restrictions could affect industrial supply chains."
+      "name": "Industrial inputs and semiconductors",
+      "severity": "medium",
+      "why": "Copper tariffs and forthcoming chip controls may raise costs and disrupt supply chains."
     },
     {
-      "name": "Red Sea, Gulf, and Horn of Africa shipping",
-      "severity": "high",
-      "why": "Tanker strike and piracy warning elevate maritime security and shipping-risk conditions."
+      "name": "Food and health surveillance",
+      "severity": "medium",
+      "why": "Somalia famine risk and the U.S. cheese investigation warrant monitoring, without evidence of broad Americas shortages."
     }
   ],
   "signals": [
     {
-      "title": "Tanker hit at Jizan refinery",
-      "summary": "An unidentified projectile struck a tanker at Saudi Arabia’s Jizan refinery, while another vessel caught fire off the UAE coast; disruption to loading remains unconfirmed.",
-      "url": "https://apnews.com/article/3f071bcb9d946e62e5ffb7f6c6fe8bad",
+      "title": "Hormuz shipping attacks continue",
+      "summary": "Iranian attacks on shipping continue in Hormuz, while the Saudi-led coalition says Houthis are laying mines in the southern Red Sea.",
+      "url": "https://apnews.com/article/a1b7ead821411f0d34101360d4d8e21c",
       "source": "Associated Press",
-      "published_at": "2026-12-30T00:00:00.000Z",
+      "published_at": "2026-12-31T00:00:00.000Z",
       "category": "MILITARY",
       "impact": "up"
     },
     {
-      "title": "Somali piracy resurges",
-      "summary": "Eight armed suspected pirates reportedly seized a fishing dhow off Somalia, prompting UK maritime authorities to warn of possible further attacks.",
-      "url": "https://apnews.com/article/0e15906c213238ee4b4eb33da845889f",
-      "source": "Associated Press",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "category": "MILITARY",
+      "title": "Gas markets remain exposed",
+      "summary": "Hormuz LNG disruption pushed Asian spot and European gas prices to their highest levels since the 2022–23 energy crisis.",
+      "url": "https://www.iea.org/reports/global-gas-security-review-2026/executive-summary",
+      "source": "International Energy Agency",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "category": "ENERGY",
       "impact": "up"
     },
     {
-      "title": "U.S. chip controls threaten supply chains",
-      "summary": "New U.S. computer-chip export controls expected soon could further strain U.S.–China ties and disrupt global semiconductor supply chains.",
+      "title": "U.S. adds refined-copper tariff",
+      "summary": "A 15% U.S. tariff on refined copper begins January 1, potentially raising costs for construction and technology inputs.",
+      "url": "https://apnews.com/article/88066bd6a635b91e5f14e7f0351b4995",
+      "source": "AP",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "category": "TRADE",
+      "impact": "up"
+    },
+    {
+      "title": "Chip controls threaten supply chains",
+      "summary": "New U.S. computer-chip export controls taking effect soon could further disrupt semiconductor supply chains and intensify U.S.-China tensions.",
       "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
-      "source": "Associated Press",
+      "source": "AP",
       "published_at": "2026-12-28T00:00:00.000Z",
-      "category": "TRADE",
+      "category": "TECH",
       "impact": "up"
     },
     {
-      "title": "China considers broader rare-earth curbs",
-      "summary": "China is considering expanded rare-earth export restrictions in response to U.S. chip legislation, potentially raising semiconductor and critical-material supply risks.",
-      "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
-      "source": "Reuters via Channel NewsAsia",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "category": "TRADE",
-      "impact": "up"
-    },
-    {
-      "title": "Year-end cyberattacks disrupt banking services",
-      "summary": "Banks in Asia and Europe tightened defenses after attacks disrupted digital banking and payments; Malta’s largest bank reported three days of payment disruption.",
-      "url": "https://live.euronext.com/en/financial-news/banks-tighten-cyber-defences-amid-wave-year-end-attacks",
+      "title": "Asian payment controls tightened",
+      "summary": "Cyber incidents, unauthorized transfers, and data leaks prompted Asian financial firms to restrict online access, cap transfers, and strengthen controls during the holiday period.",
+      "url": "https://www.investing.com/news/economy-news/factboxasian-financial-firms-tighten-online-controls-amid-cyber-threats-over-holidays-5108467",
       "source": "Reuters",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "category": "TECH",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "category": "FINANCE",
       "impact": "up"
     },
     {
-      "title": "Chinese banks tighten corporate-payment controls",
-      "summary": "Chinese banks reinstated manual corporate-payment checks after hackers compromised third-party settlement accounts and caused losses of millions of yuan.",
-      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
-      "source": "Reuters-republished report",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "category": "TECH",
-      "impact": "up"
-    },
-    {
-      "title": "East Coast storm outages",
-      "summary": "More than 500,000 eastern U.S. electricity customers remained without power after a deadly winter storm; Virginia declared an emergency and flooding persisted in New Jersey.",
-      "url": "https://antigua.news/daily-edition/2026-12-30.pdf#page=20",
-      "source": "Associated Press via Antigua News",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "category": "CYBER",
+      "title": "Pakistan warns of payment disruption",
+      "summary": "Pakistan’s central bank warned cybersecurity upgrades could temporarily suspend digital banking and online payments, while stating customer funds and deposits remained safe.",
+      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/31/business-20261231-1-1798665538.pdf?ts=1798665538#page=2",
+      "source": "Reuters",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "category": "FINANCE",
       "impact": "up"
     },
     {
       "title": "Caribbean flight disruption",
-      "summary": "Cuba-related airspace restrictions continued disrupting Caribbean flights, with Miami–Cuba service canceled and rerouting recommended for flights to Cancun, Mexico.",
-      "url": "https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d",
+      "summary": "FAA restrictions and airspace uncertainty canceled or rerouted flights involving Cuba, Miami, Jamaica, Mexico and other Caribbean destinations.",
+      "url": "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217",
       "source": "Associated Press",
-      "published_at": "2026-12-29T00:00:00.000Z",
+      "published_at": "2026-12-28T00:00:00.000Z",
       "category": "CYBER",
+      "impact": "up"
+    },
+    {
+      "title": "Listeria-linked cheese investigation",
+      "summary": "FDA and CDC are investigating two hospitalized illnesses potentially linked to recalled Point Reyes soft cheeses; no deaths were reported.",
+      "url": "https://buttondown.com/corporatesecurityinstitute/archive/csi-daily-security-briefing-thursday-december-31/",
+      "source": "FDA/CDC reporting summarized by CSI",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "category": "FOOD",
       "impact": "up"
     }
   ],
@@ -1166,27 +1141,37 @@
       "americas": 89,
       "conflict": 98,
       "momentum": 70
+    },
+    {
+      "date": "2026-12-31",
+      "preparedness": 85,
+      "raw_preparedness": 85,
+      "threat": 88,
+      "impact": 87,
+      "americas": 89,
+      "conflict": 97,
+      "momentum": 64
     }
   ],
   "evidence_quality": {
     "evidence_count": 12,
     "fresh_count": 11,
-    "unique_sources": 8,
+    "unique_sources": 6,
     "tier_a_sources": 3,
     "clusters": 5,
-    "domains_covered": 10,
+    "domains_covered": 11,
     "confidence_cap": 75,
     "publishable": true
   },
   "evidence_log": [
     {
       "id": "E1",
-      "title": "Tanker hit at Jizan refinery",
+      "title": "Hormuz shipping attacks continue",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/3f071bcb9d946e62e5ffb7f6c6fe8bad",
+      "url": "https://apnews.com/article/a1b7ead821411f0d34101360d4d8e21c",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-30T00:00:00.000Z",
+      "published_at": "2026-12-31T00:00:00.000Z",
       "age_days": 0,
       "cluster": "military_energy_shipping",
       "domains": [
@@ -1194,244 +1179,240 @@
         "energy",
         "supply_chain"
       ],
-      "geography": "Saudi Arabia / Red Sea",
+      "geography": "Strait of Hormuz and Red Sea",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "An unidentified projectile struck a tanker at Saudi Arabia’s Jizan refinery, while another vessel caught fire off the UAE coast; disruption to loading remains unconfirmed.",
-      "americas_relevant": false
-    },
-    {
-      "id": "E2",
-      "title": "Somali piracy resurges",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/0e15906c213238ee4b4eb33da845889f",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "military",
-        "supply_chain"
-      ],
-      "geography": "Horn of Africa",
-      "evidence_type": "observed",
-      "materiality": "medium",
-      "fact": "Eight armed suspected pirates reportedly seized a fishing dhow off Somalia, prompting UK maritime authorities to warn of possible further attacks.",
-      "americas_relevant": false
-    },
-    {
-      "id": "E3",
-      "title": "LNG carriers reroute near Cuba",
-      "source": "Marine War Risks",
-      "url": "https://www.warrisks.net/24-hour-briefing/?download=1&edition=2026-12-30#page=3",
-      "source_domain": "warrisks.net",
-      "source_tier": "C",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "military_energy_shipping",
-      "domains": [
-        "energy",
-        "supply_chain",
-        "trade"
-      ],
-      "geography": "Florida Straits / Gulf of Mexico",
-      "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "Two loaded LNG carriers diverted toward the Yucatán Channel, while six continued through the Florida Straits; no discharge delays or freight changes were reported.",
+      "fact": "Iranian attacks on shipping continue in Hormuz, while the Saudi-led coalition says Houthis are laying mines in the southern Red Sea.",
       "americas_relevant": true
     },
     {
-      "id": "E4",
-      "title": "U.S. chip controls threaten supply chains",
+      "id": "E2",
+      "title": "Gas markets remain exposed",
+      "source": "International Energy Agency",
+      "url": "https://www.iea.org/reports/global-gas-security-review-2026/executive-summary",
+      "source_domain": "iea.org",
+      "source_tier": "A",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "military_energy_shipping",
+      "domains": [
+        "energy",
+        "supply_chain"
+      ],
+      "geography": "Global",
+      "evidence_type": "observed",
+      "materiality": "high",
+      "fact": "Hormuz LNG disruption pushed Asian spot and European gas prices to their highest levels since the 2022–23 energy crisis.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E3",
+      "title": "Ukraine ceasefire offers limited relief",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
+      "url": "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-28T00:00:00.000Z",
-      "age_days": 2,
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "military_energy_shipping",
+      "domains": [
+        "military",
+        "energy"
+      ],
+      "geography": "Ukraine and Russia",
+      "evidence_type": "stabilizer",
+      "materiality": "medium",
+      "fact": "Russia and Ukraine began a 48-hour New Year ceasefire and exchanged hundreds of prisoners, temporarily reducing direct escalation risk.",
+      "americas_relevant": false
+    },
+    {
+      "id": "E4",
+      "title": "U.S. adds refined-copper tariff",
+      "source": "AP",
+      "url": "https://apnews.com/article/88066bd6a635b91e5f14e7f0351b4995",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "age_days": 0,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
-        "technology",
         "supply_chain"
       ],
-      "geography": "United States–China",
-      "evidence_type": "forward",
+      "geography": "United States",
+      "evidence_type": "observed",
       "materiality": "high",
-      "fact": "New U.S. computer-chip export controls expected soon could further strain U.S.–China ties and disrupt global semiconductor supply chains.",
+      "fact": "A 15% U.S. tariff on refined copper begins January 1, potentially raising costs for construction and technology inputs.",
       "americas_relevant": true
     },
     {
       "id": "E5",
-      "title": "China considers broader rare-earth curbs",
-      "source": "Reuters via Channel NewsAsia",
-      "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
-      "source_domain": "channelnewsasia.com",
-      "source_tier": "C",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "age_days": 0,
+      "title": "Chip controls threaten supply chains",
+      "source": "AP",
+      "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-28T00:00:00.000Z",
+      "age_days": 3,
       "cluster": "trade_supply_technology",
       "domains": [
-        "trade",
         "technology",
-        "supply_chain"
+        "supply_chain",
+        "trade"
       ],
-      "geography": "China–United States",
+      "geography": "United States-China",
       "evidence_type": "forward",
       "materiality": "high",
-      "fact": "China is considering expanded rare-earth export restrictions in response to U.S. chip legislation, potentially raising semiconductor and critical-material supply risks.",
+      "fact": "New U.S. computer-chip export controls taking effect soon could further disrupt semiconductor supply chains and intensify U.S.-China tensions.",
       "americas_relevant": true
     },
     {
       "id": "E6",
       "title": "Trade truce extended",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
-      "source_domain": "apnews.com",
-      "source_tier": "A",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/world-news/us-and-china-agree-to-extend-their-trade-truce-by-six-months-despite-chip-tensions-5102970",
+      "source_domain": "investing.com",
+      "source_tier": "C",
       "published_at": "2026-12-23T00:00:00.000Z",
-      "age_days": 7,
+      "age_days": 8,
       "cluster": "trade_supply_technology",
       "domains": [
         "trade",
         "supply_chain"
       ],
-      "geography": "United States–China",
+      "geography": "United States-China",
       "evidence_type": "stabilizer",
       "materiality": "high",
-      "fact": "The U.S. and China extended their trade truce through July 10, 2027, keeping tariffs lower and easing several export restrictions, including on rare earths.",
+      "fact": "The United States and China extended their trade truce through July 10, 2027, preserving tariff caps and critical-mineral flows despite chip tensions.",
       "americas_relevant": true
     },
     {
       "id": "E7",
-      "title": "Year-end cyberattacks disrupt banking services",
+      "title": "Asian payment controls tightened",
       "source": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/banks-tighten-cyber-defences-amid-wave-year-end-attacks",
-      "source_domain": "live.euronext.com",
+      "url": "https://www.investing.com/news/economy-news/factboxasian-financial-firms-tighten-online-controls-amid-cyber-threats-over-holidays-5108467",
+      "source_domain": "investing.com",
       "source_tier": "C",
-      "published_at": "2026-12-30T00:00:00.000Z",
+      "published_at": "2026-12-31T00:00:00.000Z",
       "age_days": 0,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
-        "technology",
-        "financial"
+        "financial",
+        "technology"
       ],
-      "geography": "International; Asia and Europe",
+      "geography": "Asia",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Banks in Asia and Europe tightened defenses after attacks disrupted digital banking and payments; Malta’s largest bank reported three days of payment disruption.",
+      "fact": "Cyber incidents, unauthorized transfers, and data leaks prompted Asian financial firms to restrict online access, cap transfers, and strengthen controls during the holiday period.",
       "americas_relevant": false
     },
     {
       "id": "E8",
-      "title": "Chinese banks tighten corporate-payment controls",
-      "source": "Reuters-republished report",
-      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
-      "source_domain": "businesstimes.com.sg",
+      "title": "Pakistan warns of payment disruption",
+      "source": "Reuters",
+      "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/31/business-20261231-1-1798665538.pdf?ts=1798665538#page=2",
+      "source_domain": "gulf-times.com",
       "source_tier": "C",
-      "published_at": "2026-12-30T00:00:00.000Z",
+      "published_at": "2026-12-31T00:00:00.000Z",
       "age_days": 0,
       "cluster": "cyber_infrastructure_finance",
       "domains": [
-        "technology",
-        "financial"
+        "financial",
+        "technology"
       ],
-      "geography": "China",
+      "geography": "Pakistan",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Chinese banks reinstated manual corporate-payment checks after hackers compromised third-party settlement accounts and caused losses of millions of yuan.",
+      "fact": "Pakistan’s central bank warned cybersecurity upgrades could temporarily suspend digital banking and online payments, while stating customer funds and deposits remained safe.",
       "americas_relevant": false
     },
     {
-      "id": "E9",
-      "title": "Banks and regulators add safeguards",
-      "source": "Reuters; U.S. Treasury FSOC",
-      "url": "https://home.treasury.gov/system/files/261/FSOC2026AnnualReport.pdf",
-      "source_domain": "home.treasury.gov",
-      "source_tier": "A",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "cyber_infrastructure_finance",
-      "domains": [
-        "technology",
-        "financial"
-      ],
-      "geography": "International; United States",
-      "evidence_type": "stabilizer",
-      "materiality": "medium",
-      "fact": "Banks are deploying patches, manual checks, incident testing, and stronger third-party controls; Pakistan’s central bank said deposits and customer funds remained safe.",
-      "americas_relevant": true
-    },
-    {
       "id": "E10",
-      "title": "East Coast storm outages",
-      "source": "Associated Press via Antigua News",
-      "url": "https://antigua.news/daily-edition/2026-12-30.pdf#page=20",
-      "source_domain": "antigua.news",
-      "source_tier": "C",
-      "published_at": "2026-12-30T00:00:00.000Z",
-      "age_days": 0,
-      "cluster": "americas_civil",
-      "domains": [
-        "critical_infrastructure",
-        "domestic",
-        "natural"
-      ],
-      "geography": "United States",
-      "evidence_type": "observed",
-      "materiality": "high",
-      "fact": "More than 500,000 eastern U.S. electricity customers remained without power after a deadly winter storm; Virginia declared an emergency and flooding persisted in New Jersey.",
-      "americas_relevant": true
-    },
-    {
-      "id": "E11",
       "title": "Caribbean flight disruption",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/8676e19ea83b66c1d08f15898d5cde0d",
+      "url": "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217",
       "source_domain": "apnews.com",
       "source_tier": "A",
-      "published_at": "2026-12-29T00:00:00.000Z",
-      "age_days": 1,
+      "published_at": "2026-12-28T00:00:00.000Z",
+      "age_days": 3,
       "cluster": "americas_civil",
       "domains": [
         "critical_infrastructure",
-        "domestic",
-        "natural"
+        "domestic"
       ],
-      "geography": "Caribbean, United States, Mexico",
+      "geography": "Cuba, United States, Jamaica, Mexico, Caribbean",
       "evidence_type": "observed",
       "materiality": "high",
-      "fact": "Cuba-related airspace restrictions continued disrupting Caribbean flights, with Miami–Cuba service canceled and rerouting recommended for flights to Cancun, Mexico.",
+      "fact": "FAA restrictions and airspace uncertainty canceled or rerouted flights involving Cuba, Miami, Jamaica, Mexico and other Caribbean destinations.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E12",
+      "title": "Regional de-escalation effort",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/b5540521c7609e205c7ba5189b07be83",
+      "source_domain": "apnews.com",
+      "source_tier": "A",
+      "published_at": "2026-12-28T00:00:00.000Z",
+      "age_days": 3,
+      "cluster": "americas_civil",
+      "domains": [
+        "domestic",
+        "critical_infrastructure"
+      ],
+      "geography": "Canada, Brazil, Mexico, Cuba, Caribbean",
+      "evidence_type": "stabilizer",
+      "materiality": "medium",
+      "fact": "Canada, Brazil and Mexico offered to facilitate dialogue with Cuba, providing a regional diplomatic channel amid continuing security and travel disruption.",
       "americas_relevant": true
     },
     {
       "id": "E13",
-      "title": "Hawaii wildfire evacuations",
-      "source": "NOAA hazard summary citing Hawaii County",
+      "title": "Listeria-linked cheese investigation",
+      "source": "FDA/CDC reporting summarized by CSI",
+      "url": "https://buttondown.com/corporatesecurityinstitute/archive/csi-daily-security-briefing-thursday-december-31/",
+      "source_domain": "buttondown.com",
+      "source_tier": "C",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "age_days": 0,
+      "cluster": "food_health_natural",
+      "domains": [
+        "food",
+        "public_health"
+      ],
+      "geography": "United States",
+      "evidence_type": "observed",
+      "materiality": "medium",
+      "fact": "FDA and CDC are investigating two hospitalized illnesses potentially linked to recalled Point Reyes soft cheeses; no deaths were reported.",
+      "americas_relevant": true
+    },
+    {
+      "id": "E14",
+      "title": "Somalia drought and famine risk",
+      "source": "NOAA CPC/Famine Early Warning Systems Network",
       "url": "https://ftp.cpc.ncep.noaa.gov/fews/DroughtMonitor/hazard_news/hazard_summary.html",
       "source_domain": "ftp.cpc.ncep.noaa.gov",
       "source_tier": "A",
       "published_at": "2026-12-30T00:00:00.000Z",
-      "age_days": 0,
+      "age_days": 1,
       "cluster": "food_health_natural",
       "domains": [
-        "natural",
-        "public_health"
+        "food",
+        "natural"
       ],
-      "geography": "United States—Hawaii",
-      "evidence_type": "observed",
+      "geography": "Somalia",
+      "evidence_type": "forward",
       "materiality": "high",
-      "fact": "A Big Island brush fire expanded to roughly 1,200 acres, threatened homes, triggered evacuations, and prompted wildfire-smoke precautions.",
-      "americas_relevant": true
+      "fact": "The UN warned that drought-stricken Somalia needs immediate support to prevent famine, indicating acute food-security deterioration.",
+      "americas_relevant": false
     }
   ],
   "api_usage": {
     "research_model": "gpt-5.6-luna",
     "assessment_model": "gpt-5.6-terra",
     "web_search_calls": 7,
-    "estimated_run_cost_usd": 0.107733,
-    "estimated_period_spend_usd": 2.073109,
+    "estimated_run_cost_usd": 0.106729,
+    "estimated_period_spend_usd": 2.179838,
     "allocated_90_day_budget_usd": 10,
     "operational_stop_usd": 9
   },
